@@ -2,7 +2,7 @@
  "business": "nesthaven",
  "business_name": "NestHaven Properties",
  "area": "Johannesburg / Sandton",
- "generated_at": "2026-11-29T07:20:55.466Z",
+ "generated_at": "2026-11-29T20:28:19.881Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -23,6 +23,15 @@
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORTBCeUl2Y3ZMWnkxSHZ1c2hCRFZWM3lUOUk1UEtyV3lXTTQxaHk2aXZ0d1owWmhJMUsyQ2k0YjZqbHVHZUdVSmxydnJqOENGN1lQZXJmUEdNRGhjbXQ0T3lQTjFSLV96TFg0TW5BWUlTVXRKT3BvMGxhUHEzdUpNbVlfdi1LRnRv?oc=5",
     "date": "2026-11-25T01:34:26.000Z",
     "source": "Global Advisory Experts",
+    "score": 4
+   },
+   {
+    "group": "Rates and bonds",
+    "query": "repo rate South Africa property buyers",
+    "title": "Unchanged repo rate offers relief to South African homeowners and buyers - thenational.co.za",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWnlDS2ZYOFhQZzZNaDJCdF8tUW5IUjU3dnpteXdmM2x6MUhWVEIyV0Vmd285QmNJOTFmRi1UdVhoV3FaOFM1RVVlOGJnM3psSXg3Zk9CYVpuOGlRVHlnR05ZcDBXUUdtYnZKLXBid2Q1NXZHeHI1S20xMHFwbDVPMjNSRXpZQmJlSTJRQ1M3ZV9jRXRuZUh1QmhNMkZESDRFUEEybEpWWk5tUk1GSHZmbjQzZWU5UQ?oc=5",
+    "date": "2026-11-23T02:00:00.000Z",
+    "source": "thenational.co.za",
     "score": 4
    },
    {
@@ -63,20 +72,11 @@
    },
    {
     "group": "Rates and bonds",
-    "query": "repo rate South Africa property buyers",
-    "title": "SARB holds repo rate steady: Breathing room for homeowners, buyers - thenational.co.za",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaVU2NFFUbnphSy1YV2Q0TkwzRmdGMmRkMTRzd3ZaQ0hIMnZjZGlXRnVUaFd3RFp5aDg5WkltUS02OVJTTHBwMkp3SmFHNk1YZDkzR1ZhTFFIcjdBQzB3aDhKX3llNGZxeTA4b0swdFVFa21vTUxBMDNRWkt5cUplbzg2T2x3YWlHdzkzVGFGNmhPZTdYSVNHLVBoWndoUUoyNjh4SmxCU3ZYbzA?oc=5",
+    "query": "South Africa interest rate home loans OR bond rates",
+    "title": "WATCH: Sarb announces November repo rate decision - Moneyweb",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ0hiUnY1bTZWZG5CQjVhdUNPeUZ1ZHZjWncwbTZoOXJqOTlVc1JwWVFid2xSSjlhY1RFOEhValpqTlB1TTF2SjI5eF9GanVzZjdieVlsSE94VFlJLWdWdDhKRUIwYVJRVjhadDVXZXFXcmpVTG0wd0taZ1VFdmNkSDBYZmhxWGNfcFp2V2diWHZ0alluYWc?oc=5",
     "date": "2026-11-19T08:00:00.000Z",
-    "source": "thenational.co.za",
-    "score": 3
-   },
-   {
-    "group": "Demand",
-    "query": "semigration Gauteng property OR estate living Johannesburg",
-    "title": "Goodbye Cape Town – another reverse semigration wave hitting South Africa - BusinessTech",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTkNKb05jcHRFWDJBbzBkWGQwVVpwQ2s0T0c1Tm90UDNNb2NJNmluMGVZclAzeFNJTmQyZElzaU9pNGFjY1JNUG9sSmlGZXFmRmFodzZfWDh6QVh1WEtJLXQ3bVJUZ0I3WEd2NTJsa3JSbE05Mk5pNG9xcGt4aFZRbV9WdnVpNGpyOFhzd0hYdS1FR3R3S3JGUGVJMmdCbml1am9QV3FuQktaYUZRZ3daT0FSSjBDRFlwSS1HMS1B?oc=5",
-    "date": "2026-11-14T08:00:00.000Z",
-    "source": "BusinessTech",
+    "source": "Moneyweb",
     "score": 3
    }
   ],
@@ -110,7 +110,7 @@
    "theme": "Buyers",
    "hook": "First-time buyer? Start here.",
    "body": "Deposit, transfer costs, bond approval - the three things that catch first-time buyers. We walk you through all of it before you sign anything.",
-   "based_on": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSi11SHlYMExSTm9JQ296MlZoYlRqRURidzJ1cXd5SHJOY0pyZjdsdFhnY1NwU3JkYWdYMDlaLVBKMldIOFNadjhHRjkwZXJnSzd6cG5lS21USEd4S1o1a2V6TmlWTlNKbkdHZEtrMzhDRDAwVnpBbDJSOGJ6SlBSLXB0V2VxTEJMZTBHeVJCT2lDWmhUTlhCbHhjRWs4dWVnU3h6ZVV2ZTl0Nzc4VG0tXzdXMA?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWnlDS2ZYOFhQZzZNaDJCdF8tUW5IUjU3dnpteXdmM2x6MUhWVEIyV0Vmd285QmNJOTFmRi1UdVhoV3FaOFM1RVVlOGJnM3psSXg3Zk9CYVpuOGlRVHlnR05ZcDBXUUdtYnZKLXBid2Q1NXZHeHI1S20xMHFwbDVPMjNSRXpZQmJlSTJRQ1M3ZV9jRXRuZUh1QmhNMkZESDRFUEEybEpWWk5tUk1GSHZmbjQzZWU5UQ?oc=5",
    "channels": [
     "facebook",
     "instagram"
@@ -121,7 +121,7 @@
    "theme": "Demand",
    "hook": "The Joburg market is moving.",
    "body": "Good listings are moving fast this month. If you are buying or selling, timing matters more than price talk. Message us for a free valuation.",
-   "based_on": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORzJadVVZcUJwTURaZ25vZG9SNWtvUm84dXk0WE9uZ1o0UzZsV3hBRVFfRGF2SUFvZVZXUHIxbDFPU2xhU2FFQ1VibThQME5jUzdwSHlQZUlPOF8yand2ZU9TdEFBMGFNWmpMT2ZwcnZpOGdvSmN0NExQWmEydE5rbHJuUkdYZlQ5enVvUzFZYlZLYndRNDBaUy1haw?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSi11SHlYMExSTm9JQ296MlZoYlRqRURidzJ1cXd5SHJOY0pyZjdsdFhnY1NwU3JkYWdYMDlaLVBKMldIOFNadjhHRjkwZXJnSzd6cG5lS21USEd4S1o1a2V6TmlWTlNKbkdHZEtrMzhDRDAwVnpBbDJSOGJ6SlBSLXB0V2VxTEJMZTBHeVJCT2lDWmhUTlhCbHhjRWs4dWVnU3h6ZVV2ZTl0Nzc4VG0tXzdXMA?oc=5",
    "channels": [
     "facebook",
     "instagram"
