@@ -2,7 +2,7 @@
  "business": "pilot-7f3a",
  "business_name": "Pilot restaurant",
  "area": "Johannesburg / Sandton / Woodmead",
- "generated_at": "2026-11-29T20:28:17.154Z",
+ "generated_at": "2026-11-30T08:11:44.224Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -18,6 +18,15 @@
    },
    {
     "group": "Costs",
+    "query": "restaurant food prices South Africa OR food inflation South Africa",
+    "title": "Woolworths Food rolling out takeaway stores across South Africa - Daily Investor",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRXdWS2Npc1VZWC1obU5zek5mZXZQMXJaVnJyQmpfTGE2bWt6NkJZUnhveGZSNWZtS2lqeXN4WEN3ME1ydUdwMVQyMnh3eE9XZGNVT01xelRCU1pHYURfdC1ENVlESWpURkxIMmMwaXVrVTFMNERTTzlIazcyNXRENzdOaGQxSllNYklvbllId1dZdGNQcXZNMzhIOXhPTnBoMVlHemJ5RQ?oc=5",
+    "date": "2026-11-25T09:00:00.000Z",
+    "source": "Daily Investor",
+    "score": 4
+   },
+   {
+    "group": "Costs",
     "query": "load shedding restaurants South Africa",
     "title": "The TV presenter, model, and actor who opened a popular restaurant in South Africa’s richest city - Daily Investor",
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOXpuNDBnMXNtYlJWT0xUZmo0UWxhczVsLUFESWNZZzE5Nk0teG82XzVTVkEzVjJkZ1JrV3QxdWd0cS1RdHJiaFhvMGItRkM2Sk5haFJZdnpiZVJwZUR3Ml85dmtGXzZINTdRcUljaXp6YUhPM2dpbXlnbGZFXzgyRDhTU0dDRF9hU0xGUlNPNnNFVXU3bGhuQS12a1d0UHYwTHBiQXFLQUJIV19XRW9ZZFhvT0JHc2UwUkNHMW5ZYTNWLWVwZWRuVzFLTDZ3TlFvSGgw?oc=5",
@@ -26,22 +35,13 @@
     "score": 4
    },
    {
-    "group": "Events and seasons",
-    "query": "Johannesburg events this month",
-    "title": "Joburg tightens water restrictions as consumers face higher tariffs - Mail & Guardian",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVW03WF9RdVF4S1VjNUJQSEVGalJEcEkyMWZqa1NqLXJtcVJMM3pVQk42RFJObFV4cU5jVkpwc3dRelpfV05RMEtKM3VXSHhoZmpxMXY0RDBadHAzVWVJWVBpTm0yeXRXR2p6UUtuRXBRMnNNSG5XUlBDdWVRMW9lYTFJa29yNlFiWUtFQ2luelZXSDllTmM0Yjhfbmx6Qk9CNWhlc2g2YlgzYVU0dC1rZTIzV2hVZw?oc=5",
-    "date": "2026-11-18T08:00:00.000Z",
-    "source": "Mail & Guardian",
-    "score": 4
-   },
-   {
     "group": "Costs",
-    "query": "load shedding restaurants South Africa",
-    "title": "Once unthinkable: SA goes 546 days without load shedding - The Citizen",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYlBWd2cxckZxNHlNZTlrU0ZDTnI3ZXZBd2JMdWR3ODRHMExLamc0OEhkaVNXTzV4SDVWeDJ4OG5Cd0JaaUN0dUJDVmJ5WHo4QWUxUXNfbmFBLXdjQlV4cGQ0cF9FNHpOeGp3QlVTdkhSdS1xeVQtcWRsenJXa1JEYVJJZVVKbTN3REotMEx3Q1FxblRiaFRVejFEZklBQzFSM19Ld0FHOFM?oc=5",
-    "date": "2026-11-16T08:00:00.000Z",
-    "source": "The Citizen",
-    "score": 4
+    "query": "electricity tariff increase restaurants South Africa",
+    "title": "Powerful El Niño threatens global growth as food prices and energy costs face fresh pressure - IOL",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONEZrVS0xdXA1eTktaWo3QXlpZVU2WHB0UFMydzg0bmNZSWdHRExyYjQ1cnlvX2NkQkNLYkJ2ZFJ3MUpscFBSd1gwWFNWa1hoOW9FZDhRVjBMcnBiZWRfVXQ3d3UwckZXWlVPMDhXQzB3WUhCOWp0aHozbmdxU3BqMXBOUUFNdHV6RnVJTTZsLWhKSmF0WDQ4N3RXU2JCdGx2cWlRUWZ5MWlnYU5fd3A5Yktwd3daR3djUXlPQ0RZSXFSdUxyVURTTUYzd19zSE1aRHMwNw?oc=5",
+    "date": "2026-11-30T04:57:33.000Z",
+    "source": "IOL",
+    "score": 3
    },
    {
     "group": "Costs",
@@ -72,11 +72,11 @@
    },
    {
     "group": "Costs",
-    "query": "restaurant food prices South Africa OR food inflation South Africa",
-    "title": "Ag and Food Statistics: Charting the Essentials - Food Prices and Spending - USDA (.gov)",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMzRpbjI2NjVzQ2hVX2lCM1RaQnhZNzkzdkw2YjZCdTR4cjlUb0hvRk9MeEpkOHAtaklkclhXbUt6d1YxUUxHeHlOeExwOFZhY0R0QUhaQXlfdHl6UnZoTWNSQy1LVVNucUQ3eWdtQTdvNjg5ajJ0VF93LS1GWFhWbG91alMxQ2Zkcm90cW93Y0hoTVBLQWdhbHJmRlRlMlhGMmkyS25fV1VERDNnVXc?oc=5",
-    "date": "2026-11-17T08:00:00.000Z",
-    "source": "USDA (.gov)",
+    "query": "load shedding restaurants South Africa",
+    "title": "Once unthinkable: SA goes 546 days without load shedding - The Citizen",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYlBWd2cxckZxNHlNZTlrU0ZDTnI3ZXZBd2JMdWR3ODRHMExLamc0OEhkaVNXTzV4SDVWeDJ4OG5Cd0JaaUN0dUJDVmJ5WHo4QWUxUXNfbmFBLXdjQlV4cGQ0cF9FNHpOeGp3QlVTdkhSdS1xeVQtcWRsenJXa1JEYVJJZVVKbTN3REotMEx3Q1FxblRiaFRVejFEZklBQzFSM19Ld0FHOFM?oc=5",
+    "date": "2026-11-16T08:00:00.000Z",
+    "source": "The Citizen",
     "score": 3
    }
   ],
@@ -97,8 +97,8 @@
   {
    "theme": "Costs",
    "hook": "Prices are moving, here is how we keep your plate fair.",
-   "body": "You have seen the headlines: \"The TV presenter, model, and actor who opened a popular restaurant in South Africa’s richest city\". We are keeping our menu honest and our portions generous. Come in this week and taste the difference.",
-   "based_on": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOXpuNDBnMXNtYlJWT0xUZmo0UWxhczVsLUFESWNZZzE5Nk0teG82XzVTVkEzVjJkZ1JrV3QxdWd0cS1RdHJiaFhvMGItRkM2Sk5haFJZdnpiZVJwZUR3Ml85dmtGXzZINTdRcUljaXp6YUhPM2dpbXlnbGZFXzgyRDhTU0dDRF9hU0xGUlNPNnNFVXU3bGhuQS12a1d0UHYwTHBiQXFLQUJIV19XRW9ZZFhvT0JHc2UwUkNHMW5ZYTNWLWVwZWRuVzFLTDZ3TlFvSGgw?oc=5",
+   "body": "You have seen the headlines: \"Woolworths Food rolling out takeaway stores across South Africa\". We are keeping our menu honest and our portions generous. Come in this week and taste the difference.",
+   "based_on": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRXdWS2Npc1VZWC1obU5zek5mZXZQMXJaVnJyQmpfTGE2bWt6NkJZUnhveGZSNWZtS2lqeXN4WEN3ME1ydUdwMVQyMnh3eE9XZGNVT01xelRCU1pHYURfdC1ENVlESWpURkxIMmMwaXVrVTFMNERTTzlIazcyNXRENzdOaGQxSllNYklvbllId1dZdGNQcXZNMzhIOXhPTnBoMVlHemJ5RQ?oc=5",
    "channels": [
     "facebook",
     "instagram"
