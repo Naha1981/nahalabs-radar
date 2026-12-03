@@ -2,11 +2,20 @@
  "business": "pilot-7f3a",
  "business_name": "Pilot restaurant",
  "area": "Johannesburg / Sandton / Woodmead",
- "generated_at": "2026-12-02T02:16:30.513Z",
+ "generated_at": "2026-12-03T07:09:16.272Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
   "items": [
+   {
+    "group": "Events and seasons",
+    "query": "Johannesburg events this month",
+    "title": "Things to do in Joburg this weekend: Festivals, Christmas markets and live entertainment - IOL",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUVpPaXVjbUV5US1IaXBzcEhVakhzTXhkNVVrTHBQZTQ5dEpkT1V5UlFWY2xqU195QjN3czVhblYtcVQxUVQ2UEY3SzhrOVlxZUk5UVlyMU12U0x1OUl6MDNROE9OY2lYWW1MejFoVWdLbS01TUVsRDFJTnhjc2JHZzZNNmIxM1dFaGd5NDZzZENFbGRXU0FuUVZWNTU4NkFaeGFWUEpDX3MyQkZ4NlRPZ29GTXpfM1hlbjktY040TnFkMlhD?oc=5",
+    "date": "2026-12-03T04:01:40.000Z",
+    "source": "IOL",
+    "score": 4
+   },
    {
     "group": "Dining and demand",
     "query": "Johannesburg restaurant bookings OR dining out trends",
@@ -17,21 +26,21 @@
     "score": 4
    },
    {
-    "group": "Costs",
-    "query": "electricity tariff increase restaurants South Africa",
-    "title": "South African food inflation rose slightly in October but stayed well below headline inflation - Engineering News",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZmh2eWtfVDh3QlF4WGVBVEJ4OVpjcEhZWkJPUnFoNFNsWVhhVU1xRFVuWnFydHQtYVVmbjIwZTYzUmY4MXl3d0MwYlMzRkV0YmM3WVBSRVBEVjNYQ3lNcmFMWmt3QmY3dm5EZDVQOHRkbEUxZy1iVHlDRXZ0QzZvWm5nMHg0a0xSa2hPZHhkcXdiRFRwdWR0TTJ6RkJTQzNmMDA1UnhfT2dtTmgzWFBPVHZTcG93WjR2SWIxOFk4Z1BRakp3ZjU3MUNyZ2lNeVFaeXBSMThyWlJxY0V0bFNlWg?oc=5",
-    "date": "2026-11-30T13:02:00.000Z",
-    "source": "Engineering News",
-    "score": 4
-   },
-   {
     "group": "Events and seasons",
     "query": "Johannesburg festive season dining OR Christmas functions restaurants",
     "title": "8 child-friendly Christmas events in Joburg this festive season - Time Out Worldwide",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUndZaXlxT081UGhJNFd5bXFNUFF1elladEgtZWhUb01tQk1FZWhBUU1vaU54d0JfNjRXdTBxVEF1RmtkbU9WNUN1SzB0WVhaa2RjbVB6VzN2Uy1WNnFKUVJheXREbXl1Y0tvczJDMDJSQTA5c0ljcWJrZjZ4OTF3V0pRZDYyNW1iM1ZsN1N1Uk94Zmh4YTdrVGoxZEdISGpsOC1OMTFzZjk?oc=5",
     "date": "2026-11-29T22:00:00.000Z",
     "source": "Time Out Worldwide",
+    "score": 4
+   },
+   {
+    "group": "Events and seasons",
+    "query": "Johannesburg festive season dining OR Christmas functions restaurants",
+    "title": "Melrose Arch Brings Festive Music, Entertainment and Christmas Cheer to Johannesburg - Underground Press",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMlBqY2VMZjc3WlhfZjVMUk5KQlFlTHBHNko4UFQ2WmVZcFlMTzY2VWVIdDRkaGVuYjBwYW5BUkNVZkNGNXdqREpJRXlEVVJ6eldpaDZHel9VSGlBYy1vRldBdEI2dzNtTFdvbDJaa1JiQlY3ZnFOcGZhTDI5VWlwbjVwOFZKT1hIRmpGTDV0djhqWmRsNUJvREROWGlRZ3c?oc=5",
+    "date": "2026-11-24T07:02:56.000Z",
+    "source": "Underground Press",
     "score": 4
    },
    {
@@ -46,37 +55,28 @@
    {
     "group": "Costs",
     "query": "electricity tariff increase restaurants South Africa",
-    "title": "Low annual food inflation offers little relief as basic expenses outpace incomes - Daily Maverick",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb3QzeG5QVmxMbS1WWFQ4WkhIQmFiYlY5TlJLdGtfcTRGN29td1RCWlBSanRraEFkSThReFBjOUdsdjhTUGZnR1FJdzFBRXo4aF9uWWZTZFdKWmtQXzJPQTRqelFlYWdyUHdLamM0NmhhS3NxVE1fYXlGanRmZ0h3V05STGtwdko2NzVVZW51MjdhckhKS3VMRnlpUGFuUWY4cDdqekQtU09jcTgtUE9HT0tBeFp0eDE0SS0xekJFalpZMmVPUE1mVw?oc=5",
-    "date": "2026-11-27T09:19:53.000Z",
-    "source": "Daily Maverick",
-    "score": 3
+    "title": "SA’s food inflation remains low despite edging higher - Bizcommunity",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbWhQUGMyTWFaNTJyTkFVZmRjdm11T0l0a0U0WEd3SmZRWVRoUFlQcEZwNVNwTkZDRWF0aDhaQ3pJc1N5VkxEUnFwMWtmaVoxU3ZKX0dyX2pkYkxTaXRXNEl0QXhBUkdvVlB6UFptWUhHaXhGTklTMXd0TnVmS3JRdnoyWGFWQ2xLaEhVbXhuVWVHRFdFVS1uUTVyeGZvdw?oc=5",
+    "date": "2026-11-19T08:00:00.000Z",
+    "source": "Bizcommunity",
+    "score": 4
    },
    {
     "group": "Dining and demand",
     "query": "Sandton restaurants new opening OR best restaurants",
     "title": "Nelson Mandela Square Unveils New Shopping, Dining and Lifestyle Experiences - Underground Press",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNXzRwOEtmWExkbHV2MUZfN2g0bmF5SzU3NHNpQk9MTmg3ekZnZE5ILW5MZFVHZjkwbW9JS2ktWnRBZFAxeWYzTjBSeUxyOXJqcUdPNjZ6cWtqV2FQSENSXzF0d2l6bzZOSW05U3RwSU9fbHZuRWRKZmxvTHVHdFp0MWw1cHFpYUV2c1E4cjVLYVNqMjlFOXN3UW4xeWJieHBwOHhNZnZuWQ?oc=5",
-    "date": "2026-11-23T10:21:42.000Z",
+    "date": "2026-11-23T08:00:00.000Z",
     "source": "Underground Press",
     "score": 3
    },
    {
     "group": "Costs",
     "query": "electricity tariff increase restaurants South Africa",
-    "title": "Global energy crisis sharpens Africa's push for electricity access - Mail & Guardian",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSkNaVGY4Uy03SUFDRDJPbDdJa0JJa2tXVTYyOVBiYU55QVA1Y05rZ1QtMlpxbHIxa3pwNmY0TUplVVotWVI2SzUxWTdrUkphOXZSR3pINnp4QlNTT2wtb3FvakFHdHJPd2FsSlZhdDlyV25GNXljQWdvMldZVlN1VDA5NExOc1BJNnRlb1QteTRjMkdkeEs2V3dGbWZtWmpTaE5UOG4tZEJ1clRmZGw0Z1BGWF8?oc=5",
-    "date": "2026-11-20T08:00:00.000Z",
-    "source": "Mail & Guardian",
-    "score": 3
-   },
-   {
-    "group": "Events and seasons",
-    "query": "Johannesburg events this month",
-    "title": "Sporting Events to Look Forward to this Weekend - Good Things Guy",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CLTliZmhrbmk2bU95ZGRfS21nNC1WVVBFTWlQSFpEdkpVaVFUdTRUSk82dUM2XzZHTWhRSXZuMGRPbkNKTklwNXNmWXpnRmltMUZIYXM5N1IyNzN1MzlkRGI0VWNvMldYM2dj?oc=5",
-    "date": "2026-11-20T08:00:00.000Z",
-    "source": "Good Things Guy",
+    "title": "Powerful El Niño threatens global growth as food prices and energy costs face fresh pressure - IOL",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONEZrVS0xdXA1eTktaWo3QXlpZVU2WHB0UFMydzg0bmNZSWdHRExyYjQ1cnlvX2NkQkNLYkJ2ZFJ3MUpscFBSd1gwWFNWa1hoOW9FZDhRVjBMcnBiZWRfVXQ3d3UwckZXWlVPMDhXQzB3WUhCOWp0aHozbmdxU3BqMXBOUUFNdHV6RnVJTTZsLWhKSmF0WDQ4N3RXU2JCdGx2cWlRUWZ5MWlnYU5fd3A5Yktwd3daR3djUXlPQ0RZSXFSdUxyVURTTUYzd19zSE1aRHMwNw?oc=5",
+    "date": "2026-11-21T08:00:00.000Z",
+    "source": "IOL",
     "score": 3
    }
   ],
@@ -97,8 +97,8 @@
   {
    "theme": "Costs",
    "hook": "Prices are moving, here is how we keep your plate fair.",
-   "body": "You have seen the headlines: \"South African food inflation rose slightly in October but stayed well below headline inflation\". We are keeping our menu honest and our portions generous. Come in this week and taste the difference.",
-   "based_on": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZmh2eWtfVDh3QlF4WGVBVEJ4OVpjcEhZWkJPUnFoNFNsWVhhVU1xRFVuWnFydHQtYVVmbjIwZTYzUmY4MXl3d0MwYlMzRkV0YmM3WVBSRVBEVjNYQ3lNcmFMWmt3QmY3dm5EZDVQOHRkbEUxZy1iVHlDRXZ0QzZvWm5nMHg0a0xSa2hPZHhkcXdiRFRwdWR0TTJ6RkJTQzNmMDA1UnhfT2dtTmgzWFBPVHZTcG93WjR2SWIxOFk4Z1BRakp3ZjU3MUNyZ2lNeVFaeXBSMThyWlJxY0V0bFNlWg?oc=5",
+   "body": "You have seen the headlines: \"The TV presenter, model, and actor who opened a popular restaurant in South Africa’s richest city\". We are keeping our menu honest and our portions generous. Come in this week and taste the difference.",
+   "based_on": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOXpuNDBnMXNtYlJWT0xUZmo0UWxhczVsLUFESWNZZzE5Nk0teG82XzVTVkEzVjJkZ1JrV3QxdWd0cS1RdHJiaFhvMGItRkM2Sk5haFJZdnpiZVJwZUR3Ml85dmtGXzZINTdRcUljaXp6YUhPM2dpbXlnbGZFXzgyRDhTU0dDRF9hU0xGUlNPNnNFVXU3bGhuQS12a1d0UHYwTHBiQXFLQUJIV19XRW9ZZFhvT0JHc2UwUkNHMW5ZYTNWLWVwZWRuVzFLTDZ3TlFvSGgw?oc=5",
    "channels": [
     "facebook",
     "instagram"
@@ -109,7 +109,7 @@
    "theme": "Events",
    "hook": "Plan your next get-together with us.",
    "body": "The festive season is close and Joburg is busy. Book your table or your office function early, we will hold the best seats for you. Message us on WhatsApp to reserve.",
-   "based_on": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUndZaXlxT081UGhJNFd5bXFNUFF1elladEgtZWhUb01tQk1FZWhBUU1vaU54d0JfNjRXdTBxVEF1RmtkbU9WNUN1SzB0WVhaa2RjbVB6VzN2Uy1WNnFKUVJheXREbXl1Y0tvczJDMDJSQTA5c0ljcWJrZjZ4OTF3V0pRZDYyNW1iM1ZsN1N1Uk94Zmh4YTdrVGoxZEdISGpsOC1OMTFzZjk?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUVpPaXVjbUV5US1IaXBzcEhVakhzTXhkNVVrTHBQZTQ5dEpkT1V5UlFWY2xqU195QjN3czVhblYtcVQxUVQ2UEY3SzhrOVlxZUk5UVlyMU12U0x1OUl6MDNROE9OY2lYWW1MejFoVWdLbS01TUVsRDFJTnhjc2JHZzZNNmIxM1dFaGd5NDZzZENFbGRXU0FuUVZWNTU4NkFaeGFWUEpDX3MyQkZ4NlRPZ29GTXpfM1hlbjktY040TnFkMlhD?oc=5",
    "channels": [
     "facebook",
     "instagram"
