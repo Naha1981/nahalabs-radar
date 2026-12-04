@@ -2,18 +2,18 @@
  "business": "nesthaven",
  "business_name": "NestHaven Properties",
  "area": "Johannesburg / Sandton",
- "generated_at": "2026-12-03T07:09:18.665Z",
+ "generated_at": "2026-12-04T07:52:33.977Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
   "items": [
    {
-    "group": "Demand",
-    "query": "first time home buyers South Africa OR property demand Gauteng",
-    "title": "Gauteng’s property market is moving, but sellers need to understand the new rules - The Citizen",
-    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYTRHMmxVTlkxdHV2M3pUMG5PXzFSQ0d5UXpheHZOUFY1SkFoTXBXVTluZ0RiVGl6V25ob29LWDFCWWQtd01FQXdDU25IZVVxcDVBZWQ5MDNIeDRMUUZDTXNfa19LanpEUmRmS0FaVDZZWWxKd3B2TjM3dWFIZkgzUl96MFZ2bHExRVBwY04xTjZ6SmtkVHFQV1lPT212VkdtWER6Vmdtd1RtTkE0MUZkUWk1Z25aLURFNVpoTFZFMFVfNFk5VzZnbllqYTZJMW1BSDloYVN5RFpfSExtYWV3bDBlbnpNdmNo?oc=5",
-    "date": "2026-12-01T01:12:46.000Z",
-    "source": "The Citizen",
+    "group": "Rates and bonds",
+    "query": "repo rate South Africa property buyers",
+    "title": "South African Mortgages: SARB Review and House Prices - businessnewssouthafrica.co.za",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHRlNjBwYXp1VHctUkdkX1UzRjhlLWVGcmdMLVhTVnRxV1BSRGp1VXBteFNWOTBUVm9iT0YzSW5PM3dERHFNYTA4YTloQldLdTJoN2dHSEN1enZlU2k1TzRXMklkUGhiT0NWZVdXZUNRenhPLXA3R3BUNTdTRGM0SEMyaTB3c0otSWxNdUlnanR1elc1MXUxR0tBbG1MMDYzSDE0VFN1QVplQQ?oc=5",
+    "date": "2026-12-03T09:36:06.000Z",
+    "source": "businessnewssouthafrica.co.za",
     "score": 4
    },
    {
@@ -23,15 +23,6 @@
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ0gwS3N0UjFOcmpmR3czTG1xeWdKS0YxYWZ0YnBZUmJIZHVRaTY2Sk1rQlkwT0JCekJUcmprdHlDOGduQzVndENrVUZXeDluQm5nc1dHWUVERXRITnZYZ1dIYjdhbC1BTkdaT2RGRWZ3akQzNDVCMGtwdGl3QTF6SWo0enFEREE0QXpQRDZVTmg3Qy1TaThnZnUyejAxV1BFNkJPbGtmajc0T2tIV1dweEt1emw5amh6TWxXZXlacF94ckx6U25sZU5Pd2s?oc=5",
     "date": "2026-11-28T06:06:08.000Z",
     "source": "IOL",
-    "score": 4
-   },
-   {
-    "group": "Demand",
-    "query": "first time home buyers South Africa OR property demand Gauteng",
-    "title": "Location, location, education: What's driving Gauteng's property market? - HOT 102.7FM",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd0ZqZWhLYkdCWmtqczZXYXIwak9hc21jTnI1X0xpT19kNk9uTVBnZElrMmF3bksxZTA0cFV2aXFuVXgwRXlyWHJfRDAydlFReXgwYnZfYXRJWFkzd3M3NFRKMnJCYUxXY21kVTBTWWh5QXFHLWhZNUp3Z1c5azlnVlBra3c3YUNJcmkyajdhdlR3Tmc2MHNYZ3ZNMGEzajg?oc=5",
-    "date": "2026-11-25T07:23:19.000Z",
-    "source": "HOT 102.7FM",
     "score": 4
    },
    {
@@ -53,39 +44,43 @@
     "score": 4
    },
    {
-    "group": "Rates and bonds",
-    "query": "South Africa interest rate home loans OR bond rates",
-    "title": "How much could another rate hike add to your bond? - thenational.co.za",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUkJNQzQtUjRxcC1sWkJOVWhUTklyYUg3MDJweWtId0NMWkx2S2FzVGxqQnFSUkRObENVOFFsSS05UjdlblZ6cXAxVUtoeTRodmVGSlluVXJQS0JVOHVOWlR5c1I3NGtxc1NKbkFFdG5ZLW1xc1dwOEhzMDZ6SWlOTmlNcktxR2xNY29ZczlUR2RSUWFzS1FV?oc=5",
-    "date": "2026-11-22T02:00:00.000Z",
-    "source": "thenational.co.za",
+    "group": "Demand",
+    "query": "semigration Gauteng property OR estate living Johannesburg",
+    "title": "More Cape Town households are heading back to Gauteng - Joburg ETC",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWGhjV3lZSnhOUzBmeF9RU1Q4MDdMcjVhRDVaeDI1bTVOQWRGX1dHZjFxQndITWdxUEtXaUVzQWlWMnQ3eG9FY2VuRUtpZkxLSnVkdXA5UVgydnZ2S19DZE1fcEoyNmtKYUVOM29ROTFJQkdBeXpxYlctcmdYWUs0NFhpYml6dEdQYWJINml3?oc=5",
+    "date": "2026-11-15T08:00:00.000Z",
+    "source": "Joburg ETC",
     "score": 3
    },
    {
-    "group": "Rates and bonds",
-    "query": "South Africa interest rate home loans OR bond rates",
-    "title": "WATCH: Sarb announces November repo rate decision - Moneyweb",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ0hiUnY1bTZWZG5CQjVhdUNPeUZ1ZHZjWncwbTZoOXJqOTlVc1JwWVFid2xSSjlhY1RFOEhValpqTlB1TTF2SjI5eF9GanVzZjdieVlsSE94VFlJLWdWdDhKRUIwYVJRVjhadDVXZXFXcmpVTG0wd0taZ1VFdmNkSDBYZmhxWGNfcFp2V2diWHZ0alluYWc?oc=5",
-    "date": "2026-11-19T08:00:00.000Z",
-    "source": "Moneyweb",
+    "group": "Demand",
+    "query": "semigration Gauteng property OR estate living Johannesburg",
+    "title": "Goodbye Cape Town – another reverse semigration wave hitting South Africa - BusinessTech",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTkNKb05jcHRFWDJBbzBkWGQwVVpwQ2s0T0c1Tm90UDNNb2NJNmluMGVZclAzeFNJTmQyZElzaU9pNGFjY1JNUG9sSmlGZXFmRmFodzZfWDh6QVh1WEtJLXQ3bVJUZ0I3WEd2NTJsa3JSbE05Mk5pNG9xcGt4aFZRbV9WdnVpNGpyOFhzd0hYdS1FR3R3S3JGUGVJMmdCbml1am9QV3FuQktaYUZRZ3daT0FSSjBDRFlwSS1HMS1B?oc=5",
+    "date": "2026-11-14T08:00:00.000Z",
+    "source": "BusinessTech",
     "score": 3
    },
    {
-    "group": "Rates and bonds",
-    "query": "repo rate South Africa property buyers",
-    "title": "SARB holds repo rate steady: Breathing room for homeowners, buyers - thenational.co.za",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaVU2NFFUbnphSy1YV2Q0TkwzRmdGMmRkMTRzd3ZaQ0hIMnZjZGlXRnVUaFd3RFp5aDg5WkltUS02OVJTTHBwMkp3SmFHNk1YZDkzR1ZhTFFIcjdBQzB3aDhKX3llNGZxeTA4b0swdFVFa21vTUxBMDNRWkt5cUplbzg2T2x3YWlHdzkzVGFGNmhPZTdYSVNHLVBoWndoUUoyNjh4SmxCU3ZYbzA?oc=5",
-    "date": "2026-11-19T08:00:00.000Z",
-    "source": "thenational.co.za",
+    "group": "Property market",
+    "query": "Johannesburg property market OR house prices",
+    "title": "Access to sought-after schools shapes Gauteng's residential property market - eProp.co.za",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTXNYcjRXaEw3NGdRemg0VzZhSkx2dW1CNVA5WUdkNGoxT3hKSGVqX0M3dWlNUGQxLVl6R0FsZkNNcjJDRkhvd3ZiY0NmRGRTYXBOVjA2eE5OUXlzaHhZUjhJejd2ZnhPNUZqVXBSeUY3elhhMEZkdU5xN3haSmhaR1VwT3dMMWdHMnhybXJURXlCR0k2eGZreGsxTEhQS3BFRFY2endMN3Jjb2dad0dUTjR3RzdsWHBFYUtHRFB4WUt3MEtuVXp2UEdHSQ?oc=5",
+    "date": "2026-11-11T08:00:00.000Z",
+    "source": "eProp.co.za",
+    "score": 3
+   },
+   {
+    "group": "Costs",
+    "query": "municipal rates increase Johannesburg property",
+    "title": "Beyond property development: Rebuilding Johannesburg's productive economy - Polity.org.za",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS3RQQ1NEV2ZhQU5lcWp5WDJSVHROelFUem8tRkg5bDFVZ3d0TXNOaXRiTU1VQmdvMlNoTEFEbnlDdUFhS2xFcWtaT3J3WUlYbDZlOExCWmhabDdXQ2F0TkhIT3pkNGV1WVdpekNuMzNXaEROVXlaSzRxXzNnYjZGc3E0WjdzU0dyQ2NSaThENXQ4X0pIR3dUSFBRX2dOMk1IT2VmRXIxTk4wT3Zvd1k1N2VGeXVBQjA?oc=5",
+    "date": "2026-11-11T08:00:00.000Z",
+    "source": "Polity.org.za",
     "score": 3
    }
   ],
-  "errors": [
-   {
-    "query": "municipal rates increase Johannesburg property",
-    "error": "rss 429"
-   }
-  ]
+  "errors": []
  },
  "whatsapp_engagement": null,
  "post_suggestions": [
@@ -93,7 +88,7 @@
    "theme": "Rates",
    "hook": "What the rate decision means for your bond.",
    "body": "Rates are moving again. Here is what it means in rands on a typical Joburg bond, and whether to fix or stay variable. Ask us, we will work it out for your place.",
-   "based_on": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYTRHMmxVTlkxdHV2M3pUMG5PXzFSQ0d5UXpheHZOUFY1SkFoTXBXVTluZ0RiVGl6V25ob29LWDFCWWQtd01FQXdDU25IZVVxcDVBZWQ5MDNIeDRMUUZDTXNfa19LanpEUmRmS0FaVDZZWWxKd3B2TjM3dWFIZkgzUl96MFZ2bHExRVBwY04xTjZ6SmtkVHFQV1lPT212VkdtWER6Vmdtd1RtTkE0MUZkUWk1Z25aLURFNVpoTFZFMFVfNFk5VzZnbllqYTZJMW1BSDloYVN5RFpfSExtYWV3bDBlbnpNdmNo?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHRlNjBwYXp1VHctUkdkX1UzRjhlLWVGcmdMLVhTVnRxV1BSRGp1VXBteFNWOTBUVm9iT0YzSW5PM3dERHFNYTA4YTloQldLdTJoN2dHSEN1enZlU2k1TzRXMklkUGhiT0NWZVdXZUNRenhPLXA3R3BUNTdTRGM0SEMyaTB3c0otSWxNdUlnanR1elc1MXUxR0tBbG1MMDYzSDE0VFN1QVplQQ?oc=5",
    "channels": [
     "facebook",
     "instagram"
@@ -115,7 +110,7 @@
    "theme": "Buyers",
    "hook": "First-time buyer? Start here.",
    "body": "Deposit, transfer costs, bond approval - the three things that catch first-time buyers. We walk you through all of it before you sign anything.",
-   "based_on": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd0ZqZWhLYkdCWmtqczZXYXIwak9hc21jTnI1X0xpT19kNk9uTVBnZElrMmF3bksxZTA0cFV2aXFuVXgwRXlyWHJfRDAydlFReXgwYnZfYXRJWFkzd3M3NFRKMnJCYUxXY21kVTBTWWh5QXFHLWhZNUp3Z1c5azlnVlBra3c3YUNJcmkyajdhdlR3Tmc2MHNYZ3ZNMGEzajg?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc2RUaVc4M1VsZzdMWk9iSVNXRDQ3WFNuOF9TWC1WRnRjbTJraEc2ZzJXZXJfanc0eksySnhMNjJLelJRa2RaOUt4MmxxMGxYck1qSTVtNlRfN3ZhZWJ5RXVqOEdDdWVVbENFOU93UWNOcEV3YWw2bjlhblhnck1Qdm0yWHFwemowVld0d0dNdVktSnVMa0Zv?oc=5",
    "channels": [
     "facebook",
     "instagram"
@@ -126,7 +121,7 @@
    "theme": "Demand",
    "hook": "The Joburg market is moving.",
    "body": "Good listings are moving fast this month. If you are buying or selling, timing matters more than price talk. Message us for a free valuation.",
-   "based_on": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc2RUaVc4M1VsZzdMWk9iSVNXRDQ3WFNuOF9TWC1WRnRjbTJraEc2ZzJXZXJfanc0eksySnhMNjJLelJRa2RaOUt4MmxxMGxYck1qSTVtNlRfN3ZhZWJ5RXVqOEdDdWVVbENFOU93UWNOcEV3YWw2bjlhblhnck1Qdm0yWHFwemowVld0d0dNdVktSnVMa0Zv?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSi11SHlYMExSTm9JQ296MlZoYlRqRURidzJ1cXd5SHJOY0pyZjdsdFhnY1NwU3JkYWdYMDlaLVBKMldIOFNadjhHRjkwZXJnSzd6cG5lS21USEd4S1o1a2V6TmlWTlNKbkdHZEtrMzhDRDAwVnpBbDJSOGJ6SlBSLXB0V2VxTEJMZTBHeVJCT2lDWmhUTlhCbHhjRWs4dWVnU3h6ZVV2ZTl0Nzc4VG0tXzdXMA?oc=5",
    "channels": [
     "facebook",
     "instagram"
