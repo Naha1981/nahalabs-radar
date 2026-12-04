@@ -2,7 +2,7 @@
  "business": "pilot-7f3a",
  "business_name": "Pilot restaurant",
  "area": "Johannesburg / Sandton / Woodmead",
- "generated_at": "2026-12-04T07:52:31.741Z",
+ "generated_at": "2026-12-04T20:46:28.813Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -35,22 +35,13 @@
     "score": 4
    },
    {
-    "group": "Events and seasons",
-    "query": "Johannesburg festive season dining OR Christmas functions restaurants",
-    "title": "8 child-friendly Christmas events in Joburg this festive season - Time Out Worldwide",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUndZaXlxT081UGhJNFd5bXFNUFF1elladEgtZWhUb01tQk1FZWhBUU1vaU54d0JfNjRXdTBxVEF1RmtkbU9WNUN1SzB0WVhaa2RjbVB6VzN2Uy1WNnFKUVJheXREbXl1Y0tvczJDMDJSQTA5c0ljcWJrZjZ4OTF3V0pRZDYyNW1iM1ZsN1N1Uk94Zmh4YTdrVGoxZEdISGpsOC1OMTFzZjk?oc=5",
-    "date": "2026-11-29T22:00:00.000Z",
-    "source": "Time Out Worldwide",
-    "score": 4
-   },
-   {
     "group": "Costs",
-    "query": "load shedding restaurants South Africa",
-    "title": "The TV presenter, model, and actor who opened a popular restaurant in South Africa’s richest city - Daily Investor",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOXpuNDBnMXNtYlJWT0xUZmo0UWxhczVsLUFESWNZZzE5Nk0teG82XzVTVkEzVjJkZ1JrV3QxdWd0cS1RdHJiaFhvMGItRkM2Sk5haFJZdnpiZVJwZUR3Ml85dmtGXzZINTdRcUljaXp6YUhPM2dpbXlnbGZFXzgyRDhTU0dDRF9hU0xGUlNPNnNFVXU3bGhuQS12a1d0UHYwTHBiQXFLQUJIV19XRW9ZZFhvT0JHc2UwUkNHMW5ZYTNWLWVwZWRuVzFLTDZ3TlFvSGgw?oc=5",
-    "date": "2026-11-20T08:00:00.000Z",
-    "source": "Daily Investor",
-    "score": 4
+    "query": "electricity tariff increase restaurants South Africa",
+    "title": "Industry behind 95% of emissions as El Niño threatens food price relief - IOL",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRDJwc1lXR3RESWV5QUFEdktFZld5ZDlkWUpUQnNUdTdaSmNxYWVrTW5xeWJtRVJjVGlyNUJmSjNtejJwN2d1Y3hFUHg0dWltMHotVEt5MDdaYWw0c3RzbUpONWd1eXdWZFN3RThyTXBIWFJtNFR1OEtPYlIzMk1zX0lVT3hQcEg2MmZYMGNNS2lfNHpVdXh4bUwtbHJBWi05bnpsWGJNakRYSTV4dEs0alhNVGFvT0E?oc=5",
+    "date": "2026-12-04T10:21:34.000Z",
+    "source": "IOL",
+    "score": 3
    },
    {
     "group": "Dining and demand",
@@ -62,12 +53,12 @@
     "score": 3
    },
    {
-    "group": "Events and seasons",
-    "query": "Johannesburg festive season dining OR Christmas functions restaurants",
-    "title": "Christmas Comes to Bedford With Carols, Markets and Festive Experiences - Underground Press",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUpBWkJ6Y1hkcHIwQ2ZqSkZjLUFxS0ZyMnp6cE52aHdKX2RMTzBnVWpxLUpNTjdrdUFQZFByTTFZcXdHdWxQVjFrdzRsTnJ1NmRibnZVZEp0dzVid2lNaURHVEhYVmlEQ3JxTXNCdGVvMlNsS29LNWNIM3NKNGFNOEtidUgwUlJiTFVrZ0hzaw?oc=5",
-    "date": "2026-12-03T08:32:46.000Z",
-    "source": "Underground Press",
+    "group": "Costs",
+    "query": "electricity tariff increase restaurants South Africa",
+    "title": "Basic expenses outpace incomes — low annual food inflation offers little relief - Daily Maverick",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb3QzeG5QVmxMbS1WWFQ4WkhIQmFiYlY5TlJLdGtfcTRGN29td1RCWlBSanRraEFkSThReFBjOUdsdjhTUGZnR1FJdzFBRXo4aF9uWWZTZFdKWmtQXzJPQTRqelFlYWdyUHdLamM0NmhhS3NxVE1fYXlGanRmZ0h3V05STGtwdko2NzVVZW51MjdhckhKS3VMRnlpUGFuUWY4cDdqekQtU09jcTgtUE9HT0tBeFp0eDE0SS0xekJFalpZMmVPUE1mVw?oc=5",
+    "date": "2026-11-27T10:40:08.000Z",
+    "source": "Daily Maverick",
     "score": 3
    },
    {
@@ -78,9 +69,23 @@
     "date": "2026-11-23T08:00:00.000Z",
     "source": "Underground Press",
     "score": 3
+   },
+   {
+    "group": "Costs",
+    "query": "load shedding restaurants South Africa",
+    "title": "The TV presenter, model, and actor who opened a popular restaurant in South Africa’s richest city - Daily Investor",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOXpuNDBnMXNtYlJWT0xUZmo0UWxhczVsLUFESWNZZzE5Nk0teG82XzVTVkEzVjJkZ1JrV3QxdWd0cS1RdHJiaFhvMGItRkM2Sk5haFJZdnpiZVJwZUR3Ml85dmtGXzZINTdRcUljaXp6YUhPM2dpbXlnbGZFXzgyRDhTU0dDRF9hU0xGUlNPNnNFVXU3bGhuQS12a1d0UHYwTHBiQXFLQUJIV19XRW9ZZFhvT0JHc2UwUkNHMW5ZYTNWLWVwZWRuVzFLTDZ3TlFvSGgw?oc=5",
+    "date": "2026-11-20T08:00:00.000Z",
+    "source": "Daily Investor",
+    "score": 3
    }
   ],
-  "errors": []
+  "errors": [
+   {
+    "query": "Johannesburg festive season dining OR Christmas functions restaurants",
+    "error": "rss 429"
+   }
+  ]
  },
  "whatsapp_engagement": {
   "real": true,

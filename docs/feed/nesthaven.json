@@ -2,7 +2,7 @@
  "business": "nesthaven",
  "business_name": "NestHaven Properties",
  "area": "Johannesburg / Sandton",
- "generated_at": "2026-12-04T07:52:33.977Z",
+ "generated_at": "2026-12-04T20:46:31.376Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -44,6 +44,15 @@
     "score": 4
    },
    {
+    "group": "Rates and bonds",
+    "query": "repo rate South Africa property buyers",
+    "title": "2027 Property Outlook for South Africa - Novus Press Bulletin",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbTNKWUFWQzNPV2JfNk11cklBTzluYXJZSV9uQmotOWxxemlfdkxUZWdZTW9saW1GLUZhN3lON3duVl81VWUzZzVvMi1iMXVqQmEyNllMWmRtNEVOMnhrOGh4UFBaYzV4aGFyRHpWZUd0NElpVldZcjJPdkxzSVpQNjBR?oc=5",
+    "date": "2026-11-17T08:00:00.000Z",
+    "source": "Novus Press Bulletin",
+    "score": 3
+   },
+   {
     "group": "Demand",
     "query": "semigration Gauteng property OR estate living Johannesburg",
     "title": "More Cape Town households are heading back to Gauteng - Joburg ETC",
@@ -62,25 +71,21 @@
     "score": 3
    },
    {
-    "group": "Property market",
-    "query": "Johannesburg property market OR house prices",
-    "title": "Access to sought-after schools shapes Gauteng's residential property market - eProp.co.za",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTXNYcjRXaEw3NGdRemg0VzZhSkx2dW1CNVA5WUdkNGoxT3hKSGVqX0M3dWlNUGQxLVl6R0FsZkNNcjJDRkhvd3ZiY0NmRGRTYXBOVjA2eE5OUXlzaHhZUjhJejd2ZnhPNUZqVXBSeUY3elhhMEZkdU5xN3haSmhaR1VwT3dMMWdHMnhybXJURXlCR0k2eGZreGsxTEhQS3BFRFY2endMN3Jjb2dad0dUTjR3RzdsWHBFYUtHRFB4WUt3MEtuVXp2UEdHSQ?oc=5",
-    "date": "2026-11-11T08:00:00.000Z",
-    "source": "eProp.co.za",
-    "score": 3
-   },
-   {
-    "group": "Costs",
-    "query": "municipal rates increase Johannesburg property",
-    "title": "Beyond property development: Rebuilding Johannesburg's productive economy - Polity.org.za",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS3RQQ1NEV2ZhQU5lcWp5WDJSVHROelFUem8tRkg5bDFVZ3d0TXNOaXRiTU1VQmdvMlNoTEFEbnlDdUFhS2xFcWtaT3J3WUlYbDZlOExCWmhabDdXQ2F0TkhIT3pkNGV1WVdpekNuMzNXaEROVXlaSzRxXzNnYjZGc3E0WjdzU0dyQ2NSaThENXQ4X0pIR3dUSFBRX2dOMk1IT2VmRXIxTk4wT3Zvd1k1N2VGeXVBQjA?oc=5",
-    "date": "2026-11-11T08:00:00.000Z",
-    "source": "Polity.org.za",
+    "group": "Demand",
+    "query": "first time home buyers South Africa OR property demand Gauteng",
+    "title": "Good schools, greater demand: The suburbs attracting Gauteng’s family homebuyers - Bizcommunity",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVURuR1JfOGlxeTIzM1p3Q3E0dFA1R2ZNLURTRmFMWlFWRjdLVmFWT1U3dC1qdERBZGJuQkZZeGVfdmlWZUxYVUlMZ2YxLU9MRkZGZkVrVXRlSVpoWEl3TjVta25lcnEyaTE2Yy1mNW43anpsRHNQdWFKZm1CMHRfTWl4T3VFZFNzOXhpZjREVW1qaUl4UHVmNXVjRm0wSVZXaUdIV1NxQ01KVGtTbnl3Z2hWSWZSdW5TYkllTkNlWQ?oc=5",
+    "date": "2026-11-13T08:00:00.000Z",
+    "source": "Bizcommunity",
     "score": 3
    }
   ],
-  "errors": []
+  "errors": [
+   {
+    "query": "Sandton apartments for sale OR to rent",
+    "error": "rss 429"
+   }
+  ]
  },
  "whatsapp_engagement": null,
  "post_suggestions": [
