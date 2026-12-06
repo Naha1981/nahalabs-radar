@@ -2,7 +2,7 @@
  "business": "nesthaven",
  "business_name": "NestHaven Properties",
  "area": "Johannesburg / Sandton",
- "generated_at": "2026-12-05T20:26:25.042Z",
+ "generated_at": "2026-12-06T07:26:49.148Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -10,10 +10,10 @@
    {
     "group": "Rates and bonds",
     "query": "repo rate South Africa property buyers",
-    "title": "South African Mortgages: SARB Review and House Prices - businessnewssouthafrica.co.za",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHRlNjBwYXp1VHctUkdkX1UzRjhlLWVGcmdMLVhTVnRxV1BSRGp1VXBteFNWOTBUVm9iT0YzSW5PM3dERHFNYTA4YTloQldLdTJoN2dHSEN1enZlU2k1TzRXMklkUGhiT0NWZVdXZUNRenhPLXA3R3BUNTdTRGM0SEMyaTB3c0otSWxNdUlnanR1elc1MXUxR0tBbG1MMDYzSDE0VFN1QVplQQ?oc=5",
-    "date": "2026-12-03T09:36:06.000Z",
-    "source": "businessnewssouthafrica.co.za",
+    "title": "Bruised but unbroken: SA property waits out the trough - Property Wheel",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMjZKWUNsajRUeEZKdDF3Sm1NZXFScDU4ajJHdnFNTUZEOEdoZlotY0dLRmxKWVBQUi1paHpRT1ZGeEE1ZTd6cWpDbk9vVG5XMm1IMnFyN0t2UXZ2Yk5TVmFlY1FaSUtVbDB3cnAzOFB5ZkpScmdfVG9Ga3lqa1FQV0JxVURhZFo2ZFltenRVaGpDeEZu?oc=5",
+    "date": "2026-12-04T11:43:32.000Z",
+    "source": "Property Wheel",
     "score": 4
    },
    {
@@ -28,9 +28,9 @@
    {
     "group": "Costs",
     "query": "property transfer costs South Africa OR conveyancing fees",
-    "title": "Transfer Property After Death in South Africa (2026): Executor's Practical Guide - Global Advisory Experts",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc2RUaVc4M1VsZzdMWk9iSVNXRDQ3WFNuOF9TWC1WRnRjbTJraEc2ZzJXZXJfanc0eksySnhMNjJLelJRa2RaOUt4MmxxMGxYck1qSTVtNlRfN3ZhZWJ5RXVqOEdDdWVVbENFOU93UWNOcEV3YWw2bjlhblhnck1Qdm0yWHFwemowVld0d0dNdVktSnVMa0Zv?oc=5",
-    "date": "2026-11-23T08:47:58.000Z",
+    "title": "FIC Compliance South Africa: A Practical Guide for Conveyancers and Estate Agents - Global Advisory Experts",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWU1MeE1PTW9DdURXcnRDS210ald3eDhTMHZMaWQyYjZHR0xuSFhJbnJOU0ZvUW5TdHBxdmN1VW9XWUJ5MWo4SkhvLXZXOEJ0bVNacHhWSkNrZldQcXJhNURGNnNoaFJpa241NjlTclZpaHhoaXc2NVhvVmtIRDlEcXJYVGNyREs1T1M0UnZiM1p1UUZEb21zYw?oc=5",
+    "date": "2026-11-23T03:22:40.000Z",
     "source": "Global Advisory Experts",
     "score": 4
    },
@@ -62,8 +62,8 @@
     "score": 3
    },
    {
-    "group": "Rates and bonds",
-    "query": "repo rate South Africa property buyers",
+    "group": "Demand",
+    "query": "first time home buyers South Africa OR property demand Gauteng",
     "title": "2027 Property Outlook for South Africa - Novus Press Bulletin",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbTNKWUFWQzNPV2JfNk11cklBTzluYXJZSV9uQmotOWxxemlfdkxUZWdZTW9saW1GLUZhN3lON3duVl81VWUzZzVvMi1iMXVqQmEyNllMWmRtNEVOMnhrOGh4UFBaYzV4aGFyRHpWZUd0NElpVldZcjJPdkxzSVpQNjBR?oc=5",
     "date": "2026-11-17T08:00:00.000Z",
@@ -88,7 +88,7 @@
    "theme": "Rates",
    "hook": "What the rate decision means for your bond.",
    "body": "Rates are moving again. Here is what it means in rands on a typical Joburg bond, and whether to fix or stay variable. Ask us, we will work it out for your place.",
-   "based_on": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHRlNjBwYXp1VHctUkdkX1UzRjhlLWVGcmdMLVhTVnRxV1BSRGp1VXBteFNWOTBUVm9iT0YzSW5PM3dERHFNYTA4YTloQldLdTJoN2dHSEN1enZlU2k1TzRXMklkUGhiT0NWZVdXZUNRenhPLXA3R3BUNTdTRGM0SEMyaTB3c0otSWxNdUlnanR1elc1MXUxR0tBbG1MMDYzSDE0VFN1QVplQQ?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMjZKWUNsajRUeEZKdDF3Sm1NZXFScDU4ajJHdnFNTUZEOEdoZlotY0dLRmxKWVBQUi1paHpRT1ZGeEE1ZTd6cWpDbk9vVG5XMm1IMnFyN0t2UXZ2Yk5TVmFlY1FaSUtVbDB3cnAzOFB5ZkpScmdfVG9Ga3lqa1FQV0JxVURhZFo2ZFltenRVaGpDeEZu?oc=5",
    "channels": [
     "facebook",
     "instagram"
@@ -110,7 +110,7 @@
    "theme": "Buyers",
    "hook": "First-time buyer? Start here.",
    "body": "Deposit, transfer costs, bond approval - the three things that catch first-time buyers. We walk you through all of it before you sign anything.",
-   "based_on": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc2RUaVc4M1VsZzdMWk9iSVNXRDQ3WFNuOF9TWC1WRnRjbTJraEc2ZzJXZXJfanc0eksySnhMNjJLelJRa2RaOUt4MmxxMGxYck1qSTVtNlRfN3ZhZWJ5RXVqOEdDdWVVbENFOU93UWNOcEV3YWw2bjlhblhnck1Qdm0yWHFwemowVld0d0dNdVktSnVMa0Zv?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWU1MeE1PTW9DdURXcnRDS210ald3eDhTMHZMaWQyYjZHR0xuSFhJbnJOU0ZvUW5TdHBxdmN1VW9XWUJ5MWo4SkhvLXZXOEJ0bVNacHhWSkNrZldQcXJhNURGNnNoaFJpa241NjlTclZpaHhoaXc2NVhvVmtIRDlEcXJYVGNyREs1T1M0UnZiM1p1UUZEb21zYw?oc=5",
    "channels": [
     "facebook",
     "instagram"

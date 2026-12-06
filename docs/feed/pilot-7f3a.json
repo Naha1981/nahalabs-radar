@@ -2,7 +2,7 @@
  "business": "pilot-7f3a",
  "business_name": "Pilot restaurant",
  "area": "Johannesburg / Sandton / Woodmead",
- "generated_at": "2026-12-05T20:26:21.955Z",
+ "generated_at": "2026-12-06T07:26:46.821Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -17,30 +17,21 @@
     "score": 4
    },
    {
+    "group": "Events and seasons",
+    "query": "Johannesburg events this month",
+    "title": "Things to do in Joburg this weekend: Festivals, Christmas markets and live entertainment - IOL",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUVpPaXVjbUV5US1IaXBzcEhVakhzTXhkNVVrTHBQZTQ5dEpkT1V5UlFWY2xqU195QjN3czVhblYtcVQxUVQ2UEY3SzhrOVlxZUk5UVlyMU12U0x1OUl6MDNROE9OY2lYWW1MejFoVWdLbS01TUVsRDFJTnhjc2JHZzZNNmIxM1dFaGd5NDZzZENFbGRXU0FuUVZWNTU4NkFaeGFWUEpDX3MyQkZ4NlRPZ29GTXpfM1hlbjktY040TnFkMlhD?oc=5",
+    "date": "2026-12-04T15:08:46.000Z",
+    "source": "IOL",
+    "score": 4
+   },
+   {
     "group": "Costs",
     "query": "restaurant food prices South Africa OR food inflation South Africa",
     "title": "Can R200 still buy a family of four a takeaway meal in South Africa? - EWN",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUlp3QzhpWm82Sk51VmY5YzJfXzRIRG5WUTBWWDZMRE5HM19kQ3BfWWVWWEFCVnE0YldzYjN1aUZSQkdVczV1RDBTR2d4RjN2ZGFLRUt1OXEwckt2ZEJZQ0xtM05BWGVnZnUwYWtwTkZ2T0lMNVhTQVNIM3ptQ2ZLNGRWZkw3S1lWNTVjWWVsc18yaEYyLWk3Z1ZqWXU1bFNKaFE?oc=5",
     "date": "2026-12-04T04:14:17.000Z",
     "source": "EWN",
-    "score": 4
-   },
-   {
-    "group": "Events and seasons",
-    "query": "Johannesburg festive season dining OR Christmas functions restaurants",
-    "title": "Christmas markets and local favourites to visit in Johannesburg - Joburg ETC",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTExnNm4zemZtSVJyRmc4akNUNnJiejdFQmRqTlRINVBqNnZVb3ktalVwc0JrSUhLdlk5WHRibW1DdVBaWU9oemhENDZhTWNaQ1d3N2RLaDB6NXIxdDFhSllhaGktY0NqelN2amtUTnNncHdqS2xpaEZYaHdsdHYzcTR6S0lqaWpnbnc?oc=5",
-    "date": "2026-12-03T15:50:54.000Z",
-    "source": "Joburg ETC",
-    "score": 4
-   },
-   {
-    "group": "Events and seasons",
-    "query": "Johannesburg events this month",
-    "title": "Things to do in Joburg this weekend: Festivals, Christmas markets and live entertainment - IOL",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Oel9ZTnF6ODZuU3dwRXFTdE5LQXFOTjJwazVHbzBPU3ZFX1NtRVNEZ1lrVW01aTNoejNKbEs1d0NnWmpJOGYtT1lMNG80anpNVWQtd25pd2Q?oc=5",
-    "date": "2026-12-03T03:50:00.000Z",
-    "source": "IOL",
     "score": 4
    },
    {
@@ -64,19 +55,28 @@
    {
     "group": "Costs",
     "query": "electricity tariff increase restaurants South Africa",
-    "title": "The National Treasury wants to raise water and electricity tariffs to cover for failing municipalities. The Reserve Bank thinks it’s a bad idea. - Daily Investor",
-    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPMWN1NHdHOWtYR0NlRzJza0xoa1VMX1hVWUs1R082TWNIbXFTVlJ2dmhNLWNnRzJVTVo4ZDJRU1JrTmMwYzBoVnFjcjYyd3FiSUVJLU9zVWltQnlZZThiV19vTi1qdU0xX0k0aFFJUHRkbW5XYzhLNVotdTJ6blg1UWt5aER3TzNTNkRZR2g2OEVheURHb2wyQ1RHc3NZZ1RidzZOeHFYME92azNVcFRqMkpNdGFGbHh6Qm9hV3RJLWR4eTZVcDFHUUJFOWFyS2x1TnJWa290c1JJR1Z6VjBZVHZ6VWRwd3lvYnZFNi1nUUhNTDNqQV91YlJYQzQ4T1QwUEJ1Z2UxYTdyYm9COXF5OFRYNjc0dWc?oc=5",
-    "date": "2026-12-04T13:00:00.000Z",
-    "source": "Daily Investor",
-    "score": 3
-   },
-   {
-    "group": "Costs",
-    "query": "electricity tariff increase restaurants South Africa",
     "title": "Industry behind 95% of emissions as El Niño threatens food price relief - IOL",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRDJwc1lXR3RESWV5QUFEdktFZld5ZDlkWUpUQnNUdTdaSmNxYWVrTW5xeWJtRVJjVGlyNUJmSjNtejJwN2d1Y3hFUHg0dWltMHotVEt5MDdaYWw0c3RzbUpONWd1eXdWZFN3RThyTXBIWFJtNFR1OEtPYlIzMk1zX0lVT3hQcEg2MmZYMGNNS2lfNHpVdXh4bUwtbHJBWi05bnpsWGJNakRYSTV4dEs0alhNVGFvT0E?oc=5",
     "date": "2026-12-04T09:56:00.000Z",
     "source": "IOL",
+    "score": 3
+   },
+   {
+    "group": "Dining and demand",
+    "query": "Johannesburg restaurant bookings OR dining out trends",
+    "title": "Trending Tastes: OpenTable Unveils Dining Trends Set to Define 2027 - Malaysia Sun",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT3p2ZHJ1TThxN25fR1FxVmFqeFRJek1JVzFuYk9fdUlGZHJFRjY3OE5uZGw0ZHJpb19ZUFpmT1ZuMkFJUTBKQmFuSURBbGVsS0tsMW9hYUw1T1JUT1gxeXZqTmUzUGFNNi1FeHgySHI3dC12NUtxeW9pNk45TTBqeHcxVWpzTHFlcUlvbkVIQ28xUFFzd0h4bkR1TG42VDZNMzctd2dWY0cxNFZjcHc?oc=5",
+    "date": "2026-12-03T20:00:00.000Z",
+    "source": "Malaysia Sun",
+    "score": 3
+   },
+   {
+    "group": "Events and seasons",
+    "query": "Johannesburg festive season dining OR Christmas functions restaurants",
+    "title": "Christmas Comes to Bedford With Carols, Markets and Festive Experiences - Underground Press",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUpBWkJ6Y1hkcHIwQ2ZqSkZjLUFxS0ZyMnp6cE52aHdKX2RMTzBnVWpxLUpNTjdrdUFQZFByTTFZcXdHdWxQVjFrdzRsTnJ1NmRibnZVZEp0dzVid2lNaURHVEhYVmlEQ3JxTXNCdGVvMlNsS29LNWNIM3NKNGFNOEtidUgwUlJiTFVrZ0hzaw?oc=5",
+    "date": "2026-12-03T08:32:46.000Z",
+    "source": "Underground Press",
     "score": 3
    }
   ],
