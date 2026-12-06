@@ -2,11 +2,20 @@
  "business": "pilot-7f3a",
  "business_name": "Pilot restaurant",
  "area": "Johannesburg / Sandton / Woodmead",
- "generated_at": "2026-12-06T07:26:46.821Z",
+ "generated_at": "2026-12-06T20:27:28.811Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
   "items": [
+   {
+    "group": "Costs",
+    "query": "electricity tariff increase restaurants South Africa",
+    "title": "The South African chef who has cooked for Leonardo DiCaprio and Denzel Washington and is behind one of the best restaurants in the country - Daily Investor",
+    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNYXdIT0haMXVkaFdxUmtVZWVwUVJwR2R3Q0pqWU1LLVZFdHVIaWs3UG51Q29obGp2dmNza0tPYjNKQ1V4MXNnWWZheEk2b2czX1JxZ3pKTWdBNEo1THRPMVpNdEpDTXU3aFNrcHZsczgyYUlvcElmRzBhcVFMSFhrZGdTaDZ4NUk3X3pNd25Sc0t5UVdBSDg3YlRBWno2MjgxR0Z3c2FBRVNqcmZFNXQzbmVnU0gzc25rYU1vSFNEWXhaY2FQUENKaUI3SzBBYkRSQ3dNYlRwdS1tbmJmT2ZBMVExZHFiMlEwdnZ3X21fYnRvWnl0QXpqZXZqNndJVVdWZzJreFFFSzBfa29NMkE?oc=5",
+    "date": "2026-12-05T09:00:00.000Z",
+    "source": "Daily Investor",
+    "score": 4
+   },
    {
     "group": "Events and seasons",
     "query": "Johannesburg festive season dining OR Christmas functions restaurants",
@@ -17,21 +26,21 @@
     "score": 4
    },
    {
-    "group": "Events and seasons",
-    "query": "Johannesburg events this month",
-    "title": "Things to do in Joburg this weekend: Festivals, Christmas markets and live entertainment - IOL",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUVpPaXVjbUV5US1IaXBzcEhVakhzTXhkNVVrTHBQZTQ5dEpkT1V5UlFWY2xqU195QjN3czVhblYtcVQxUVQ2UEY3SzhrOVlxZUk5UVlyMU12U0x1OUl6MDNROE9OY2lYWW1MejFoVWdLbS01TUVsRDFJTnhjc2JHZzZNNmIxM1dFaGd5NDZzZENFbGRXU0FuUVZWNTU4NkFaeGFWUEpDX3MyQkZ4NlRPZ29GTXpfM1hlbjktY040TnFkMlhD?oc=5",
-    "date": "2026-12-04T15:08:46.000Z",
-    "source": "IOL",
-    "score": 4
-   },
-   {
     "group": "Costs",
     "query": "restaurant food prices South Africa OR food inflation South Africa",
     "title": "Can R200 still buy a family of four a takeaway meal in South Africa? - EWN",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUlp3QzhpWm82Sk51VmY5YzJfXzRIRG5WUTBWWDZMRE5HM19kQ3BfWWVWWEFCVnE0YldzYjN1aUZSQkdVczV1RDBTR2d4RjN2ZGFLRUt1OXEwckt2ZEJZQ0xtM05BWGVnZnUwYWtwTkZ2T0lMNVhTQVNIM3ptQ2ZLNGRWZkw3S1lWNTVjWWVsc18yaEYyLWk3Z1ZqWXU1bFNKaFE?oc=5",
     "date": "2026-12-04T04:14:17.000Z",
     "source": "EWN",
+    "score": 4
+   },
+   {
+    "group": "Events and seasons",
+    "query": "Johannesburg events this month",
+    "title": "Things to do in Joburg this weekend: Festivals, Christmas markets and live entertainment - IOL",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUVpPaXVjbUV5US1IaXBzcEhVakhzTXhkNVVrTHBQZTQ5dEpkT1V5UlFWY2xqU195QjN3czVhblYtcVQxUVQ2UEY3SzhrOVlxZUk5UVlyMU12U0x1OUl6MDNROE9OY2lYWW1MejFoVWdLbS01TUVsRDFJTnhjc2JHZzZNNmIxM1dFaGd5NDZzZENFbGRXU0FuUVZWNTU4NkFaeGFWUEpDX3MyQkZ4NlRPZ29GTXpfM1hlbjktY040TnFkMlhD?oc=5",
+    "date": "2026-12-03T04:01:14.000Z",
+    "source": "IOL",
     "score": 4
    },
    {
@@ -69,15 +78,6 @@
     "date": "2026-12-03T20:00:00.000Z",
     "source": "Malaysia Sun",
     "score": 3
-   },
-   {
-    "group": "Events and seasons",
-    "query": "Johannesburg festive season dining OR Christmas functions restaurants",
-    "title": "Christmas Comes to Bedford With Carols, Markets and Festive Experiences - Underground Press",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUpBWkJ6Y1hkcHIwQ2ZqSkZjLUFxS0ZyMnp6cE52aHdKX2RMTzBnVWpxLUpNTjdrdUFQZFByTTFZcXdHdWxQVjFrdzRsTnJ1NmRibnZVZEp0dzVid2lNaURHVEhYVmlEQ3JxTXNCdGVvMlNsS29LNWNIM3NKNGFNOEtidUgwUlJiTFVrZ0hzaw?oc=5",
-    "date": "2026-12-03T08:32:46.000Z",
-    "source": "Underground Press",
-    "score": 3
    }
   ],
   "errors": []
@@ -97,8 +97,8 @@
   {
    "theme": "Costs",
    "hook": "Prices are moving, here is how we keep your plate fair.",
-   "body": "You have seen the headlines: \"Can R200 still buy a family of four a takeaway meal in South Africa?\". We are keeping our menu honest and our portions generous. Come in this week and taste the difference.",
-   "based_on": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUlp3QzhpWm82Sk51VmY5YzJfXzRIRG5WUTBWWDZMRE5HM19kQ3BfWWVWWEFCVnE0YldzYjN1aUZSQkdVczV1RDBTR2d4RjN2ZGFLRUt1OXEwckt2ZEJZQ0xtM05BWGVnZnUwYWtwTkZ2T0lMNVhTQVNIM3ptQ2ZLNGRWZkw3S1lWNTVjWWVsc18yaEYyLWk3Z1ZqWXU1bFNKaFE?oc=5",
+   "body": "You have seen the headlines: \"The South African chef who has cooked for Leonardo DiCaprio and Denzel Washington and is behind one of the best restaurants in the country\". We are keeping our menu honest and our portions generous. Come in this week and taste the difference.",
+   "based_on": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNYXdIT0haMXVkaFdxUmtVZWVwUVJwR2R3Q0pqWU1LLVZFdHVIaWs3UG51Q29obGp2dmNza0tPYjNKQ1V4MXNnWWZheEk2b2czX1JxZ3pKTWdBNEo1THRPMVpNdEpDTXU3aFNrcHZsczgyYUlvcElmRzBhcVFMSFhrZGdTaDZ4NUk3X3pNd25Sc0t5UVdBSDg3YlRBWno2MjgxR0Z3c2FBRVNqcmZFNXQzbmVnU0gzc25rYU1vSFNEWXhaY2FQUENKaUI3SzBBYkRSQ3dNYlRwdS1tbmJmT2ZBMVExZHFiMlEwdnZ3X21fYnRvWnl0QXpqZXZqNndJVVdWZzJreFFFSzBfa29NMkE?oc=5",
    "channels": [
     "facebook",
     "instagram"
