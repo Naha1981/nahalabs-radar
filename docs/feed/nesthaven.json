@@ -2,7 +2,7 @@
  "business": "nesthaven",
  "business_name": "NestHaven Properties",
  "area": "Johannesburg / Sandton",
- "generated_at": "2026-12-09T03:46:14.804Z",
+ "generated_at": "2026-12-09T20:50:30.524Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -14,15 +14,6 @@
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZXQ3MzQ3MTJTSHRzN0FiaWNHMVc5Sm94ZUMyQkh1SGdoZnozMkE4ZTVHSllEdW9sYnJ2VEpaYm0tTVdxRDZLUjgyclY2Z0hNbUx4WU5pRDM4VExSbEpxVUFrQktGLVBBbTBnN1BmdEFrYjVPaV9oandIOXN3MnhHUVZrSGxBSTk3S3RYWW00WUN4ZERFeDR1YnNPeDhqLVY2ajJMQ2dtUFlueUZpc21tdw?oc=5",
     "date": "2026-12-08T10:06:36.000Z",
     "source": "Novus Press Bulletin",
-    "score": 4
-   },
-   {
-    "group": "Property market",
-    "query": "Johannesburg property market OR house prices",
-    "title": "Cape Town leads South Africa’s residential property price growth at 10.6% - Cape Argus",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNWphamNNSWdfNzFIdGI4VkNaak5YQldDa2xIMkVibF9IQVQweXdrTS1VRGJEcmJmSlhrTzlLUFFkbm1tRlVfSktleDZzSDNKTXBZTXR4WkQybGZwbDFhckE3bnpZVXNtQWg1SThjNFVvMWRtMmdoMndOeFJrMzRmMDBGRGlWZFp2dlB5YkotREpTclNFbXMxbWtwVmR3alRSZVlPcVVnbko1QlYwcFVxeQ?oc=5",
-    "date": "2026-12-07T06:03:47.000Z",
-    "source": "Cape Argus",
     "score": 4
    },
    {
@@ -42,6 +33,15 @@
     "date": "2026-11-29T17:20:29.000Z",
     "source": "IOL",
     "score": 4
+   },
+   {
+    "group": "Demand",
+    "query": "first time home buyers South Africa OR property demand Gauteng",
+    "title": "Purchasing a home? Check the municipal audit first - Property Wheel",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdHppR0FOcjBKYVZhd3VhbW5semtPOTh2LTN6dHpKbjd4S2Q3Tl8zMUxCb2VlY0E1aGE4QWU1RHpJUjZhUU9fZ1ExVEFmT3JRcGlPTmtib3JTWjN4NkVyTTVJMVVJbWJfc0V3REJFdGw3RV9BNThnYkk0bTBqZXdJZHFzXzEtd3hhYVhFbXluVQ?oc=5",
+    "date": "2026-12-09T09:38:29.000Z",
+    "source": "Property Wheel",
+    "score": 3
    },
    {
     "group": "Costs",
@@ -99,7 +99,7 @@
    "theme": "Area spotlight",
    "hook": "Sandton vs the suburbs: what your money buys.",
    "body": "Same budget, very different homes. This week we compare what R2m buys in Sandton Central versus Fourways. Ask us for the full list.",
-   "based_on": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNWphamNNSWdfNzFIdGI4VkNaak5YQldDa2xIMkVibF9IQVQweXdrTS1VRGJEcmJmSlhrTzlLUFFkbm1tRlVfSktleDZzSDNKTXBZTXR4WkQybGZwbDFhckE3bnpZVXNtQWg1SThjNFVvMWRtMmdoMndOeFJrMzRmMDBGRGlWZFp2dlB5YkotREpTclNFbXMxbWtwVmR3alRSZVlPcVVnbko1QlYwcFVxeQ?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMjZKWUNsajRUeEZKdDF3Sm1NZXFScDU4ajJHdnFNTUZEOEdoZlotY0dLRmxKWVBQUi1paHpRT1ZGeEE1ZTd6cWpDbk9vVG5XMm1IMnFyN0t2UXZ2Yk5TVmFlY1FaSUtVbDB3cnAzOFB5ZkpScmdfVG9Ga3lqa1FQV0JxVURhZFo2ZFltenRVaGpDeEZu?oc=5",
    "channels": [
     "facebook",
     "instagram"
@@ -110,7 +110,7 @@
    "theme": "Buyers",
    "hook": "First-time buyer? Start here.",
    "body": "Deposit, transfer costs, bond approval - the three things that catch first-time buyers. We walk you through all of it before you sign anything.",
-   "based_on": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMjZKWUNsajRUeEZKdDF3Sm1NZXFScDU4ajJHdnFNTUZEOEdoZlotY0dLRmxKWVBQUi1paHpRT1ZGeEE1ZTd6cWpDbk9vVG5XMm1IMnFyN0t2UXZ2Yk5TVmFlY1FaSUtVbDB3cnAzOFB5ZkpScmdfVG9Ga3lqa1FQV0JxVURhZFo2ZFltenRVaGpDeEZu?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ0gwS3N0UjFOcmpmR3czTG1xeWdKS0YxYWZ0YnBZUmJIZHVRaTY2Sk1rQlkwT0JCekJUcmprdHlDOGduQzVndENrVUZXeDluQm5nc1dHWUVERXRITnZYZ1dIYjdhbC1BTkdaT2RGRWZ3akQzNDVCMGtwdGl3QTF6SWo0enFEREE0QXpQRDZVTmg3Qy1TaThnZnUyejAxV1BFNkJPbGtmajc0T2tIV1dweEt1emw5amh6TWxXZXlacF94ckx6U25sZU5Pd2s?oc=5",
    "channels": [
     "facebook",
     "instagram"
@@ -121,7 +121,7 @@
    "theme": "Demand",
    "hook": "The Joburg market is moving.",
    "body": "Good listings are moving fast this month. If you are buying or selling, timing matters more than price talk. Message us for a free valuation.",
-   "based_on": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ0gwS3N0UjFOcmpmR3czTG1xeWdKS0YxYWZ0YnBZUmJIZHVRaTY2Sk1rQlkwT0JCekJUcmprdHlDOGduQzVndENrVUZXeDluQm5nc1dHWUVERXRITnZYZ1dIYjdhbC1BTkdaT2RGRWZ3akQzNDVCMGtwdGl3QTF6SWo0enFEREE0QXpQRDZVTmg3Qy1TaThnZnUyejAxV1BFNkJPbGtmajc0T2tIV1dweEt1emw5amh6TWxXZXlacF94ckx6U25sZU5Pd2s?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdHppR0FOcjBKYVZhd3VhbW5semtPOTh2LTN6dHpKbjd4S2Q3Tl8zMUxCb2VlY0E1aGE4QWU1RHpJUjZhUU9fZ1ExVEFmT3JRcGlPTmtib3JTWjN4NkVyTTVJMVVJbWJfc0V3REJFdGw3RV9BNThnYkk0bTBqZXdJZHFzXzEtd3hhYVhFbXluVQ?oc=5",
    "channels": [
     "facebook",
     "instagram"
