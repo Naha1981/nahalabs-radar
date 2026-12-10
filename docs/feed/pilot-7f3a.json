@@ -2,7 +2,7 @@
  "business": "pilot-7f3a",
  "business_name": "Pilot restaurant",
  "area": "Johannesburg / Sandton / Woodmead",
- "generated_at": "2026-12-09T20:50:26.919Z",
+ "generated_at": "2026-12-10T14:25:21.773Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -14,6 +14,24 @@
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMS1YTTJySGNlWEJGbXpwNFEyNExzODlBelBFY1h0VmhtZXZPZ1ZMZW9tZjE3TkdXWldiMThTM090SnloVF9JcXVveFgtalo3VDByamprMGdmT1FPM2lzQzFhZVNINmJJZGQtVXR3SFBjMjhqNXBTOEFyOXVPY195QjdmLTdXdWZIM2FBSENSZm1JWG5TcUl4QklaT29DYzQ?oc=5",
     "date": "2026-12-08T13:24:23.000Z",
     "source": "Bizcommunity",
+    "score": 4
+   },
+   {
+    "group": "Events and seasons",
+    "query": "Johannesburg festive season dining OR Christmas functions restaurants",
+    "title": "Melrose Arch Festive Market Brings Four Days of Christmas Shopping to Johannesburg - Underground Press",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZGJJbjhsMXFLMDZ5ZjhpTThDbzRkblBUb1BZWFp6MGVDalJ4UWoyejVJbVJtSXpOaFNUeGRrRXJCOGZQR1JNMjJ4bHA4SlpKVExTQVFRMXZaZHdzdmFrRkpUQjRReC1YZTAzX2I4eFpyRW82cUtvY1dYOUpITFQzUzVMdTBScFd2LVI2WjlHRUQxc0VoWUJIQ1V5RzZrVGJULVhfN3pNb2NRTHB0VGc?oc=5",
+    "date": "2026-12-07T08:15:05.000Z",
+    "source": "Underground Press",
+    "score": 4
+   },
+   {
+    "group": "Events and seasons",
+    "query": "Johannesburg festive season dining OR Christmas functions restaurants",
+    "title": "Shopping with purpose at Gauteng’s festive markets - thenational.co.za",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWXBUWW5GeHN4V0h1VkhZbzdtclZPY0lwWXFicFRabkR4Zmpua3hjWU8tZlJJb1cwRG9ER1A5MXNZU1c2cHIzYnFGWi1XYWVOMVhkMXd1cHRjd1RnM2k5bnlleHlpZzhWeVFRbncyY09QcFpRY3V6aGd0Wi1CbEQ2dGRDRV9idHkwS2VpSjIydlhxMDJnUjJIU1JTbVhhbnM?oc=5",
+    "date": "2026-12-05T07:30:00.000Z",
+    "source": "thenational.co.za",
     "score": 4
    },
    {
@@ -35,15 +53,6 @@
     "score": 4
    },
    {
-    "group": "Dining and demand",
-    "query": "Johannesburg restaurant bookings OR dining out trends",
-    "title": "Hotels target local diners as rooftop bars and restaurants become lifestyle destinations - Johannesburg Sunday World",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcVA4TF80ZzJ4TV9MZG5BeGd2cm5USnVDSC1ORkVjMUpLWGN2ZXFJbEptSkNzRjFuamVCYkg2OFJJU1lFNjJ5S3NyU3Z4R0hHd0V4RWtMdGhoWDZxMlptN1k4QmxDOUE0Z09hZTJQVFItYXZXRDhaZE1kenlteG1abkI3aGViZHRMNVVvUUZXSWpMOVRxMXNJbE9NQW9vS0RwXzd2YTJDVV9ob0Z1U2gtT2tDS251RjRzY2RNLWdFWV9oc2s?oc=5",
-    "date": "2026-12-01T14:19:51.000Z",
-    "source": "Johannesburg Sunday World",
-    "score": 4
-   },
-   {
     "group": "Events and seasons",
     "query": "Johannesburg festive season dining OR Christmas functions restaurants",
     "title": "8 child-friendly Christmas events in Joburg this festive season - Time Out Worldwide",
@@ -55,28 +64,19 @@
    {
     "group": "Dining and demand",
     "query": "Sandton restaurants new opening OR best restaurants",
-    "title": "Mugg & Bean grows from one Waterfront café to 300 franchised restaurants in 30 years - Novus Press Bulletin",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNck1pX3BiU2FEMU5yek5SUmVkZ1REMEYxTmtKNXE4VXpYanRHT3pPeVcxLTRfQ2t5bUJQX3NUUVZpZm1yVVlWMlVNVVlXbXE1Q1JGVnN5TS1VVW5reWkwd2hLNGg0dEFRMERTdV9lczZKZ3ZlM0FHZU5NMlhteHhSdGgyemRMVjJLMnF0U3I5T2RkYnpDelBrY2hJWmppVUlZQmpNTU5ibWJ1ZDE0bXVDMndhd19KQmsxM1RjdQ?oc=5",
-    "date": "2026-12-09T12:46:37.000Z",
-    "source": "Novus Press Bulletin",
-    "score": 3
-   },
-   {
-    "group": "Costs",
-    "query": "electricity tariff increase restaurants South Africa",
-    "title": "Industry behind 95% of emissions as El Niño threatens food price relief - IOL",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRDJwc1lXR3RESWV5QUFEdktFZld5ZDlkWUpUQnNUdTdaSmNxYWVrTW5xeWJtRVJjVGlyNUJmSjNtejJwN2d1Y3hFUHg0dWltMHotVEt5MDdaYWw0c3RzbUpONWd1eXdWZFN3RThyTXBIWFJtNFR1OEtPYlIzMk1zX0lVT3hQcEg2MmZYMGNNS2lfNHpVdXh4bUwtbHJBWi05bnpsWGJNakRYSTV4dEs0alhNVGFvT0E?oc=5",
-    "date": "2026-12-05T08:29:45.000Z",
-    "source": "IOL",
+    "title": "Mugg & Bean grows from one Waterfront café to 300 franchised restaurants in 30 years - Cape Business News",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQR1dYczdHZ2lEcHlQYTgxUExPYW9kN3hqTzFJMHVxQUpQUU9ZZFBXd3laaGw2a0ZCQXdvZkJJOEpWR2YtWXdQcy1LWEloeVBWOEtaODlxT0hmVXotTmpXVm5ZaWdSZ1EzZnFNVFhTeW5iLWtxSld1YlMtU254Y0JkcEpaWVJpN2FrdFNsMFZ0SkFseVNIV2U5QTQ4ajI2Y21LUWVrYjAxWkEzTTlhZU4wMkhQVUpqZDRPc1RaejRUTTNhUWVJUUdINElPdmNCUmxjaDZKODh5cExJelZGZmJaV0UwRWRLSGlQdEpLcA?oc=5",
+    "date": "2026-12-08T14:06:25.000Z",
+    "source": "Cape Business News",
     "score": 3
    },
    {
     "group": "Events and seasons",
-    "query": "Johannesburg events this month",
-    "title": "Make the most of December: Events to attend this weekend - Getaway Magazine",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMGdCZHR1V0hNQkp1aGhWX0dybXJOVnh4eFp5eXhOSXRhRlZCRGUtWEV3U2psME1IbkhjQkF1ZFprbS1DbEJPb2M1MmtGVEoxX1E4ZVBpZ0RyUmUzY1BIaU9KdDI1cWU1RUNSSV9PTlVBRGY4bmIyNkpHWXJwSV95cXVEWEFSQUg3QkVadkNGX092UzZxWGNjWGxqVmY1ZHpPUEFhUjYyZw?oc=5",
-    "date": "2026-12-03T19:50:35.000Z",
-    "source": "Getaway Magazine",
+    "query": "Johannesburg festive season dining OR Christmas functions restaurants",
+    "title": "Christmas Comes to Bedford With Carols, Markets and Festive Experiences - Underground Press",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUpBWkJ6Y1hkcHIwQ2ZqSkZjLUFxS0ZyMnp6cE52aHdKX2RMTzBnVWpxLUpNTjdrdUFQZFByTTFZcXdHdWxQVjFrdzRsTnJ1NmRibnZVZEp0dzVid2lNaURHVEhYVmlEQ3JxTXNCdGVvMlNsS29LNWNIM3NKNGFNOEtidUgwUlJiTFVrZ0hzaw?oc=5",
+    "date": "2026-12-03T08:32:46.000Z",
+    "source": "Underground Press",
     "score": 3
    }
   ],
@@ -109,7 +109,7 @@
    "theme": "Events",
    "hook": "Plan your next get-together with us.",
    "body": "The festive season is close and Joburg is busy. Book your table or your office function early, we will hold the best seats for you. Message us on WhatsApp to reserve.",
-   "based_on": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUVpPaXVjbUV5US1IaXBzcEhVakhzTXhkNVVrTHBQZTQ5dEpkT1V5UlFWY2xqU195QjN3czVhblYtcVQxUVQ2UEY3SzhrOVlxZUk5UVlyMU12U0x1OUl6MDNROE9OY2lYWW1MejFoVWdLbS01TUVsRDFJTnhjc2JHZzZNNmIxM1dFaGd5NDZzZENFbGRXU0FuUVZWNTU4NkFaeGFWUEpDX3MyQkZ4NlRPZ29GTXpfM1hlbjktY040TnFkMlhD?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZGJJbjhsMXFLMDZ5ZjhpTThDbzRkblBUb1BZWFp6MGVDalJ4UWoyejVJbVJtSXpOaFNUeGRrRXJCOGZQR1JNMjJ4bHA4SlpKVExTQVFRMXZaZHdzdmFrRkpUQjRReC1YZTAzX2I4eFpyRW82cUtvY1dYOUpITFQzUzVMdTBScFd2LVI2WjlHRUQxc0VoWUJIQ1V5RzZrVGJULVhfN3pNb2NRTHB0VGc?oc=5",
    "channels": [
     "facebook",
     "instagram"

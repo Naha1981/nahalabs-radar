@@ -2,7 +2,7 @@
  "business": "nesthaven",
  "business_name": "NestHaven Properties",
  "area": "Johannesburg / Sandton",
- "generated_at": "2026-12-09T20:50:30.524Z",
+ "generated_at": "2026-12-10T14:25:24.744Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -17,12 +17,12 @@
     "score": 4
    },
    {
-    "group": "Rates and bonds",
-    "query": "repo rate South Africa property buyers",
-    "title": "Bruised but unbroken: SA property waits out the trough - Property Wheel",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMjZKWUNsajRUeEZKdDF3Sm1NZXFScDU4ajJHdnFNTUZEOEdoZlotY0dLRmxKWVBQUi1paHpRT1ZGeEE1ZTd6cWpDbk9vVG5XMm1IMnFyN0t2UXZ2Yk5TVmFlY1FaSUtVbDB3cnAzOFB5ZkpScmdfVG9Ga3lqa1FQV0JxVURhZFo2ZFltenRVaGpDeEZu?oc=5",
-    "date": "2026-12-04T11:48:00.000Z",
-    "source": "Property Wheel",
+    "group": "Property market",
+    "query": "Johannesburg property market OR house prices",
+    "title": "Cape Town leads South Africa’s residential property price growth at 10.6% - Cape Argus",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNWphamNNSWdfNzFIdGI4VkNaak5YQldDa2xIMkVibF9IQVQweXdrTS1VRGJEcmJmSlhrTzlLUFFkbm1tRlVfSktleDZzSDNKTXBZTXR4WkQybGZwbDFhckE3bnpZVXNtQWg1SThjNFVvMWRtMmdoMndOeFJrMzRmMDBGRGlWZFp2dlB5YkotREpTclNFbXMxbWtwVmR3alRSZVlPcVVnbko1QlYwcFVxeQ?oc=5",
+    "date": "2026-12-06T10:10:17.000Z",
+    "source": "Cape Argus",
     "score": 4
    },
    {
@@ -39,7 +39,7 @@
     "query": "first time home buyers South Africa OR property demand Gauteng",
     "title": "Purchasing a home? Check the municipal audit first - Property Wheel",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdHppR0FOcjBKYVZhd3VhbW5semtPOTh2LTN6dHpKbjd4S2Q3Tl8zMUxCb2VlY0E1aGE4QWU1RHpJUjZhUU9fZ1ExVEFmT3JRcGlPTmtib3JTWjN4NkVyTTVJMVVJbWJfc0V3REJFdGw3RV9BNThnYkk0bTBqZXdJZHFzXzEtd3hhYVhFbXluVQ?oc=5",
-    "date": "2026-12-09T09:38:29.000Z",
+    "date": "2026-12-09T09:43:00.000Z",
     "source": "Property Wheel",
     "score": 3
    },
@@ -99,7 +99,7 @@
    "theme": "Area spotlight",
    "hook": "Sandton vs the suburbs: what your money buys.",
    "body": "Same budget, very different homes. This week we compare what R2m buys in Sandton Central versus Fourways. Ask us for the full list.",
-   "based_on": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMjZKWUNsajRUeEZKdDF3Sm1NZXFScDU4ajJHdnFNTUZEOEdoZlotY0dLRmxKWVBQUi1paHpRT1ZGeEE1ZTd6cWpDbk9vVG5XMm1IMnFyN0t2UXZ2Yk5TVmFlY1FaSUtVbDB3cnAzOFB5ZkpScmdfVG9Ga3lqa1FQV0JxVURhZFo2ZFltenRVaGpDeEZu?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNWphamNNSWdfNzFIdGI4VkNaak5YQldDa2xIMkVibF9IQVQweXdrTS1VRGJEcmJmSlhrTzlLUFFkbm1tRlVfSktleDZzSDNKTXBZTXR4WkQybGZwbDFhckE3bnpZVXNtQWg1SThjNFVvMWRtMmdoMndOeFJrMzRmMDBGRGlWZFp2dlB5YkotREpTclNFbXMxbWtwVmR3alRSZVlPcVVnbko1QlYwcFVxeQ?oc=5",
    "channels": [
     "facebook",
     "instagram"
