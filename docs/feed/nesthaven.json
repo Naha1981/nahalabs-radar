@@ -2,7 +2,7 @@
  "business": "nesthaven",
  "business_name": "NestHaven Properties",
  "area": "Johannesburg / Sandton",
- "generated_at": "2026-12-10T14:25:24.744Z",
+ "generated_at": "2026-12-11T09:13:04.269Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -17,12 +17,12 @@
     "score": 4
    },
    {
-    "group": "Property market",
-    "query": "Johannesburg property market OR house prices",
-    "title": "Cape Town leads South Africa’s residential property price growth at 10.6% - Cape Argus",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNWphamNNSWdfNzFIdGI4VkNaak5YQldDa2xIMkVibF9IQVQweXdrTS1VRGJEcmJmSlhrTzlLUFFkbm1tRlVfSktleDZzSDNKTXBZTXR4WkQybGZwbDFhckE3bnpZVXNtQWg1SThjNFVvMWRtMmdoMndOeFJrMzRmMDBGRGlWZFp2dlB5YkotREpTclNFbXMxbWtwVmR3alRSZVlPcVVnbko1QlYwcFVxeQ?oc=5",
-    "date": "2026-12-06T10:10:17.000Z",
-    "source": "Cape Argus",
+    "group": "Rates and bonds",
+    "query": "repo rate South Africa property buyers",
+    "title": "Bruised but unbroken: SA property waits out the trough - Property Wheel",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMjZKWUNsajRUeEZKdDF3Sm1NZXFScDU4ajJHdnFNTUZEOEdoZlotY0dLRmxKWVBQUi1paHpRT1ZGeEE1ZTd6cWpDbk9vVG5XMm1IMnFyN0t2UXZ2Yk5TVmFlY1FaSUtVbDB3cnAzOFB5ZkpScmdfVG9Ga3lqa1FQV0JxVURhZFo2ZFltenRVaGpDeEZu?oc=5",
+    "date": "2026-12-04T11:48:00.000Z",
+    "source": "Property Wheel",
     "score": 4
    },
    {
@@ -30,7 +30,7 @@
     "query": "semigration Gauteng property OR estate living Johannesburg",
     "title": "Gauteng remains SA's migration magnet, but Cape Town is winning the semigration battle - IOL",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ0gwS3N0UjFOcmpmR3czTG1xeWdKS0YxYWZ0YnBZUmJIZHVRaTY2Sk1rQlkwT0JCekJUcmprdHlDOGduQzVndENrVUZXeDluQm5nc1dHWUVERXRITnZYZ1dIYjdhbC1BTkdaT2RGRWZ3akQzNDVCMGtwdGl3QTF6SWo0enFEREE0QXpQRDZVTmg3Qy1TaThnZnUyejAxV1BFNkJPbGtmajc0T2tIV1dweEt1emw5amh6TWxXZXlacF94ckx6U25sZU5Pd2s?oc=5",
-    "date": "2026-11-29T17:20:29.000Z",
+    "date": "2026-11-28T08:00:00.000Z",
     "source": "IOL",
     "score": 4
    },
@@ -63,7 +63,7 @@
    },
    {
     "group": "Property market",
-    "query": "Sandton apartments for sale OR to rent",
+    "query": "Johannesburg property market OR house prices",
     "title": "Bedfordview residential property market comes into its own as buyers recognise its location and value - eProp.co.za",
     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPR3RDd0x3TDZUTjdQSldPbjdFN0pyMC1RVkJPX0Rmd1lIaDllZEgtTDBEV3Y5QWdGRlFfbWJhRXFXQ2dkVDBwOGJKbGtoekthM0hRVkdSZzU5ODBYTEtXazE1QTdLNURpNzFFeXM0QVE0MmZrQk1BSjRDSF9Ua1MweC05RUNKUE1fU0c0N1JDeVItRjB1VnR4ZUJzLTU4dzE0TnZvaDZBMzVWNHAwd0RBUmNTUWsxcWY4SWFaZWd5Wk54ejhvTjNKT0s4RDRSSWx3QWJjeFRNU29WUUFWd29tRnplekxaTjhkZ1FMeTdB?oc=5",
     "date": "2026-12-03T07:45:56.000Z",
@@ -99,7 +99,7 @@
    "theme": "Area spotlight",
    "hook": "Sandton vs the suburbs: what your money buys.",
    "body": "Same budget, very different homes. This week we compare what R2m buys in Sandton Central versus Fourways. Ask us for the full list.",
-   "based_on": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNWphamNNSWdfNzFIdGI4VkNaak5YQldDa2xIMkVibF9IQVQweXdrTS1VRGJEcmJmSlhrTzlLUFFkbm1tRlVfSktleDZzSDNKTXBZTXR4WkQybGZwbDFhckE3bnpZVXNtQWg1SThjNFVvMWRtMmdoMndOeFJrMzRmMDBGRGlWZFp2dlB5YkotREpTclNFbXMxbWtwVmR3alRSZVlPcVVnbko1QlYwcFVxeQ?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMjZKWUNsajRUeEZKdDF3Sm1NZXFScDU4ajJHdnFNTUZEOEdoZlotY0dLRmxKWVBQUi1paHpRT1ZGeEE1ZTd6cWpDbk9vVG5XMm1IMnFyN0t2UXZ2Yk5TVmFlY1FaSUtVbDB3cnAzOFB5ZkpScmdfVG9Ga3lqa1FQV0JxVURhZFo2ZFltenRVaGpDeEZu?oc=5",
    "channels": [
     "facebook",
     "instagram"
