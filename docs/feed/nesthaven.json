@@ -2,7 +2,7 @@
  "business": "nesthaven",
  "business_name": "NestHaven Properties",
  "area": "Johannesburg / Sandton",
- "generated_at": "2026-12-11T09:13:04.269Z",
+ "generated_at": "2026-12-12T05:50:35.405Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -53,15 +53,6 @@
     "score": 3
    },
    {
-    "group": "Demand",
-    "query": "first time home buyers South Africa OR property demand Gauteng",
-    "title": "Who is really buying property in Cape Town? - Moneyweb",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaGlZUVVyRTFUMzM0Z182TzhJby1ueS0xMWJzU09pWVRzQ2gzY1pRNmJIcExKc1NMR2dqT1AwRHdieWRTdzNRY05Kd0JhQjE0Y2c2SEdQSlNjbzY3dDY4d0NoTlhpZ3dJVzhuVF90djRuaHF2T3hlNHFYTXE3MVF0TUQ3NXBjb1JUb1JlS25kNlJzSUs5cEJPd0U3RQ?oc=5",
-    "date": "2026-12-05T02:00:56.000Z",
-    "source": "Moneyweb",
-    "score": 3
-   },
-   {
     "group": "Property market",
     "query": "Johannesburg property market OR house prices",
     "title": "Bedfordview residential property market comes into its own as buyers recognise its location and value - eProp.co.za",
@@ -77,6 +68,15 @@
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORTBCeUl2Y3ZMWnkxSHZ1c2hCRFZWM3lUOUk1UEtyV3lXTTQxaHk2aXZ0d1owWmhJMUsyQ2k0YjZqbHVHZUdVSmxydnJqOENGN1lQZXJmUEdNRGhjbXQ0T3lQTjFSLV96TFg0TW5BWUlTVXRKT3BvMGxhUHEzdUpNbVlfdi1LRnRv?oc=5",
     "date": "2026-11-25T01:34:26.000Z",
     "source": "Global Advisory Experts",
+    "score": 3
+   },
+   {
+    "group": "Costs",
+    "query": "property transfer costs South Africa OR conveyancing fees",
+    "title": "Renting vs buying a home in South Africa – and the winner is clear - BusinessTech",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSi11SHlYMExSTm9JQ296MlZoYlRqRURidzJ1cXd5SHJOY0pyZjdsdFhnY1NwU3JkYWdYMDlaLVBKMldIOFNadjhHRjkwZXJnSzd6cG5lS21USEd4S1o1a2V6TmlWTlNKbkdHZEtrMzhDRDAwVnpBbDJSOGJ6SlBSLXB0V2VxTEJMZTBHeVJCT2lDWmhUTlhCbHhjRWs4dWVnU3h6ZVV2ZTl0Nzc4VG0tXzdXMA?oc=5",
+    "date": "2026-11-22T08:00:00.000Z",
+    "source": "BusinessTech",
     "score": 3
    }
   ],
