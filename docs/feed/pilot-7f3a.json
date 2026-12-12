@@ -2,7 +2,7 @@
  "business": "pilot-7f3a",
  "business_name": "Pilot restaurant",
  "area": "Johannesburg / Sandton / Woodmead",
- "generated_at": "2026-12-12T05:50:32.719Z",
+ "generated_at": "2026-12-12T22:04:21.961Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -17,12 +17,21 @@
     "score": 4
    },
    {
+    "group": "Events and seasons",
+    "query": "Johannesburg festive season dining OR Christmas functions restaurants",
+    "title": "BONA Finds: Christmas markets for the festive season - Bona Magazine",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdDh5bURGbTB2R2FyRER2MHRaanVqMDBycEF0ZnRPeFdueFN5WkpHY3U5bE5ubVpoWW1rb0dxRW5LLXg0Q0FxWWxGU0VfZkhKZTRfcE9EZWJQSEJkZGs0ejJUWHpxVDRRRU0wMlBYNlYwTmprZmhIRDJWbHF1UEZRcU5mTjhwcDM2TFoxMGVR?oc=5",
+    "date": "2026-12-12T05:14:55.000Z",
+    "source": "Bona Magazine",
+    "score": 3
+   },
+   {
     "group": "Costs",
     "query": "electricity tariff increase restaurants South Africa",
-    "title": "Ekurhuleni residents slapped with power tariff hike just before Christmas - Freedom Front Plus",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZXp6V1NreHhHNFZnbjV5X3FCOGl6Tk4zR1FRSmxkN3ozSWpCMjFlNHRxcjFIUUV4NlI3b1ZpSjdJTjQ5TkVMOXpIWWMxaFlZU2VSa1NyTDRUYlVtdktNb0Y4QVQ2STdJd0pqaGdZVUtnOWdwbU8wZWhJdkZZOXJ0S21rb3BDY2ZNeV80Yy1GS0VqZ3Z6am9NNzdWVi1Va0IwdHFOV3JwMHBZUFpfcnFzSFlqLXVTZw?oc=5",
-    "date": "2026-12-09T13:10:37.000Z",
-    "source": "Freedom Front Plus",
+    "title": "NCC investigates restaurants charging mandatory service fees of up to 15% - Bona Magazine",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLVBWX2ZON1VTOUJKbWhFUnpKTEFHUHp2RUt6cEh4Wk5XemVncVlKWE10bW9UVmhUVFNOd0poSFRIdjJRRzZKUXFPRVk4RUZpSmFVekVrT1dyQzVmVThrdUNrcDhZaGxJcjRVSVA4VmN6LVFhRHpXZ1VNdG5hUEtxM1Awd3RHZmlzb3ZqUER6eWlRaXJKV2wtVzNIRlpScmY3Vk1DanRFQm5UQ1ZwZXlYNA?oc=5",
+    "date": "2026-12-11T08:00:00.000Z",
+    "source": "Bona Magazine",
     "score": 3
    },
    {
@@ -45,6 +54,15 @@
    },
    {
     "group": "Events and seasons",
+    "query": "Johannesburg festive season dining OR Christmas functions restaurants",
+    "title": "𝗙𝗶𝗿𝗲𝗰𝗿𝗮𝗰𝗸𝗲𝗿𝘀 𝘀𝗲𝘁 𝘁𝗼 𝗹𝗶𝗴𝗵𝘁 𝘂𝗽 𝗠𝗼𝗺𝗯𝗮𝘀𝗮 𝘀𝗸𝗶𝗲𝘀 𝗮𝘀 𝗳𝗲𝘀𝘁𝗶𝘃𝗲 𝘀𝗲𝗮𝘀𝗼𝗻 𝗯𝗲𝗰𝗸𝗼𝗻𝘀\n\nResidents in the coastal city of Mombasa are set to usher in the Christmas and New Year season with a spectacular display of firecrackers, adding an extra layer of joy to the festivities.\n\nThe use of firecrackers during the Christmas and New Year season has become a cherished tradition in Mombasa, turning the night skies into a canvas of vibrant colours.\n\nMombasa city is once again set to witness sparkling lights of fireworks at night as the festive season kicks off in earnest, with the government urging the public to observe fire safety precautions.\n\nAs the December and New Year festive season beckons, fireworks are increasingly becoming part of the coastal city’s entertainment scene, with hotels, tourist resorts and other leisure establishments incorporating spectacular displays into their celebrations.\n\nBut amid the joyous anticipation of the season’s festivities, the government has raised concerns over public saf - Facebook",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbE82QjVLVGtTT1R5MmtiWG5WSmN3Q01OZGNBa1pQRXIwRWRteXBiUXBYZVhPOVg2WkpZM2kwYVprNVNVVXlOVkM1YmFBcmF3MmtIRkNvRmJtc1Z5NnpJSWlSdk8zeFQ0aXBrZjV6bFhPZDd2SGtENVJYTmRJNWFRdVNpNWtrb2JTNkFTRHVmSG5Qd3FQWVdkNWROZG5GSVVGREw1dVdCUHM1OWFSa2pUTVZ0WUtWRjJUcW5Tckt3UmZsWnNwTUt0MFdIT05XaklQNWtVN1M0MVMzQmNyN3c?oc=5",
+    "date": "2026-12-03T08:00:00.000Z",
+    "source": "Facebook",
+    "score": 3
+   },
+   {
+    "group": "Events and seasons",
     "query": "Johannesburg events this month",
     "title": "November-December events guide: What's on in your city this week - Glamour South Africa",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVWZRdkZNUVBuU2EteGZzeHdBV1dMWUVpUm9kbWFhbDVNWGxEMFJlZlo5RHpHWmFtMzlJdlc1OWJuNTVsSHcwZGRVM1B4SW1FT21FMloyM1oyMHBtN05KUjF0cExKVHVsRm9peGhPLXl3T1EzazV0ekZpZTZkZXg4R1BkUnNyNUYxaFRTWmw0RTBCamVLMWt1SUhLckIxQkQxZU8yNnkxSnZxQnp0anhTTTdHd1dWWkduWXlnQjhPZ2gtcnA0RTM1bzNQVzM?oc=5",
@@ -59,24 +77,6 @@
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRXdWS2Npc1VZWC1obU5zek5mZXZQMXJaVnJyQmpfTGE2bWt6NkJZUnhveGZSNWZtS2lqeXN4WEN3ME1ydUdwMVQyMnh3eE9XZGNVT01xelRCU1pHYURfdC1ENVlESWpURkxIMmMwaXVrVTFMNERTTzlIazcyNXRENzdOaGQxSllNYklvbllId1dZdGNQcXZNMzhIOXhPTnBoMVlHemJ5RQ?oc=5",
     "date": "2026-11-25T09:00:00.000Z",
     "source": "Daily Investor",
-    "score": 3
-   },
-   {
-    "group": "Costs",
-    "query": "load shedding restaurants South Africa",
-    "title": "The TV presenter, model, and actor who opened a popular restaurant in South Africa’s richest city - Daily Investor",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOXpuNDBnMXNtYlJWT0xUZmo0UWxhczVsLUFESWNZZzE5Nk0teG82XzVTVkEzVjJkZ1JrV3QxdWd0cS1RdHJiaFhvMGItRkM2Sk5haFJZdnpiZVJwZUR3Ml85dmtGXzZINTdRcUljaXp6YUhPM2dpbXlnbGZFXzgyRDhTU0dDRF9hU0xGUlNPNnNFVXU3bGhuQS12a1d0UHYwTHBiQXFLQUJIV19XRW9ZZFhvT0JHc2UwUkNHMW5ZYTNWLWVwZWRuVzFLTDZ3TlFvSGgw?oc=5",
-    "date": "2026-11-20T08:00:00.000Z",
-    "source": "Daily Investor",
-    "score": 3
-   },
-   {
-    "group": "Costs",
-    "query": "load shedding restaurants South Africa",
-    "title": "Once unthinkable: SA goes 546 days without load shedding - The Citizen",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYlBWd2cxckZxNHlNZTlrU0ZDTnI3ZXZBd2JMdWR3ODRHMExLamc0OEhkaVNXTzV4SDVWeDJ4OG5Cd0JaaUN0dUJDVmJ5WHo4QWUxUXNfbmFBLXdjQlV4cGQ0cF9FNHpOeGp3QlVTdkhSdS1xeVQtcWRsenJXa1JEYVJJZVVKbTN3REotMEx3Q1FxblRiaFRVejFEZklBQzFSM19Ld0FHOFM?oc=5",
-    "date": "2026-11-16T08:00:00.000Z",
-    "source": "The Citizen",
     "score": 3
    }
   ],
@@ -97,8 +97,8 @@
   {
    "theme": "Costs",
    "hook": "Prices are moving, here is how we keep your plate fair.",
-   "body": "You have seen the headlines: \"Ekurhuleni residents slapped with power tariff hike just before Christmas\". We are keeping our menu honest and our portions generous. Come in this week and taste the difference.",
-   "based_on": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZXp6V1NreHhHNFZnbjV5X3FCOGl6Tk4zR1FRSmxkN3ozSWpCMjFlNHRxcjFIUUV4NlI3b1ZpSjdJTjQ5TkVMOXpIWWMxaFlZU2VSa1NyTDRUYlVtdktNb0Y4QVQ2STdJd0pqaGdZVUtnOWdwbU8wZWhJdkZZOXJ0S21rb3BDY2ZNeV80Yy1GS0VqZ3Z6am9NNzdWVi1Va0IwdHFOV3JwMHBZUFpfcnFzSFlqLXVTZw?oc=5",
+   "body": "You have seen the headlines: \"NCC investigates restaurants charging mandatory service fees of up to 15%\". We are keeping our menu honest and our portions generous. Come in this week and taste the difference.",
+   "based_on": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLVBWX2ZON1VTOUJKbWhFUnpKTEFHUHp2RUt6cEh4Wk5XemVncVlKWE10bW9UVmhUVFNOd0poSFRIdjJRRzZKUXFPRVk4RUZpSmFVekVrT1dyQzVmVThrdUNrcDhZaGxJcjRVSVA4VmN6LVFhRHpXZ1VNdG5hUEtxM1Awd3RHZmlzb3ZqUER6eWlRaXJKV2wtVzNIRlpScmY3Vk1DanRFQm5UQ1ZwZXlYNA?oc=5",
    "channels": [
     "facebook",
     "instagram"
