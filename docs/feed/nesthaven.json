@@ -2,11 +2,29 @@
  "business": "nesthaven",
  "business_name": "NestHaven Properties",
  "area": "Johannesburg / Sandton",
- "generated_at": "2026-12-14T07:50:17.857Z",
+ "generated_at": "2026-12-15T10:02:23.482Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
   "items": [
+   {
+    "group": "Rates and bonds",
+    "query": "South Africa interest rate home loans OR bond rates",
+    "title": "SA homeowners, here’s what could happen to your bond repayments next year - African Insider",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZHZ5c2ktWlp1ZWxiTFJPenUwdGVlQ2ZNT1FkWUxhZ2tYM2F2RHVOa1pETXhGWkhDMzY0MXdZdTduaWZ1RzJsemxqU3VBaExkUmUycUVGSWk3R01TZm5HMWdUSTh1d0NSSVZKeU9vbFNrTzBVcXMzSkhCYmlRT3BYd0VBWTRSckF5U29jTXcwRDZ0VGV3dUQ3bVp4TGxhTGp0UVExSzFGWDIxdVRpdGl4NDNn?oc=5",
+    "date": "2026-12-14T18:33:52.000Z",
+    "source": "African Insider",
+    "score": 4
+   },
+   {
+    "group": "Property market",
+    "query": "Johannesburg property market OR house prices",
+    "title": "Joburg's recovery could add almost R1m to property values – but decline could wipe out gains - thenational.co.za",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdHdlOFNZN2pGRS1NaHI5czFBM2dfS2ZLZkk3REdHVDJuMU5IMXBfLV95b2MzQ1FEMmdyOHVGWERmU0pQTUtHWkFjb3Qya3FLdEVBQXRobnRUV1pIWFlNQU1xakMwRjYxYk9kNy1jYXR0THE1R09EaC1KU0RRNG1sak9NT20?oc=5",
+    "date": "2026-12-14T09:30:00.000Z",
+    "source": "thenational.co.za",
+    "score": 4
+   },
    {
     "group": "Rates and bonds",
     "query": "repo rate South Africa property buyers",
@@ -19,28 +37,10 @@
    {
     "group": "Property market",
     "query": "Johannesburg property market OR house prices",
-    "title": "How South Africa’s Property Market is Eroding Household Wealth - The Common Sense",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcXZ4alF6Z3kyOEpmNlJBbWZDVW13eURhVjRBZTJJZV91OUxmSzc1djl4ZXBHWGdmRW5YMndBV1cyOFZiU1BxSExpaHZoSXBTcWpmVzZBa0dnX2pGbE9WanNJUlUwZEd5U3dUWklHVDM2UjVGQXJGaFpRRUwtV2xaRFdDZDJXNHpPTkl1YXFzYlhET0FjNXRubkpzMDRILTZUUEpSUUhTeXNqWWlTdUQxRmdKSzM?oc=5",
-    "date": "2026-12-14T03:03:59.000Z",
-    "source": "The Common Sense",
-    "score": 4
-   },
-   {
-    "group": "Property market",
-    "query": "Johannesburg property market OR house prices",
     "title": "Johannesburg property market’s recovery hinges on municipal turnaround - Business Day",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUNfNkxieDhBWHJFYlZpd211aDdYN3hOTnRDWXFiTHJtckwxTHdGWTFaZnp2VjNjWFUyREl5c2NPUnJEXzNGMkoxbUxUUlE2OWxSaGVpUEVscVYwcVV6OVhxRWJQUHBWVlRkdXhoVWRPR21OZXFfbVIydkhQWFpaNVdNOUNaWC1lMk5RTERLeWJzclE4Z0duQ3JVdHNUVVNvdUViNXBrQUdUV2oyNW1BMHhERFJJRndxeHRIY1Fn?oc=5",
     "date": "2026-12-12T07:00:00.000Z",
     "source": "Business Day",
-    "score": 4
-   },
-   {
-    "group": "Demand",
-    "query": "first time home buyers South Africa OR property demand Gauteng",
-    "title": "South Africa’s property market shifts as buyers reject overpriced homes amid debt pressure - thepost.co.za",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdjVTLUFRT2tPZHpob201TzhfSEVZSEw2N25vU2h2Q3E1NXJMcHdfWTdma29XeVczUmxIc0hOX3hQMGZfdnJLQm5GRlFYRk1yRXFMcFBmdFBtbFl2VzRiYXBEUURNWm5ZM2otMjhKU1ZrMHBSOVZSQkZndnBVbDBJQUFKZzBHOVJLanVyTklYeFlJallWNktNV3B0QjRxNHF0N09yaTRsZGdTTlk5bmNuaVBjSHk4OEhCdzAzYmx5NXJLYm1WV21lMEdJbFpXRkh6dWhvOS13amo?oc=5",
-    "date": "2026-12-11T14:04:21.000Z",
-    "source": "thepost.co.za",
     "score": 4
    },
    {
@@ -54,12 +54,12 @@
    },
    {
     "group": "Property market",
-    "query": "Johannesburg property market OR house prices",
-    "title": "Bruised but unbroken: SA property waits out the trough - Property Wheel",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMjZKWUNsajRUeEZKdDF3Sm1NZXFScDU4ajJHdnFNTUZEOEdoZlotY0dLRmxKWVBQUi1paHpRT1ZGeEE1ZTd6cWpDbk9vVG5XMm1IMnFyN0t2UXZ2Yk5TVmFlY1FaSUtVbDB3cnAzOFB5ZkpScmdfVG9Ga3lqa1FQV0JxVURhZFo2ZFltenRVaGpDeEZu?oc=5",
-    "date": "2026-12-04T11:48:00.000Z",
-    "source": "Property Wheel",
-    "score": 4
+    "query": "Sandton apartments for sale OR to rent",
+    "title": "Balwin Show Apartments Stay Open Over the Festive Public Holidays - mydurban.co.za",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb01JTFZNNmY2eFlEY21maHNBMTdDckl5SXVsS2FuTWktMzc5M2ZYUTBuM2dhV1hKWUd3dDV5UlRHSzdrc1RwTUlNNzBLaC1aV0E4NFNnU1Y0NTFqXzJndlJrSU1SdFhCa3lQT3lwWDRDVHFURDFqNUNNVS1kanlVcTdISDNpb25CcW9iVG1xT0hXQVE?oc=5",
+    "date": "2026-12-14T07:22:24.000Z",
+    "source": "mydurban.co.za",
+    "score": 3
    },
    {
     "group": "Demand",
@@ -71,12 +71,12 @@
     "score": 3
    },
    {
-    "group": "Property market",
-    "query": "Johannesburg property market OR house prices",
-    "title": "Gqeberha's property market gains momentum as buyers seek value and coastal living - eProp.co.za",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVERGdlF5Rm5TRTZxMWhUZEs3QlZYNU5JMXNOb0FMR200S2MzYVB0NGlWdFJDelZLbzBsRnNZa0tBbTl6OTFqaGhCX245bHoyZ2ZqdWc5LWFZMnlUakpPTUxncUg4MXZoNFlScDdsUWgxU1lhbVpqLUZqdC0yOFF6WWxJWnZPOTFKNHFmaDBnNWxnbzRjZWZsX3QyR3pvMEtLc3o0OGxfSnZxNGo3cU1kcWFwS2FUc2FmWjlIMFN3Q2dMREN2czF2SmNuM1NSRjluMllF?oc=5",
-    "date": "2026-12-08T06:05:43.000Z",
-    "source": "eProp.co.za",
+    "group": "Costs",
+    "query": "property transfer costs South Africa OR conveyancing fees",
+    "title": "Transferring Recurring Income Offshore: Annual AIT Approvals Could Ease the Administrative Burden for Non-Residents Taxpayers - Polity.org.za",
+    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQV2FlLUREU0ZhZzdLd01zOWJCUEhRR3VJMjIwa2poSzRLa1pxcTM1VjFqNGRYU2szWnk0Z0JVSlZqRldYZ2lGSkl3SHl0ekJVdldqZzdIU0RmQjdkclZ6Y3dEUXFMYVVHWVl5OTVCNkNyLWtPbkNaRnhUNEVvLWdfT1EtQVJxMmhTTjFHcEdmM0NKWFJ2bkpDLXFOSzdEQVJkZlRGVFMwMkZFbGpPNk5DcUZ4dVJBdVJDejF5NUU5bUY2RVFkQXlWWmRiZmZqNWZkZU1iRFdaZ1RVLUd1OUZPUldBMG4wNWUzTFlsOFlOdG9PQTNQM0ZtZ1BXMFczZw?oc=5",
+    "date": "2026-12-07T09:25:00.000Z",
+    "source": "Polity.org.za",
     "score": 3
    }
   ],
@@ -88,7 +88,7 @@
    "theme": "Rates",
    "hook": "What the rate decision means for your bond.",
    "body": "Rates are moving again. Here is what it means in rands on a typical Joburg bond, and whether to fix or stay variable. Ask us, we will work it out for your place.",
-   "based_on": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNTRiMDRhUXRHQ1dVRndwRVJlY1BZTEJVdlhvT1dVWXphLTMxREd6cWw5UTEwbFlOem9zem5hZFJPX3o5bUxpSmxpdDJZVGdCNVMwLXkxMmxjeWhSOGNqdVVPVUZMUHpuTFpDaFZNNDVyMkJzOG5FMVp1VTRSa0pHZTFwR09xREw0aVhtQmxzQm1zSWRTdUxYZ3FDQlVpN1lQOUFiMmkwelk3LUFzQjFfRlU4ODA2X3ZtdW1NeVotOEVtZEdqSTNyTFJwdUMzS19KcnNJQ19KVmhXZw?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZHZ5c2ktWlp1ZWxiTFJPenUwdGVlQ2ZNT1FkWUxhZ2tYM2F2RHVOa1pETXhGWkhDMzY0MXdZdTduaWZ1RzJsemxqU3VBaExkUmUycUVGSWk3R01TZm5HMWdUSTh1d0NSSVZKeU9vbFNrTzBVcXMzSkhCYmlRT3BYd0VBWTRSckF5U29jTXcwRDZ0VGV3dUQ3bVp4TGxhTGp0UVExSzFGWDIxdVRpdGl4NDNn?oc=5",
    "channels": [
     "facebook",
     "instagram"
@@ -99,7 +99,7 @@
    "theme": "Area spotlight",
    "hook": "Sandton vs the suburbs: what your money buys.",
    "body": "Same budget, very different homes. This week we compare what R2m buys in Sandton Central versus Fourways. Ask us for the full list.",
-   "based_on": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcXZ4alF6Z3kyOEpmNlJBbWZDVW13eURhVjRBZTJJZV91OUxmSzc1djl4ZXBHWGdmRW5YMndBV1cyOFZiU1BxSExpaHZoSXBTcWpmVzZBa0dnX2pGbE9WanNJUlUwZEd5U3dUWklHVDM2UjVGQXJGaFpRRUwtV2xaRFdDZDJXNHpPTkl1YXFzYlhET0FjNXRubkpzMDRILTZUUEpSUUhTeXNqWWlTdUQxRmdKSzM?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdHdlOFNZN2pGRS1NaHI5czFBM2dfS2ZLZkk3REdHVDJuMU5IMXBfLV95b2MzQ1FEMmdyOHVGWERmU0pQTUtHWkFjb3Qya3FLdEVBQXRobnRUV1pIWFlNQU1xakMwRjYxYk9kNy1jYXR0THE1R09EaC1KU0RRNG1sak9NT20?oc=5",
    "channels": [
     "facebook",
     "instagram"
@@ -110,7 +110,7 @@
    "theme": "Buyers",
    "hook": "First-time buyer? Start here.",
    "body": "Deposit, transfer costs, bond approval - the three things that catch first-time buyers. We walk you through all of it before you sign anything.",
-   "based_on": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUNfNkxieDhBWHJFYlZpd211aDdYN3hOTnRDWXFiTHJtckwxTHdGWTFaZnp2VjNjWFUyREl5c2NPUnJEXzNGMkoxbUxUUlE2OWxSaGVpUEVscVYwcVV6OVhxRWJQUHBWVlRkdXhoVWRPR21OZXFfbVIydkhQWFpaNVdNOUNaWC1lMk5RTERLeWJzclE4Z0duQ3JVdHNUVVNvdUViNXBrQUdUV2oyNW1BMHhERFJJRndxeHRIY1Fn?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNTRiMDRhUXRHQ1dVRndwRVJlY1BZTEJVdlhvT1dVWXphLTMxREd6cWw5UTEwbFlOem9zem5hZFJPX3o5bUxpSmxpdDJZVGdCNVMwLXkxMmxjeWhSOGNqdVVPVUZMUHpuTFpDaFZNNDVyMkJzOG5FMVp1VTRSa0pHZTFwR09xREw0aVhtQmxzQm1zSWRTdUxYZ3FDQlVpN1lQOUFiMmkwelk3LUFzQjFfRlU4ODA2X3ZtdW1NeVotOEVtZEdqSTNyTFJwdUMzS19KcnNJQ19KVmhXZw?oc=5",
    "channels": [
     "facebook",
     "instagram"
@@ -121,7 +121,7 @@
    "theme": "Demand",
    "hook": "The Joburg market is moving.",
    "body": "Good listings are moving fast this month. If you are buying or selling, timing matters more than price talk. Message us for a free valuation.",
-   "based_on": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdjVTLUFRT2tPZHpob201TzhfSEVZSEw2N25vU2h2Q3E1NXJMcHdfWTdma29XeVczUmxIc0hOX3hQMGZfdnJLQm5GRlFYRk1yRXFMcFBmdFBtbFl2VzRiYXBEUURNWm5ZM2otMjhKU1ZrMHBSOVZSQkZndnBVbDBJQUFKZzBHOVJLanVyTklYeFlJallWNktNV3B0QjRxNHF0N09yaTRsZGdTTlk5bmNuaVBjSHk4OEhCdzAzYmx5NXJLYm1WV21lMEdJbFpXRkh6dWhvOS13amo?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUNfNkxieDhBWHJFYlZpd211aDdYN3hOTnRDWXFiTHJtckwxTHdGWTFaZnp2VjNjWFUyREl5c2NPUnJEXzNGMkoxbUxUUlE2OWxSaGVpUEVscVYwcVV6OVhxRWJQUHBWVlRkdXhoVWRPR21OZXFfbVIydkhQWFpaNVdNOUNaWC1lMk5RTERLeWJzclE4Z0duQ3JVdHNUVVNvdUViNXBrQUdUV2oyNW1BMHhERFJJRndxeHRIY1Fn?oc=5",
    "channels": [
     "facebook",
     "instagram"
