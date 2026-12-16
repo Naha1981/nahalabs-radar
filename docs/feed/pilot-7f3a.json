@@ -2,11 +2,20 @@
  "business": "pilot-7f3a",
  "business_name": "Pilot restaurant",
  "area": "Johannesburg / Sandton / Woodmead",
- "generated_at": "2026-12-15T10:02:20.728Z",
+ "generated_at": "2026-12-16T05:55:11.544Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
   "items": [
+   {
+    "group": "Costs",
+    "query": "restaurant food prices South Africa OR food inflation South Africa",
+    "title": "Fruits, meat and tech: What is cheaper in South Africa for Christmas 2026? - SAPeople",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYmJKWVZ2aWJUN2pJZHhfaHRaRUNYNTgwdUt6TVduV3R5c29jc2ZMY0RWOWd5aGpHSHphd24wWGFRN0ZzbnRLcUdCVkxULWg5ZG40QWY2OFIzQm9Pa1g3NzNHVGtLaDVHb0dmamEwSHEtSDk1UFlzY3dWNl80Zm1aeF8yTWdGSmpQTjk3UENtQWdlQnJJWmdJemJpMXdnVDlWUDZNQTZYb1M1c2VFbTc4Tk9XeV9yeUFJandwWlpn?oc=5",
+    "date": "2026-12-15T07:16:50.000Z",
+    "source": "SAPeople",
+    "score": 4
+   },
    {
     "group": "Dining and demand",
     "query": "Sandton restaurants new opening OR best restaurants",
@@ -17,75 +26,61 @@
     "score": 4
    },
    {
+    "group": "Events and seasons",
+    "query": "Johannesburg events this month",
+    "title": "Johannesburg Christmas markets: 10 festive events to visit this December - IOL",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNl9peWNDZ1liVXVHWGh3ajFmLWZLZVZaYTMtZHdnQmc2djFicjIzWC03Nml3djkyb3NuenVNMXA3ay1BNElSNGlkUXpuUVJGczJuZUQxTjJHQWtIbUczeFF3RzdxVkJrOHEzSzhSRDZOVmVkM0dxZUE1VnRUR0xmeGt2MHJoTnZTcjU0Y1J2bTVJd3RScTZPOHFHdXZmcEFSdGhUVzN1Zko0d2ZMbk9ERTFmTmJpZW0waDNvNg?oc=5",
+    "date": "2026-12-04T08:00:00.000Z",
+    "source": "IOL",
+    "score": 4
+   },
+   {
+    "group": "Costs",
+    "query": "electricity tariff increase restaurants South Africa",
+    "title": "Ramokgopa warns municipal debt poses threat to electricity security - Jacaranda FM",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNc1RxZmZvcEV6Zll2cFZKcnQ0bGZab054UFRJX3UzanlUVUR1VDNrZ1NsSl82elhLVjB6cC1vSUZRRXhHTmZYc1c4RjNRbmZMVjNFcHRUaHRNY3BMeXVRTmE2Z1Vfa3RILTZ1UE04ajlNMEQ4NG4zcXFJUEF6UmhLRWJLRkhmR0JkbnFGckFfc09hR3lLNWJFTQ?oc=5",
+    "date": "2026-12-16T05:45:00.000Z",
+    "source": "Jacaranda FM",
+    "score": 3
+   },
+   {
     "group": "Costs",
     "query": "load shedding restaurants South Africa",
-    "title": "Load shedding tops SA Google searches - News24",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMmZ3aGdUZmxqRkxCUnc5OXJCb0lSdThHczFDOXp1bHR5MTNaOXF2d0JVRjgzdXR0enNkTnd0RVp0bk9Ta3dCN29EUTJKNndBT3FjN1dFcENFN24yT1E0ZS1lbzgwbWlMMXJpOXFMM2RpekxucFlnWnIzSFpkekI2NGNiblQ2YVg3R0E?oc=5",
-    "date": "2026-12-09T08:00:00.000Z",
+    "title": "Ramokgopa warns municipal debt poses threat to electricity security - ECR",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMzNCeHJMa1gtemtoOUE0Z2h6b1d0RV9hZVhEcm5SN09kYW1UTEdnaEFoMjEyNFlSR3pTdE5SbllkQ0ZxckY1SGtwT19xU0JvMWc0eEhpNG5TT1RsSUVnc2tsWXI5a1J1ZVVUbFE0bHhFT0V5QkE1anJia1h6UzdaTWdtZHI0VGZkUVVjWURPcGw?oc=5",
+    "date": "2026-12-15T15:10:00.000Z",
+    "source": "ECR",
+    "score": 3
+   },
+   {
+    "group": "Events and seasons",
+    "query": "Johannesburg festive season dining OR Christmas functions restaurants",
+    "title": "10 Eat Out star restaurants serving Christmas and New Year’s menus this festive season - News24",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZVJkTlZpNG9hc2VFZlZFZGFWb3Npd0JET3JXQ3dacUV2Ml9SaHQ3UXFOMUhnb2FLQmExTjZ0X1NEYVN4dlpYMzc5XzRGZ0VfMWIwXzl0U3NHVFVCcUZubWprdmJRa1JCLWtSUTczdV81dmJlRFlpdVBrTXpZVGU3Vl9KWWRvUXBhVzMyWFIzVjJRbmhjR0JNNzlOMXZFZFU0SWU4dDc4WUxMUmpWSXpVU3BzRzkzb2ZKN0tUV0daMlhscTNnYTBuRVM1RUZpb3lz?oc=5",
+    "date": "2026-12-15T13:28:01.000Z",
     "source": "News24",
-    "score": 4
+    "score": 3
+   },
+   {
+    "group": "Costs",
+    "query": "load shedding restaurants South Africa",
+    "title": "Power cuts don’t take a festive break - Bizcommunity",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZlg1OWpZOWU5Z2d3NjV6MVRLRkltZFpBcWZCNno3N1lMNUphVWpEanZ4aFNUak9rZUtZZFR2TnAzcjdmZV9pZjhacDlrUEpTRXFMX3RoeXdMdlh5Q1B4Y0lXZFlOd1g1emhwNkZaNFYwZ245SlRxRERINUZkTi1vUUtVeG5BZXlj?oc=5",
+    "date": "2026-12-15T13:23:21.000Z",
+    "source": "Bizcommunity",
+    "score": 3
    },
    {
     "group": "Dining and demand",
     "query": "Sandton restaurants new opening OR best restaurants",
-    "title": "Mugg & Bean grows from one Waterfront café to 300 franchised restaurants in 30 years - Novus Press Bulletin",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNck1pX3BiU2FEMU5yek5SUmVkZ1REMEYxTmtKNXE4VXpYanRHT3pPeVcxLTRfQ2t5bUJQX3NUUVZpZm1yVVlWMlVNVVlXbXE1Q1JGVnN5TS1VVW5reWkwd2hLNGg0dEFRMERTdV9lczZKZ3ZlM0FHZU5NMlhteHhSdGgyemRMVjJLMnF0U3I5T2RkYnpDelBrY2hJWmppVUlZQmpNTU5ibWJ1ZDE0bXVDMndhd19KQmsxM1RjdQ?oc=5",
-    "date": "2026-12-09T12:46:37.000Z",
-    "source": "Novus Press Bulletin",
-    "score": 3
-   },
-   {
-    "group": "Dining and demand",
-    "query": "Johannesburg restaurant bookings OR dining out trends",
-    "title": "ANNOUNCED: winners of the 2025 Eat Out Woolworths Restaurant Awards - News24",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbFhDTWJhdWExcnIwZm1CczNzbHFISjJ3UDNUWGJ5ZUhfQzZIRGZLRWdENjh1TzBVdTlxbVpBczN5WVI3SU9tTDB0V3ZjVUR5Sk1xX0xndVUyS0o4SE5RS0RNRHRzbzYtQkhFRXJTRjN3ZFF2NHVnbXVWcDhPOHZzNUtRZE5sTjZmZ3NtNDR6bUp1Nk01NDl6enRpc1RiZng5dEJreWRCa0JRa0swR1gyeDRLX2lSN3RDd1Y0?oc=5",
-    "date": "2026-12-09T08:00:00.000Z",
-    "source": "News24",
-    "score": 3
-   },
-   {
-    "group": "Events and seasons",
-    "query": "Johannesburg festive season dining OR Christmas functions restaurants",
-    "title": "Christmas Comes to Bedford With Carols, Markets and Festive Experiences - Underground Press",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUpBWkJ6Y1hkcHIwQ2ZqSkZjLUFxS0ZyMnp6cE52aHdKX2RMTzBnVWpxLUpNTjdrdUFQZFByTTFZcXdHdWxQVjFrdzRsTnJ1NmRibnZVZEp0dzVid2lNaURHVEhYVmlEQ3JxTXNCdGVvMlNsS29LNWNIM3NKNGFNOEtidUgwUlJiTFVrZ0hzaw?oc=5",
-    "date": "2026-12-03T08:32:46.000Z",
-    "source": "Underground Press",
-    "score": 3
-   },
-   {
-    "group": "Events and seasons",
-    "query": "Johannesburg festive season dining OR Christmas functions restaurants",
-    "title": "8 child-friendly Christmas events in Joburg this festive season - Time Out Worldwide",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUndZaXlxT081UGhJNFd5bXFNUFF1elladEgtZWhUb01tQk1FZWhBUU1vaU54d0JfNjRXdTBxVEF1RmtkbU9WNUN1SzB0WVhaa2RjbVB6VzN2Uy1WNnFKUVJheXREbXl1Y0tvczJDMDJSQTA5c0ljcWJrZjZ4OTF3V0pRZDYyNW1iM1ZsN1N1Uk94Zmh4YTdrVGoxZEdISGpsOC1OMTFzZjk?oc=5",
-    "date": "2026-11-30T08:00:00.000Z",
+    "title": "Grind Coffee Run: finding my Grind, finding my fitness - Time Out Worldwide",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMWxwdFhLc1NRZ0R4OGF5bEJoSTVXSmhlNGFTcmdZU0RpYTZxZWZmbk5xT1Y1UzZVejZaRUtXak5pS2htbDY3cnM0akxjdmZUaWtnUmNGaXFNR3RaeVZxNFpLMjhGYUxJeFJtRXBrTHlYaVd2U2RwVkF6dmI4YndyMm1wdG5BQmdTcERTcm9qT3JyVWptUFN4TzJNNFZQa0ZoS2tZ?oc=5",
+    "date": "2026-12-11T02:03:00.000Z",
     "source": "Time Out Worldwide",
-    "score": 3
-   },
-   {
-    "group": "Events and seasons",
-    "query": "Johannesburg events this month",
-    "title": "November-December events guide: What's on in your city this week - Glamour South Africa",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVWZRdkZNUVBuU2EteGZzeHdBV1dMWUVpUm9kbWFhbDVNWGxEMFJlZlo5RHpHWmFtMzlJdlc1OWJuNTVsSHcwZGRVM1B4SW1FT21FMloyM1oyMHBtN05KUjF0cExKVHVsRm9peGhPLXl3T1EzazV0ekZpZTZkZXg4R1BkUnNyNUYxaFRTWmw0RTBCamVLMWt1SUhLckIxQkQxZU8yNnkxSnZxQnp0anhTTTdHd1dWWkduWXlnQjhPZ2gtcnA0RTM1bzNQVzM?oc=5",
-    "date": "2026-11-26T08:00:00.000Z",
-    "source": "Glamour South Africa",
-    "score": 3
-   },
-   {
-    "group": "Costs",
-    "query": "load shedding restaurants South Africa",
-    "title": "The TV presenter, model, and actor who opened a popular restaurant in South Africa’s richest city - Daily Investor",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOXpuNDBnMXNtYlJWT0xUZmo0UWxhczVsLUFESWNZZzE5Nk0teG82XzVTVkEzVjJkZ1JrV3QxdWd0cS1RdHJiaFhvMGItRkM2Sk5haFJZdnpiZVJwZUR3Ml85dmtGXzZINTdRcUljaXp6YUhPM2dpbXlnbGZFXzgyRDhTU0dDRF9hU0xGUlNPNnNFVXU3bGhuQS12a1d0UHYwTHBiQXFLQUJIV19XRW9ZZFhvT0JHc2UwUkNHMW5ZYTNWLWVwZWRuVzFLTDZ3TlFvSGgw?oc=5",
-    "date": "2026-11-20T08:00:00.000Z",
-    "source": "Daily Investor",
     "score": 3
    }
   ],
-  "errors": [
-   {
-    "query": "restaurant food prices South Africa OR food inflation South Africa",
-    "error": "rss 429"
-   }
-  ]
+  "errors": []
  },
  "whatsapp_engagement": {
   "real": true,
@@ -102,8 +97,8 @@
   {
    "theme": "Costs",
    "hook": "Prices are moving, here is how we keep your plate fair.",
-   "body": "You have seen the headlines: \"Load shedding tops SA Google searches\". We are keeping our menu honest and our portions generous. Come in this week and taste the difference.",
-   "based_on": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMmZ3aGdUZmxqRkxCUnc5OXJCb0lSdThHczFDOXp1bHR5MTNaOXF2d0JVRjgzdXR0enNkTnd0RVp0bk9Ta3dCN29EUTJKNndBT3FjN1dFcENFN24yT1E0ZS1lbzgwbWlMMXJpOXFMM2RpekxucFlnWnIzSFpkekI2NGNiblQ2YVg3R0E?oc=5",
+   "body": "You have seen the headlines: \"Fruits, meat and tech: What is cheaper in South Africa for Christmas 2026?\". We are keeping our menu honest and our portions generous. Come in this week and taste the difference.",
+   "based_on": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYmJKWVZ2aWJUN2pJZHhfaHRaRUNYNTgwdUt6TVduV3R5c29jc2ZMY0RWOWd5aGpHSHphd24wWGFRN0ZzbnRLcUdCVkxULWg5ZG40QWY2OFIzQm9Pa1g3NzNHVGtLaDVHb0dmamEwSHEtSDk1UFlzY3dWNl80Zm1aeF8yTWdGSmpQTjk3UENtQWdlQnJJWmdJemJpMXdnVDlWUDZNQTZYb1M1c2VFbTc4Tk9XeV9yeUFJandwWlpn?oc=5",
    "channels": [
     "facebook",
     "instagram"
@@ -114,7 +109,7 @@
    "theme": "Events",
    "hook": "Plan your next get-together with us.",
    "body": "The festive season is close and Joburg is busy. Book your table or your office function early, we will hold the best seats for you. Message us on WhatsApp to reserve.",
-   "based_on": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUpBWkJ6Y1hkcHIwQ2ZqSkZjLUFxS0ZyMnp6cE52aHdKX2RMTzBnVWpxLUpNTjdrdUFQZFByTTFZcXdHdWxQVjFrdzRsTnJ1NmRibnZVZEp0dzVid2lNaURHVEhYVmlEQ3JxTXNCdGVvMlNsS29LNWNIM3NKNGFNOEtidUgwUlJiTFVrZ0hzaw?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNl9peWNDZ1liVXVHWGh3ajFmLWZLZVZaYTMtZHdnQmc2djFicjIzWC03Nml3djkyb3NuenVNMXA3ay1BNElSNGlkUXpuUVJGczJuZUQxTjJHQWtIbUczeFF3RzdxVkJrOHEzSzhSRDZOVmVkM0dxZUE1VnRUR0xmeGt2MHJoTnZTcjU0Y1J2bTVJd3RScTZPOHFHdXZmcEFSdGhUVzN1Zko0d2ZMbk9ERTFmTmJpZW0waDNvNg?oc=5",
    "channels": [
     "facebook",
     "instagram"
