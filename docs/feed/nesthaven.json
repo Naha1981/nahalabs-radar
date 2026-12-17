@@ -2,7 +2,7 @@
  "business": "nesthaven",
  "business_name": "NestHaven Properties",
  "area": "Johannesburg / Sandton",
- "generated_at": "2026-12-16T17:10:09.515Z",
+ "generated_at": "2026-12-17T00:01:41.390Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -17,12 +17,12 @@
     "score": 4
    },
    {
-    "group": "Rates and bonds",
-    "query": "repo rate South Africa property buyers",
-    "title": "Buying a home in South Africa? Your interest rate could make a bigger difference than you think - Daily Investor",
-    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNTRiMDRhUXRHQ1dVRndwRVJlY1BZTEJVdlhvT1dVWXphLTMxREd6cWw5UTEwbFlOem9zem5hZFJPX3o5bUxpSmxpdDJZVGdCNVMwLXkxMmxjeWhSOGNqdVVPVUZMUHpuTFpDaFZNNDVyMkJzOG5FMVp1VTRSa0pHZTFwR09xREw0aVhtQmxzQm1zSWRTdUxYZ3FDQlVpN1lQOUFiMmkwelk3LUFzQjFfRlU4ODA2X3ZtdW1NeVotOEVtZEdqSTNyTFJwdUMzS19KcnNJQ19KVmhXZw?oc=5",
-    "date": "2026-12-14T05:52:50.000Z",
-    "source": "Daily Investor",
+    "group": "Property market",
+    "query": "Johannesburg property market OR house prices",
+    "title": "How South Africa’s Property Market is Eroding Household Wealth - The Common Sense",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcXZ4alF6Z3kyOEpmNlJBbWZDVW13eURhVjRBZTJJZV91OUxmSzc1djl4ZXBHWGdmRW5YMndBV1cyOFZiU1BxSExpaHZoSXBTcWpmVzZBa0dnX2pGbE9WanNJUlUwZEd5U3dUWklHVDM2UjVGQXJGaFpRRUwtV2xaRFdDZDJXNHpPTkl1YXFzYlhET0FjNXRubkpzMDRILTZUUEpSUUhTeXNqWWlTdUQxRmdKSzM?oc=5",
+    "date": "2026-12-14T03:03:59.000Z",
+    "source": "The Common Sense",
     "score": 4
    },
    {
@@ -32,15 +32,6 @@
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUNfNkxieDhBWHJFYlZpd211aDdYN3hOTnRDWXFiTHJtckwxTHdGWTFaZnp2VjNjWFUyREl5c2NPUnJEXzNGMkoxbUxUUlE2OWxSaGVpUEVscVYwcVV6OVhxRWJQUHBWVlRkdXhoVWRPR21OZXFfbVIydkhQWFpaNVdNOUNaWC1lMk5RTERLeWJzclE4Z0duQ3JVdHNUVVNvdUViNXBrQUdUV2oyNW1BMHhERFJJRndxeHRIY1Fn?oc=5",
     "date": "2026-12-12T07:00:00.000Z",
     "source": "Business Day",
-    "score": 4
-   },
-   {
-    "group": "Costs",
-    "query": "property transfer costs South Africa OR conveyancing fees",
-    "title": "How foreign nationals can purchase a residential property in South Africa - Novus Press Bulletin",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZXQ3MzQ3MTJTSHRzN0FiaWNHMVc5Sm94ZUMyQkh1SGdoZnozMkE4ZTVHSllEdW9sYnJ2VEpaYm0tTVdxRDZLUjgyclY2Z0hNbUx4WU5pRDM4VExSbEpxVUFrQktGLVBBbTBnN1BmdEFrYjVPaV9oandIOXN3MnhHUVZrSGxBSTk3S3RYWW00WUN4ZERFeDR1YnNPeDhqLVY2ajJMQ2dtUFlueUZpc21tdw?oc=5",
-    "date": "2026-12-08T10:06:36.000Z",
-    "source": "Novus Press Bulletin",
     "score": 4
    },
    {
@@ -71,16 +62,34 @@
     "score": 3
    },
    {
-    "group": "Costs",
-    "query": "property transfer costs South Africa OR conveyancing fees",
-    "title": "Transferring Recurring Income Offshore: Annual AIT Approvals Could Ease the Administrative Burden for Non-Residents Taxpayers - Polity.org.za",
-    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQV2FlLUREU0ZhZzdLd01zOWJCUEhRR3VJMjIwa2poSzRLa1pxcTM1VjFqNGRYU2szWnk0Z0JVSlZqRldYZ2lGSkl3SHl0ekJVdldqZzdIU0RmQjdkclZ6Y3dEUXFMYVVHWVl5OTVCNkNyLWtPbkNaRnhUNEVvLWdfT1EtQVJxMmhTTjFHcEdmM0NKWFJ2bkpDLXFOSzdEQVJkZlRGVFMwMkZFbGpPNk5DcUZ4dVJBdVJDejF5NUU5bUY2RVFkQXlWWmRiZmZqNWZkZU1iRFdaZ1RVLUd1OUZPUldBMG4wNWUzTFlsOFlOdG9PQTNQM0ZtZ1BXMFczZw?oc=5",
-    "date": "2026-12-07T09:25:00.000Z",
-    "source": "Polity.org.za",
+    "group": "Property market",
+    "query": "Sandton apartments for sale OR to rent",
+    "title": "Bedfordview residential property market comes into its own as buyers recognise its location and value - eProp.co.za",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPR3RDd0x3TDZUTjdQSldPbjdFN0pyMC1RVkJPX0Rmd1lIaDllZEgtTDBEV3Y5QWdGRlFfbWJhRXFXQ2dkVDBwOGJKbGtoekthM0hRVkdSZzU5ODBYTEtXazE1QTdLNURpNzFFeXM0QVE0MmZrQk1BSjRDSF9Ua1MweC05RUNKUE1fU0c0N1JDeVItRjB1VnR4ZUJzLTU4dzE0TnZvaDZBMzVWNHAwd0RBUmNTUWsxcWY4SWFaZWd5Wk54ejhvTjNKT0s4RDRSSWx3QWJjeFRNU29WUUFWd29tRnplekxaTjhkZ1FMeTdB?oc=5",
+    "date": "2026-12-03T08:00:00.000Z",
+    "source": "eProp.co.za",
+    "score": 3
+   },
+   {
+    "group": "Demand",
+    "query": "first time home buyers South Africa OR property demand Gauteng",
+    "title": "Gauteng’s property market is moving, but sellers need to understand the new rules - The Citizen",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYTRHMmxVTlkxdHV2M3pUMG5PXzFSQ0d5UXpheHZOUFY1SkFoTXBXVTluZ0RiVGl6V25ob29LWDFCWWQtd01FQXdDU25IZVVxcDVBZWQ5MDNIeDRMUUZDTXNfa19LanpEUmRmS0FaVDZZWWxKd3B2TjM3dWFIZkgzUl96MFZ2bHExRVBwY04xTjZ6SmtkVHFQV1lPT212VkdtWER6Vmdtd1RtTkE0MUZkUWk1Z25aLURFNVpoTFZFMFVfNFk5VzZnbllqYTZJMW1BSDloYVN5RFpfSExtYWV3bDBlbnpNdmNo?oc=5",
+    "date": "2026-12-01T01:12:46.000Z",
+    "source": "The Citizen",
     "score": 3
    }
   ],
-  "errors": []
+  "errors": [
+   {
+    "query": "repo rate South Africa property buyers",
+    "error": "rss 429"
+   },
+   {
+    "query": "property transfer costs South Africa OR conveyancing fees",
+    "error": "rss 429"
+   }
+  ]
  },
  "whatsapp_engagement": null,
  "post_suggestions": [
@@ -99,7 +108,7 @@
    "theme": "Area spotlight",
    "hook": "Sandton vs the suburbs: what your money buys.",
    "body": "Same budget, very different homes. This week we compare what R2m buys in Sandton Central versus Fourways. Ask us for the full list.",
-   "based_on": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNTRiMDRhUXRHQ1dVRndwRVJlY1BZTEJVdlhvT1dVWXphLTMxREd6cWw5UTEwbFlOem9zem5hZFJPX3o5bUxpSmxpdDJZVGdCNVMwLXkxMmxjeWhSOGNqdVVPVUZMUHpuTFpDaFZNNDVyMkJzOG5FMVp1VTRSa0pHZTFwR09xREw0aVhtQmxzQm1zSWRTdUxYZ3FDQlVpN1lQOUFiMmkwelk3LUFzQjFfRlU4ODA2X3ZtdW1NeVotOEVtZEdqSTNyTFJwdUMzS19KcnNJQ19KVmhXZw?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcXZ4alF6Z3kyOEpmNlJBbWZDVW13eURhVjRBZTJJZV91OUxmSzc1djl4ZXBHWGdmRW5YMndBV1cyOFZiU1BxSExpaHZoSXBTcWpmVzZBa0dnX2pGbE9WanNJUlUwZEd5U3dUWklHVDM2UjVGQXJGaFpRRUwtV2xaRFdDZDJXNHpPTkl1YXFzYlhET0FjNXRubkpzMDRILTZUUEpSUUhTeXNqWWlTdUQxRmdKSzM?oc=5",
    "channels": [
     "facebook",
     "instagram"
@@ -121,7 +130,7 @@
    "theme": "Demand",
    "hook": "The Joburg market is moving.",
    "body": "Good listings are moving fast this month. If you are buying or selling, timing matters more than price talk. Message us for a free valuation.",
-   "based_on": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZXQ3MzQ3MTJTSHRzN0FiaWNHMVc5Sm94ZUMyQkh1SGdoZnozMkE4ZTVHSllEdW9sYnJ2VEpaYm0tTVdxRDZLUjgyclY2Z0hNbUx4WU5pRDM4VExSbEpxVUFrQktGLVBBbTBnN1BmdEFrYjVPaV9oandIOXN3MnhHUVZrSGxBSTk3S3RYWW00WUN4ZERFeDR1YnNPeDhqLVY2ajJMQ2dtUFlueUZpc21tdw?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdHRTTUl6YjlNcXp4aXI4aFIxTGhkWnExOUc0RjlYdUxYUzhlcldnRVA5RkRKMzlKd3BnSFhid0s0TlB4M19GcUFlR3k1VmpvZl9pLVg3dkxkR3BIZmY5djZVVGJoYS1rb0JYREZnR0JrQzhZTFdmUzJ4emhvWl9nZS1wRkVyQU10UTcwRjNJYVFfX2R1RzFueG1FemlqUEJnYVhndA?oc=5",
    "channels": [
     "facebook",
     "instagram"
