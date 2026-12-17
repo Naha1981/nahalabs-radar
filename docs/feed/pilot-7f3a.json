@@ -2,7 +2,7 @@
  "business": "pilot-7f3a",
  "business_name": "Pilot restaurant",
  "area": "Johannesburg / Sandton / Woodmead",
- "generated_at": "2026-12-17T00:01:38.636Z",
+ "generated_at": "2026-12-17T05:47:07.702Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -53,15 +53,6 @@
     "score": 3
    },
    {
-    "group": "Costs",
-    "query": "electricity tariff increase restaurants South Africa",
-    "title": "Pensioner on SASSA grant: ‘I must cover food, electricity, and rates’ - The South African",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYWlVR0cwMklReTY0YVBWTmpSRkFCQjBaVVNPQ2RMQVh3TURjaVVRNjRFWG5vREdjOWpCVVp6blI4ZlFIWnl2WUh6SExEWkwtdjN6N0l0akhINkdZdGxYMmhuUnYzUGVGb1FYeUF2V2R0ZGFXWUVCTXQtcXBKMzlRYjFCTmNSSXV0MkRVbXhBSUR3Ry1BMlpETmxNaTIzMnpLZTU2WmRoZzgybERyZl96b01lWQ?oc=5",
-    "date": "2026-12-01T08:00:00.000Z",
-    "source": "The South African",
-    "score": 3
-   },
-   {
     "group": "Events and seasons",
     "query": "Johannesburg festive season dining OR Christmas functions restaurants",
     "title": "8 child-friendly Christmas events in Joburg this festive season - Time Out Worldwide",
@@ -78,14 +69,18 @@
     "date": "2026-11-27T08:00:00.000Z",
     "source": "The South African",
     "score": 3
+   },
+   {
+    "group": "Events and seasons",
+    "query": "Johannesburg events this month",
+    "title": "November-December events guide: What's on in your city this week - Glamour South Africa",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVWZRdkZNUVBuU2EteGZzeHdBV1dMWUVpUm9kbWFhbDVNWGxEMFJlZlo5RHpHWmFtMzlJdlc1OWJuNTVsSHcwZGRVM1B4SW1FT21FMloyM1oyMHBtN05KUjF0cExKVHVsRm9peGhPLXl3T1EzazV0ekZpZTZkZXg4R1BkUnNyNUYxaFRTWmw0RTBCamVLMWt1SUhLckIxQkQxZU8yNnkxSnZxQnp0anhTTTdHd1dWWkduWXlnQjhPZ2gtcnA0RTM1bzNQVzM?oc=5",
+    "date": "2026-11-26T08:00:00.000Z",
+    "source": "Glamour South Africa",
+    "score": 3
    }
   ],
-  "errors": [
-   {
-    "query": "Johannesburg restaurant bookings OR dining out trends",
-    "error": "rss 429"
-   }
-  ]
+  "errors": []
  },
  "whatsapp_engagement": {
   "real": true,
