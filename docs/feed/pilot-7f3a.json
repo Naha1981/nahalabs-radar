@@ -2,7 +2,7 @@
  "business": "pilot-7f3a",
  "business_name": "Pilot restaurant",
  "area": "Johannesburg / Sandton / Woodmead",
- "generated_at": "2026-12-17T22:00:35.309Z",
+ "generated_at": "2026-12-18T05:15:29.758Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -24,33 +24,6 @@
     "date": "2026-12-15T05:51:25.000Z",
     "source": "The South African",
     "score": 4
-   },
-   {
-    "group": "Dining and demand",
-    "query": "Sandton restaurants new opening OR best restaurants",
-    "title": "Fire, flavour and flair: Inside Sandton's new Smoke + Stone restaurant - Time Out Worldwide",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUlRrdmhLQUdMUm5uQm1KcV9oVHUxQml5aVBvNVRmNE1vVWRTRXkzQ0NLcmVPRVdleG4wZkVoVVo2N1RhWnc4SHE3eFR6bU94alZNaTNTZWxPQTRrS2syeDZ4eWpFSGlIdDl5U29STTA5dDU4X0t2VEdSQjQ1bWxlc1BCQklaaDZmUTMw?oc=5",
-    "date": "2026-12-15T04:28:22.000Z",
-    "source": "Time Out Worldwide",
-    "score": 4
-   },
-   {
-    "group": "Costs",
-    "query": "electricity tariff increase restaurants South Africa",
-    "title": "Are municipalities overcharging South African businesses for electricity? - Moneyweb",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaHlScW1UaGl6OW5kelQ5SWEtb3l1clZtbmQ4cWJtMnBqWENPM1RvYy1sY3ZUdmhSaS1XWUpZTGxSYVB1WUM3S3V2ZjdobjNYcGhFV0NZeHFsWFRoUEktOXJ5WDgzcXFQcWtueGlKbHFxdTV5dk1hSDFhRmdwbV96RFJvY0pUUDF6UThDbXRjUlZuUVBqekNRWU13U2k0cEdyV09YRnF2cjRnd3oxWU40T09ldF9PM0lOQmJzTmJjcmlCTE40b0lkekd5ZTRUM1E?oc=5",
-    "date": "2026-12-04T08:00:00.000Z",
-    "source": "Moneyweb",
-    "score": 4
-   },
-   {
-    "group": "Costs",
-    "query": "electricity tariff increase restaurants South Africa",
-    "title": "New electricity tariff hike catastrophic for consumers: Padayachee - SABC News",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORzNLaEphcldSNWptNEFXaEprV1RFTE5KblJOYXNSUVMzYVRITTZ0QjdSSXB6dE5Oa3ZSWkVWcjVzMnk1THRaMlhqQkd6R2FZcEFNV2hxMFJ6NUN0SnVNZlpjZ0JJS2UyNGZJaWlyWndrX1k0a3FhZ2tlcHROamNBQlpINjFXNWdZTEdzQlYtTVk2ZjRTdTY1bHNpN2I1RmZHNWRUb1Zncw?oc=5",
-    "date": "2026-12-17T18:34:01.000Z",
-    "source": "SABC News",
-    "score": 3
    },
    {
     "group": "Costs",
@@ -78,9 +51,45 @@
     "date": "2026-12-15T13:23:21.000Z",
     "source": "Bizcommunity",
     "score": 3
+   },
+   {
+    "group": "Costs",
+    "query": "restaurant food prices South Africa OR food inflation South Africa",
+    "title": "Can R200 still buy a family of four a takeaway meal in South Africa? - EWN",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUlp3QzhpWm82Sk51VmY5YzJfXzRIRG5WUTBWWDZMRE5HM19kQ3BfWWVWWEFCVnE0YldzYjN1aUZSQkdVczV1RDBTR2d4RjN2ZGFLRUt1OXEwckt2ZEJZQ0xtM05BWGVnZnUwYWtwTkZ2T0lMNVhTQVNIM3ptQ2ZLNGRWZkw3S1lWNTVjWWVsc18yaEYyLWk3Z1ZqWXU1bFNKaFE?oc=5",
+    "date": "2026-12-04T04:14:17.000Z",
+    "source": "EWN",
+    "score": 3
+   },
+   {
+    "group": "Dining and demand",
+    "query": "Johannesburg restaurant bookings OR dining out trends",
+    "title": "Hotels target local diners as rooftop bars and restaurants become lifestyle destinations - Johannesburg Sunday World",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcVA4TF80ZzJ4TV9MZG5BeGd2cm5USnVDSC1ORkVjMUpLWGN2ZXFJbEptSkNzRjFuamVCYkg2OFJJU1lFNjJ5S3NyU3Z4R0hHd0V4RWtMdGhoWDZxMlptN1k4QmxDOUE0Z09hZTJQVFItYXZXRDhaZE1kenlteG1abkI3aGViZHRMNVVvUUZXSWpMOVRxMXNJbE9NQW9vS0RwXzd2YTJDVV9ob0Z1U2gtT2tDS251RjRzY2RNLWdFWV9oc2s?oc=5",
+    "date": "2026-12-01T08:00:00.000Z",
+    "source": "Johannesburg Sunday World",
+    "score": 3
+   },
+   {
+    "group": "Events and seasons",
+    "query": "Johannesburg festive season dining OR Christmas functions restaurants",
+    "title": "8 child-friendly Christmas events in Joburg this festive season - Time Out Worldwide",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUndZaXlxT081UGhJNFd5bXFNUFF1elladEgtZWhUb01tQk1FZWhBUU1vaU54d0JfNjRXdTBxVEF1RmtkbU9WNUN1SzB0WVhaa2RjbVB6VzN2Uy1WNnFKUVJheXREbXl1Y0tvczJDMDJSQTA5c0ljcWJrZjZ4OTF3V0pRZDYyNW1iM1ZsN1N1Uk94Zmh4YTdrVGoxZEdISGpsOC1OMTFzZjk?oc=5",
+    "date": "2026-11-30T08:00:00.000Z",
+    "source": "Time Out Worldwide",
+    "score": 3
    }
   ],
-  "errors": []
+  "errors": [
+   {
+    "query": "Sandton restaurants new opening OR best restaurants",
+    "error": "rss 429"
+   },
+   {
+    "query": "electricity tariff increase restaurants South Africa",
+    "error": "rss 429"
+   }
+  ]
  },
  "whatsapp_engagement": {
   "real": true,
