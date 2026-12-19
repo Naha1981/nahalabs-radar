@@ -2,7 +2,7 @@
  "business": "pilot-7f3a",
  "business_name": "Pilot restaurant",
  "area": "Johannesburg / Sandton / Woodmead",
- "generated_at": "2026-12-19T05:04:46.833Z",
+ "generated_at": "2026-12-19T11:58:26.424Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -35,6 +35,15 @@
     "score": 4
    },
    {
+    "group": "Costs",
+    "query": "load shedding restaurants South Africa",
+    "title": "How Zimbabwe went nearly a year without load shedding - The South African",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMGtVd0gyRThKMUJGb3lQR1pLclVaNjAxSkRSekJBZGFUbzVFWUJOSHRZZUxqekZoOXVJby1FVWNvd0NKdmtFQmFZTnBQOENLUzQxcWZOV1huaGlvdjFFdlhFdHVuNGFFNWNJTTJobXBJOXBNSENNZExpVjNkTGJrcFNqUmxfWTljQ05KdXM1bFNDMUd4S1FUUTMxYWpIVjRXSWc?oc=5",
+    "date": "2026-12-15T05:51:25.000Z",
+    "source": "The South African",
+    "score": 4
+   },
+   {
     "group": "Dining and demand",
     "query": "Sandton restaurants new opening OR best restaurants",
     "title": "Fire, flavour and flair: Inside Sandton's new Smoke + Stone restaurant - Time Out Worldwide",
@@ -44,39 +53,30 @@
     "score": 4
    },
    {
-    "group": "Dining and demand",
-    "query": "Sandton restaurants new opening OR best restaurants",
-    "title": "The South African chef who has cooked for Leonardo DiCaprio and Denzel Washington and is behind one of the best restaurants in the country - Daily Investor",
-    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNYXdIT0haMXVkaFdxUmtVZWVwUVJwR2R3Q0pqWU1LLVZFdHVIaWs3UG51Q29obGp2dmNza0tPYjNKQ1V4MXNnWWZheEk2b2czX1JxZ3pKTWdBNEo1THRPMVpNdEpDTXU3aFNrcHZsczgyYUlvcElmRzBhcVFMSFhrZGdTaDZ4NUk3X3pNd25Sc0t5UVdBSDg3YlRBWno2MjgxR0Z3c2FBRVNqcmZFNXQzbmVnU0gzc25rYU1vSFNEWXhaY2FQUENKaUI3SzBBYkRSQ3dNYlRwdS1tbmJmT2ZBMVExZHFiMlEwdnZ3X21fYnRvWnl0QXpqZXZqNndJVVdWZzJreFFFSzBfa29NMkE?oc=5",
-    "date": "2026-12-05T09:00:00.000Z",
-    "source": "Daily Investor",
+    "group": "Events and seasons",
+    "query": "Johannesburg events this month",
+    "title": "What's on in Johannesburg this Reconciliation Day: 11 events to enjoy on your day off - Time Out Worldwide",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWHBkTEVWVGoybVhXVjRPUkpCalBrWGd4TFB1MjA1Z0ZveWMyN2twYzNXOHZOMUlnOFVqQWVUbzVoQmlHZ3VSNUg0MTdJRGJUX1hzT19oZ1FfaFlIZHBFYUx2ZXFpZXFrUE05dVdtVzFNZjBVY0Y2QklIaXRRMmpzZlYtbWZHRm8zQkNVdFBIdndyV1E0?oc=5",
+    "date": "2026-12-14T08:00:00.000Z",
+    "source": "Time Out Worldwide",
     "score": 4
+   },
+   {
+    "group": "Events and seasons",
+    "query": "Johannesburg festive season dining OR Christmas functions restaurants",
+    "title": "BONA Finds: Christmas markets for the festive season - Bona Magazine",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdDh5bURGbTB2R2FyRER2MHRaanVqMDBycEF0ZnRPeFdueFN5WkpHY3U5bE5ubVpoWW1rb0dxRW5LLXg0Q0FxWWxGU0VfZkhKZTRfcE9EZWJQSEJkZGs0ejJUWHpxVDRRRU0wMlBYNlYwTmprZmhIRDJWbHF1UEZRcU5mTjhwcDM2TFoxMGVR?oc=5",
+    "date": "2026-12-19T06:03:16.000Z",
+    "source": "Bona Magazine",
+    "score": 3
    },
    {
     "group": "Costs",
     "query": "electricity tariff increase restaurants South Africa",
     "title": "Cosatu warns of further hardship for workers as electricity tariffs set to rise in 2027 - IOL",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMzNtcFBEU1d2dF9oNVFwc2FocXlwNzQ1RWZVVFNRak9MX0dzd2lja0JuWUpwakVxWE9iYi1zNTF4blBleW5oTmNGMENZYXRwX3dCc0NTWDdfSUk5VGRER2pPN0JyOVRkcnVlSkdNVlRfeGZIaW1RRnNzY0JpQlVWWlhlZDk1NHpmelpuNUR2RDRuVnI1TmpPWGJWenhhSzJQcTBLSWdxdUNCZDRSbjhEWGRUYkxvVkl4UDdrOGE4UTNnXzlXRE9ILUZldmU?oc=5",
-    "date": "2026-12-18T18:32:51.000Z",
+    "date": "2026-12-18T18:04:07.000Z",
     "source": "IOL",
-    "score": 3
-   },
-   {
-    "group": "Costs",
-    "query": "load shedding restaurants South Africa",
-    "title": "Ramokgopa warns municipal debt poses threat to electricity security - ECR",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMzNCeHJMa1gtemtoOUE0Z2h6b1d0RV9hZVhEcm5SN09kYW1UTEdnaEFoMjEyNFlSR3pTdE5SbllkQ0ZxckY1SGtwT19xU0JvMWc0eEhpNG5TT1RsSUVnc2tsWXI5a1J1ZVVUbFE0bHhFT0V5QkE1anJia1h6UzdaTWdtZHI0VGZkUVVjWURPcGw?oc=5",
-    "date": "2026-12-15T15:10:00.000Z",
-    "source": "ECR",
-    "score": 3
-   },
-   {
-    "group": "Events and seasons",
-    "query": "Johannesburg festive season dining OR Christmas functions restaurants",
-    "title": "10 Eat Out star restaurants serving Christmas and New Year’s menus this festive season - News24",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZVJkTlZpNG9hc2VFZlZFZGFWb3Npd0JET3JXQ3dacUV2Ml9SaHQ3UXFOMUhnb2FLQmExTjZ0X1NEYVN4dlpYMzc5XzRGZ0VfMWIwXzl0U3NHVFVCcUZubWprdmJRa1JCLWtSUTczdV81dmJlRFlpdVBrTXpZVGU3Vl9KWWRvUXBhVzMyWFIzVjJRbmhjR0JNNzlOMXZFZFU0SWU4dDc4WUxMUmpWSXpVU3BzRzkzb2ZKN0tUV0daMlhscTNnYTBuRVM1RUZpb3lz?oc=5",
-    "date": "2026-12-15T13:28:01.000Z",
-    "source": "News24",
     "score": 3
    }
   ],
