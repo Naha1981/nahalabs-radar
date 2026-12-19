@@ -2,7 +2,7 @@
  "business": "nesthaven",
  "business_name": "NestHaven Properties",
  "area": "Johannesburg / Sandton",
- "generated_at": "2026-12-19T16:59:37.621Z",
+ "generated_at": "2026-12-19T21:14:25.524Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -53,6 +53,15 @@
     "score": 4
    },
    {
+    "group": "Rates and bonds",
+    "query": "repo rate South Africa property buyers",
+    "title": "Top Suburbs 2026: Where you should buy your next house - Financial Mail",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ1BLNFNzQmtCZzJUZTRMd2FfSUxUZjVJUEdIZjE4Q1FvLVF0bWN2dUY0QnlOdXBMNDVDWGF1V2VZNEZGMWVRdnRWS2ptaWdwM2xjcFV3YzduRUROMzN2cVdlcHBJVC1QT0hQa3hIaUUwOXRWTlFVakFjLUJoX1RFckw3c0t3X2tHS1RKaWdSSG80UHFneXc?oc=5",
+    "date": "2026-12-17T00:44:43.000Z",
+    "source": "Financial Mail",
+    "score": 3
+   },
+   {
     "group": "Costs",
     "query": "municipal rates increase Johannesburg property",
     "title": "Property rates in Durban five times higher than in Cape Town - newsday.co.za",
@@ -68,15 +77,6 @@
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb01JTFZNNmY2eFlEY21maHNBMTdDckl5SXVsS2FuTWktMzc5M2ZYUTBuM2dhV1hKWUd3dDV5UlRHSzdrc1RwTUlNNzBLaC1aV0E4NFNnU1Y0NTFqXzJndlJrSU1SdFhCa3lQT3lwWDRDVHFURDFqNUNNVS1kanlVcTdISDNpb25CcW9iVG1xT0hXQVE?oc=5",
     "date": "2026-12-14T07:22:24.000Z",
     "source": "mydurban.co.za",
-    "score": 3
-   },
-   {
-    "group": "Rates and bonds",
-    "query": "South Africa interest rate home loans OR bond rates",
-    "title": "Rand softens as focus turns to inflation data - Polity.org.za",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbzhDQ2NZWDlaUktIOVRNNzVVMmJNTnRPZWhsWGdhOVNOZVR5YTQ0c0ctWXdzcjlVeHhQZkJYekg2YUxkX1VuUWRodkVrY09naUhSMkNfb0QzaEVrTk5BcTZ3ai1mc2lOTFNkTDlIWUtuTmg1c3dkT3NSRkV2QTdjWmNneHFtVjVkcFcyRjJCZnluUlJG?oc=5",
-    "date": "2026-12-14T06:58:00.000Z",
-    "source": "Polity.org.za",
     "score": 3
    }
   ],
