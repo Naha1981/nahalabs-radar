@@ -2,7 +2,7 @@
  "business": "nesthaven",
  "business_name": "NestHaven Properties",
  "area": "Johannesburg / Sandton",
- "generated_at": "2026-12-20T04:55:07.980Z",
+ "generated_at": "2026-12-20T12:07:19.515Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -23,6 +23,15 @@
     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRTVzZ0g5Qm9UVWNpanpPZDlSTjJ5VWdSb2RWS3hzR0M1NHZpaVc0cldPaTA5OGRLM1A0bjQ5emNTRGJDSklZZ3JjckY3SGxCUzRZYWtEQVI3dHhfVGE2RFdSYjQwM1dnMkFqNmpjdVNaOFRxaF9Fa3djSDUzVG9kNTZ5M2tzQUdSR09MWkJPTXhJaW5IOFB1TEhuV2RaSk5Wd2p3MTRseEpMNE1aT3U4TEtxZ1A0UEhKMWdsQ2E2V0laQ0Q1azRzWDVfTENBRnVRY3I3TkVmaU1PclBIOEFqa1IxQXo?oc=5",
     "date": "2026-12-17T06:15:39.000Z",
     "source": "MyBroadband",
+    "score": 4
+   },
+   {
+    "group": "Rates and bonds",
+    "query": "South Africa interest rate home loans OR bond rates",
+    "title": "SA homeowners, here’s what could happen to your bond repayments next year - African Insider",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZHZ5c2ktWlp1ZWxiTFJPenUwdGVlQ2ZNT1FkWUxhZ2tYM2F2RHVOa1pETXhGWkhDMzY0MXdZdTduaWZ1RzJsemxqU3VBaExkUmUycUVGSWk3R01TZm5HMWdUSTh1d0NSSVZKeU9vbFNrTzBVcXMzSkhCYmlRT3BYd0VBWTRSckF5U29jTXcwRDZ0VGV3dUQ3bVp4TGxhTGp0UVExSzFGWDIxdVRpdGl4NDNn?oc=5",
+    "date": "2026-12-14T18:33:52.000Z",
+    "source": "African Insider",
     "score": 4
    },
    {
@@ -69,15 +78,6 @@
     "date": "2026-12-14T07:22:24.000Z",
     "source": "mydurban.co.za",
     "score": 3
-   },
-   {
-    "group": "Rates and bonds",
-    "query": "South Africa interest rate home loans OR bond rates",
-    "title": "Rand softens as focus turns to inflation data - Polity.org.za",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbzhDQ2NZWDlaUktIOVRNNzVVMmJNTnRPZWhsWGdhOVNOZVR5YTQ0c0ctWXdzcjlVeHhQZkJYekg2YUxkX1VuUWRodkVrY09naUhSMkNfb0QzaEVrTk5BcTZ3ai1mc2lOTFNkTDlIWUtuTmg1c3dkT3NSRkV2QTdjWmNneHFtVjVkcFcyRjJCZnluUlJG?oc=5",
-    "date": "2026-12-14T06:58:00.000Z",
-    "source": "Polity.org.za",
-    "score": 3
    }
   ],
   "errors": []
@@ -110,7 +110,7 @@
    "theme": "Buyers",
    "hook": "First-time buyer? Start here.",
    "body": "Deposit, transfer costs, bond approval - the three things that catch first-time buyers. We walk you through all of it before you sign anything.",
-   "based_on": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUNfNkxieDhBWHJFYlZpd211aDdYN3hOTnRDWXFiTHJtckwxTHdGWTFaZnp2VjNjWFUyREl5c2NPUnJEXzNGMkoxbUxUUlE2OWxSaGVpUEVscVYwcVV6OVhxRWJQUHBWVlRkdXhoVWRPR21OZXFfbVIydkhQWFpaNVdNOUNaWC1lMk5RTERLeWJzclE4Z0duQ3JVdHNUVVNvdUViNXBrQUdUV2oyNW1BMHhERFJJRndxeHRIY1Fn?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZHZ5c2ktWlp1ZWxiTFJPenUwdGVlQ2ZNT1FkWUxhZ2tYM2F2RHVOa1pETXhGWkhDMzY0MXdZdTduaWZ1RzJsemxqU3VBaExkUmUycUVGSWk3R01TZm5HMWdUSTh1d0NSSVZKeU9vbFNrTzBVcXMzSkhCYmlRT3BYd0VBWTRSckF5U29jTXcwRDZ0VGV3dUQ3bVp4TGxhTGp0UVExSzFGWDIxdVRpdGl4NDNn?oc=5",
    "channels": [
     "facebook",
     "instagram"
@@ -121,7 +121,7 @@
    "theme": "Demand",
    "hook": "The Joburg market is moving.",
    "body": "Good listings are moving fast this month. If you are buying or selling, timing matters more than price talk. Message us for a free valuation.",
-   "based_on": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZXQ3MzQ3MTJTSHRzN0FiaWNHMVc5Sm94ZUMyQkh1SGdoZnozMkE4ZTVHSllEdW9sYnJ2VEpaYm0tTVdxRDZLUjgyclY2Z0hNbUx4WU5pRDM4VExSbEpxVUFrQktGLVBBbTBnN1BmdEFrYjVPaV9oandIOXN3MnhHUVZrSGxBSTk3S3RYWW00WUN4ZERFeDR1YnNPeDhqLVY2ajJMQ2dtUFlueUZpc21tdw?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUNfNkxieDhBWHJFYlZpd211aDdYN3hOTnRDWXFiTHJtckwxTHdGWTFaZnp2VjNjWFUyREl5c2NPUnJEXzNGMkoxbUxUUlE2OWxSaGVpUEVscVYwcVV6OVhxRWJQUHBWVlRkdXhoVWRPR21OZXFfbVIydkhQWFpaNVdNOUNaWC1lMk5RTERLeWJzclE4Z0duQ3JVdHNUVVNvdUViNXBrQUdUV2oyNW1BMHhERFJJRndxeHRIY1Fn?oc=5",
    "channels": [
     "facebook",
     "instagram"
