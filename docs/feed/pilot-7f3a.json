@@ -2,11 +2,20 @@
  "business": "pilot-7f3a",
  "business_name": "Pilot restaurant",
  "area": "Johannesburg / Sandton / Woodmead",
- "generated_at": "2026-12-20T12:07:16.649Z",
+ "generated_at": "2026-12-20T17:17:50.815Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
   "items": [
+   {
+    "group": "Events and seasons",
+    "query": "Johannesburg festive season dining OR Christmas functions restaurants",
+    "title": "10 ways to enjoy your Joburg staycation this Christmas - The South African",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWFJvcmNBbTQzOEozV3hIVU4yckFtRTZKbjBaVkR5Y3BoN1Yzd2JpcXNIOURRVUpncXNXdXJkMGp3SS00S3ZWc2NuaDZwcnRqVnVBNjNIdnQ3bFJlZW9kMDlqTi11M25xUnQwWEsxbzRXaVBVdE5xeFZ3VVUxSUp0VzExYUNYQkk0bzBTWVVvSkl0Qm5vdTAySnhueDlFQQ?oc=5",
+    "date": "2026-12-20T13:20:45.000Z",
+    "source": "The South African",
+    "score": 4
+   },
    {
     "group": "Competitors",
     "query": "Sandton restaurant launches new menu OR specials",
@@ -69,15 +78,6 @@
     "date": "2026-12-14T08:00:00.000Z",
     "source": "Time Out Worldwide",
     "score": 4
-   },
-   {
-    "group": "Costs",
-    "query": "electricity tariff increase restaurants South Africa",
-    "title": "Cosatu warns of further hardship for workers as electricity tariffs set to rise in 2027 - IOL",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMzNtcFBEU1d2dF9oNVFwc2FocXlwNzQ1RWZVVFNRak9MX0dzd2lja0JuWUpwakVxWE9iYi1zNTF4blBleW5oTmNGMENZYXRwX3dCc0NTWDdfSUk5VGRER2pPN0JyOVRkcnVlSkdNVlRfeGZIaW1RRnNzY0JpQlVWWlhlZDk1NHpmelpuNUR2RDRuVnI1TmpPWGJWenhhSzJQcTBLSWdxdUNCZDRSbjhEWGRUYkxvVkl4UDdrOGE4UTNnXzlXRE9ILUZldmU?oc=5",
-    "date": "2026-12-18T18:00:00.000Z",
-    "source": "IOL",
-    "score": 3
    }
   ],
   "errors": []
@@ -109,7 +109,7 @@
    "theme": "Events",
    "hook": "Plan your next get-together with us.",
    "body": "The festive season is close and Joburg is busy. Book your table or your office function early, we will hold the best seats for you. Message us on WhatsApp to reserve.",
-   "based_on": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTFktaU51VWRsc3JZQ2VCdUExdVF0TXYwTkgtYmwtR0ZBNDIwWmV1SHdOODNTUXJQbVJjTWUyN24yeS12eENfSDRPTFJva2ZYTDdVWmhXMkszVFZ4NEJKMUVIb0VtRWd3ekZSZWlQNUdmY1g4YWs3bDM3TjF6Q2xOWVlXek5fWTFoOHk2UUhXNTA?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWFJvcmNBbTQzOEozV3hIVU4yckFtRTZKbjBaVkR5Y3BoN1Yzd2JpcXNIOURRVUpncXNXdXJkMGp3SS00S3ZWc2NuaDZwcnRqVnVBNjNIdnQ3bFJlZW9kMDlqTi11M25xUnQwWEsxbzRXaVBVdE5xeFZ3VVUxSUp0VzExYUNYQkk0bzBTWVVvSkl0Qm5vdTAySnhueDlFQQ?oc=5",
    "channels": [
     "facebook",
     "instagram"
