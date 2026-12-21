@@ -2,7 +2,7 @@
  "business": "nesthaven",
  "business_name": "NestHaven Properties",
  "area": "Johannesburg / Sandton",
- "generated_at": "2026-12-21T05:31:56.199Z",
+ "generated_at": "2026-12-21T15:06:42.654Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -26,12 +26,12 @@
     "score": 4
    },
    {
-    "group": "Rates and bonds",
-    "query": "South Africa interest rate home loans OR bond rates",
-    "title": "SA homeowners, here’s what could happen to your bond repayments next year - African Insider",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZHZ5c2ktWlp1ZWxiTFJPenUwdGVlQ2ZNT1FkWUxhZ2tYM2F2RHVOa1pETXhGWkhDMzY0MXdZdTduaWZ1RzJsemxqU3VBaExkUmUycUVGSWk3R01TZm5HMWdUSTh1d0NSSVZKeU9vbFNrTzBVcXMzSkhCYmlRT3BYd0VBWTRSckF5U29jTXcwRDZ0VGV3dUQ3bVp4TGxhTGp0UVExSzFGWDIxdVRpdGl4NDNn?oc=5",
-    "date": "2026-12-14T18:33:52.000Z",
-    "source": "African Insider",
+    "group": "Property market",
+    "query": "Johannesburg property market OR house prices",
+    "title": "Johannesburg property market’s recovery hinges on municipal turnaround - Business Day",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUNfNkxieDhBWHJFYlZpd211aDdYN3hOTnRDWXFiTHJtckwxTHdGWTFaZnp2VjNjWFUyREl5c2NPUnJEXzNGMkoxbUxUUlE2OWxSaGVpUEVscVYwcVV6OVhxRWJQUHBWVlRkdXhoVWRPR21OZXFfbVIydkhQWFpaNVdNOUNaWC1lMk5RTERLeWJzclE4Z0duQ3JVdHNUVVNvdUViNXBrQUdUV2oyNW1BMHhERFJJRndxeHRIY1Fn?oc=5",
+    "date": "2026-12-12T07:00:00.000Z",
+    "source": "Business Day",
     "score": 4
    },
    {
@@ -80,12 +80,7 @@
     "score": 3
    }
   ],
-  "errors": [
-   {
-    "query": "Johannesburg property market OR house prices",
-    "error": "rss 429"
-   }
-  ]
+  "errors": []
  },
  "whatsapp_engagement": null,
  "post_suggestions": [
@@ -115,7 +110,7 @@
    "theme": "Buyers",
    "hook": "First-time buyer? Start here.",
    "body": "Deposit, transfer costs, bond approval - the three things that catch first-time buyers. We walk you through all of it before you sign anything.",
-   "based_on": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZHZ5c2ktWlp1ZWxiTFJPenUwdGVlQ2ZNT1FkWUxhZ2tYM2F2RHVOa1pETXhGWkhDMzY0MXdZdTduaWZ1RzJsemxqU3VBaExkUmUycUVGSWk3R01TZm5HMWdUSTh1d0NSSVZKeU9vbFNrTzBVcXMzSkhCYmlRT3BYd0VBWTRSckF5U29jTXcwRDZ0VGV3dUQ3bVp4TGxhTGp0UVExSzFGWDIxdVRpdGl4NDNn?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUNfNkxieDhBWHJFYlZpd211aDdYN3hOTnRDWXFiTHJtckwxTHdGWTFaZnp2VjNjWFUyREl5c2NPUnJEXzNGMkoxbUxUUlE2OWxSaGVpUEVscVYwcVV6OVhxRWJQUHBWVlRkdXhoVWRPR21OZXFfbVIydkhQWFpaNVdNOUNaWC1lMk5RTERLeWJzclE4Z0duQ3JVdHNUVVNvdUViNXBrQUdUV2oyNW1BMHhERFJJRndxeHRIY1Fn?oc=5",
    "channels": [
     "facebook",
     "instagram"
