@@ -2,7 +2,7 @@
  "business": "pilot-7f3a",
  "business_name": "Pilot restaurant",
  "area": "Johannesburg / Sandton / Woodmead",
- "generated_at": "2026-12-20T21:33:01.188Z",
+ "generated_at": "2026-12-21T05:31:53.537Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -23,15 +23,6 @@
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3MFZlVUVCdWlGc1NjQkowZzdtUHk5eVFzVjVJTi1BVVNROXpGdnRDSU96MnNCbXcyQUlvVVZCcVZkS1ZQd2tkb2hUVlFOLWk1MHZWNllGN19QS2RoU2o0bFVaQzJHY1MzbDN5bm9n?oc=5",
     "date": "2026-12-20T06:00:00.000Z",
     "source": "Gauteng Tourism Authority",
-    "score": 4
-   },
-   {
-    "group": "Costs",
-    "query": "restaurant food prices South Africa OR food inflation South Africa",
-    "title": "El Niño could push South African food prices higher into 2027 - Bona Magazine",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLVh5Tkt5UVA4Q0hBNzNjalV4ay1JeFcyNkJwNWNpX3NSNWFzZGt4QV91U3FXWlkxQS12SEwyeWd0LXR1bGZmaWMweXVRUG5icTdMS0hDeXZuWThBR2JDdDNCa3FSeFctTGg4d29HeUZQdC1oUm1IMkY0bTVFUWdHLTJTcG51VjNpRmhyNHVZb284c3AwNEZSY3pveWRZclFVQ2c?oc=5",
-    "date": "2026-12-19T14:33:57.000Z",
-    "source": "Bona Magazine",
     "score": 4
    },
    {
@@ -78,9 +69,23 @@
     "date": "2026-12-14T08:00:00.000Z",
     "source": "Time Out Worldwide",
     "score": 4
+   },
+   {
+    "group": "Dining and demand",
+    "query": "Johannesburg restaurant bookings OR dining out trends",
+    "title": "My brew in Jozi: Where some of Joburg’s top chefs get their caffeine kick - News24",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTERWT3ppLXVrNUlNTG9TZEtQMVhZWEh4OExmUXJXRFp0YjRnUjZtZGtuYVQ3U0VieUxyalJwb2dublZhb283YUx2MTM0QVZ6anVJWE50VUVDZGxqOGlscEFGaWQ5MWxTN01GZ0poOFZMdUpGSm1KV0ZvdDJYQWZOZ1RMR3JaY2ZUVGpHLV85OXA0ak4tRHF4MHNYVFVTUlBBNDBKMXRuT0R5YWhGOThTdzEtcXdYWW1uVzdLS1FHR00wQWZP?oc=5",
+    "date": "2026-12-09T08:00:00.000Z",
+    "source": "News24",
+    "score": 4
    }
   ],
-  "errors": []
+  "errors": [
+   {
+    "query": "load shedding restaurants South Africa",
+    "error": "rss 429"
+   }
+  ]
  },
  "whatsapp_engagement": {
   "real": true,
@@ -97,8 +102,8 @@
   {
    "theme": "Costs",
    "hook": "Prices are moving, here is how we keep your plate fair.",
-   "body": "You have seen the headlines: \"El Niño could push South African food prices higher into 2027\". We are keeping our menu honest and our portions generous. Come in this week and taste the difference.",
-   "based_on": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLVh5Tkt5UVA4Q0hBNzNjalV4ay1JeFcyNkJwNWNpX3NSNWFzZGt4QV91U3FXWlkxQS12SEwyeWd0LXR1bGZmaWMweXVRUG5icTdMS0hDeXZuWThBR2JDdDNCa3FSeFctTGg4d29HeUZQdC1oUm1IMkY0bTVFUWdHLTJTcG51VjNpRmhyNHVZb284c3AwNEZSY3pveWRZclFVQ2c?oc=5",
+   "body": "You have seen the headlines: \"R2,625 per month electricity price blow for South Africans\". We are keeping our menu honest and our portions generous. Come in this week and taste the difference.",
+   "based_on": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdGsxellzYzRxVHR2XzhTbkM4c1dmblRYd2ktZkM0MWh4Z3hYLVVxMkd5RERWZ2dlczIxZkFMcDNLMzBiMTQtZTVHTHhZZ3NIS2J1RWx2SU1CbTU2Uk1KTy1PbnRQcFlnSTl3Zi1pUGo4WlJ4b184UkUteEZGY1FHSFZtdFJLbXZoMnpERGhQRmZILW82SmxEdGF2UUNwUjg0OTVURlIxNA?oc=5",
    "channels": [
     "facebook",
     "instagram"

@@ -2,7 +2,7 @@
  "business": "nesthaven",
  "business_name": "NestHaven Properties",
  "area": "Johannesburg / Sandton",
- "generated_at": "2026-12-20T21:33:03.956Z",
+ "generated_at": "2026-12-21T05:31:56.199Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -32,15 +32,6 @@
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZHZ5c2ktWlp1ZWxiTFJPenUwdGVlQ2ZNT1FkWUxhZ2tYM2F2RHVOa1pETXhGWkhDMzY0MXdZdTduaWZ1RzJsemxqU3VBaExkUmUycUVGSWk3R01TZm5HMWdUSTh1d0NSSVZKeU9vbFNrTzBVcXMzSkhCYmlRT3BYd0VBWTRSckF5U29jTXcwRDZ0VGV3dUQ3bVp4TGxhTGp0UVExSzFGWDIxdVRpdGl4NDNn?oc=5",
     "date": "2026-12-14T18:33:52.000Z",
     "source": "African Insider",
-    "score": 4
-   },
-   {
-    "group": "Property market",
-    "query": "Johannesburg property market OR house prices",
-    "title": "Johannesburg property market’s recovery hinges on municipal turnaround - Business Day",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUNfNkxieDhBWHJFYlZpd211aDdYN3hOTnRDWXFiTHJtckwxTHdGWTFaZnp2VjNjWFUyREl5c2NPUnJEXzNGMkoxbUxUUlE2OWxSaGVpUEVscVYwcVV6OVhxRWJQUHBWVlRkdXhoVWRPR21OZXFfbVIydkhQWFpaNVdNOUNaWC1lMk5RTERLeWJzclE4Z0duQ3JVdHNUVVNvdUViNXBrQUdUV2oyNW1BMHhERFJJRndxeHRIY1Fn?oc=5",
-    "date": "2026-12-12T07:00:00.000Z",
-    "source": "Business Day",
     "score": 4
    },
    {
@@ -78,9 +69,23 @@
     "date": "2026-12-14T07:22:24.000Z",
     "source": "mydurban.co.za",
     "score": 3
+   },
+   {
+    "group": "Rates and bonds",
+    "query": "South Africa interest rate home loans OR bond rates",
+    "title": "Rand softens as focus turns to inflation data - Polity.org.za",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbzhDQ2NZWDlaUktIOVRNNzVVMmJNTnRPZWhsWGdhOVNOZVR5YTQ0c0ctWXdzcjlVeHhQZkJYekg2YUxkX1VuUWRodkVrY09naUhSMkNfb0QzaEVrTk5BcTZ3ai1mc2lOTFNkTDlIWUtuTmg1c3dkT3NSRkV2QTdjWmNneHFtVjVkcFcyRjJCZnluUlJG?oc=5",
+    "date": "2026-12-14T06:58:00.000Z",
+    "source": "Polity.org.za",
+    "score": 3
    }
   ],
-  "errors": []
+  "errors": [
+   {
+    "query": "Johannesburg property market OR house prices",
+    "error": "rss 429"
+   }
+  ]
  },
  "whatsapp_engagement": null,
  "post_suggestions": [
@@ -121,7 +126,7 @@
    "theme": "Demand",
    "hook": "The Joburg market is moving.",
    "body": "Good listings are moving fast this month. If you are buying or selling, timing matters more than price talk. Message us for a free valuation.",
-   "based_on": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUNfNkxieDhBWHJFYlZpd211aDdYN3hOTnRDWXFiTHJtckwxTHdGWTFaZnp2VjNjWFUyREl5c2NPUnJEXzNGMkoxbUxUUlE2OWxSaGVpUEVscVYwcVV6OVhxRWJQUHBWVlRkdXhoVWRPR21OZXFfbVIydkhQWFpaNVdNOUNaWC1lMk5RTERLeWJzclE4Z0duQ3JVdHNUVVNvdUViNXBrQUdUV2oyNW1BMHhERFJJRndxeHRIY1Fn?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZXQ3MzQ3MTJTSHRzN0FiaWNHMVc5Sm94ZUMyQkh1SGdoZnozMkE4ZTVHSllEdW9sYnJ2VEpaYm0tTVdxRDZLUjgyclY2Z0hNbUx4WU5pRDM4VExSbEpxVUFrQktGLVBBbTBnN1BmdEFrYjVPaV9oandIOXN3MnhHUVZrSGxBSTk3S3RYWW00WUN4ZERFeDR1YnNPeDhqLVY2ajJMQ2dtUFlueUZpc21tdw?oc=5",
    "channels": [
     "facebook",
     "instagram"
