@@ -2,27 +2,27 @@
  "business": "pilot-7f3a",
  "business_name": "Pilot restaurant",
  "area": "Johannesburg / Sandton / Woodmead",
- "generated_at": "2026-12-22T00:29:53.680Z",
+ "generated_at": "2026-12-22T13:55:47.946Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
   "items": [
    {
-    "group": "Dining and demand",
-    "query": "Sandton restaurants new opening OR best restaurants",
-    "title": "Festive events boost Sandton trading - CAJ News Africa",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xZlJaWDVjWXhyZXZCREhmMmlyM2p1bWp5cEZJZFlLSkN4Y3NsSi04aUdHdHVQak83amRaVDNWLS1kendZY3BzSFpvajJXVHNuLWhLOEdjWlZLdUVLbkNvZzlCQV9CQ0szejlVcHA1dDRQS1MwYTVFaVp1VnA5ZzA?oc=5",
-    "date": "2026-12-21T16:31:36.000Z",
-    "source": "CAJ News Africa",
-    "score": 4
-   },
-   {
     "group": "Costs",
     "query": "load shedding restaurants South Africa",
     "title": "South Africa passes 581 days without load-shedding, Eskom says - DNE Africa",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85bkFhTnBqSy1GM2VRR0dEZk9mVHVMamNOd1NnaDhzb1JsTGxnX0pVdWhRaDhaVXdvMHdoMXpRS2VIQlpTNlpVTmlnakZGdUhMb2cyWFFVX1pDQ1ZzZGJKME91MkppVXgta2dQQ3N0d29HLTk0Tmc?oc=5",
-    "date": "2026-12-21T16:13:00.000Z",
+    "date": "2026-12-22T02:17:32.000Z",
     "source": "DNE Africa",
+    "score": 4
+   },
+   {
+    "group": "Dining and demand",
+    "query": "Sandton restaurants new opening OR best restaurants",
+    "title": "Festive events boost Sandton trading - CAJ News Africa",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xZlJaWDVjWXhyZXZCREhmMmlyM2p1bWp5cEZJZFlLSkN4Y3NsSi04aUdHdHVQak83amRaVDNWLS1kendZY3BzSFpvajJXVHNuLWhLOEdjWlZLdUVLbkNvZzlCQV9CQ0szejlVcHA1dDRQS1MwYTVFaVp1VnA5ZzA?oc=5",
+    "date": "2026-12-21T16:30:36.000Z",
+    "source": "CAJ News Africa",
     "score": 4
    },
    {
@@ -62,21 +62,21 @@
     "score": 4
    },
    {
-    "group": "Costs",
-    "query": "load shedding restaurants South Africa",
-    "title": "How Zimbabwe went nearly a year without load shedding - The South African",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMGtVd0gyRThKMUJGb3lQR1pLclVaNjAxSkRSekJBZGFUbzVFWUJOSHRZZUxqekZoOXVJby1FVWNvd0NKdmtFQmFZTnBQOENLUzQxcWZOV1huaGlvdjFFdlhFdHVuNGFFNWNJTTJobXBJOXBNSENNZExpVjNkTGJrcFNqUmxfWTljQ05KdXM1bFNDMUd4S1FUUTMxYWpIVjRXSWc?oc=5",
-    "date": "2026-12-15T05:51:25.000Z",
-    "source": "The South African",
-    "score": 4
-   },
-   {
     "group": "Dining and demand",
     "query": "Sandton restaurants new opening OR best restaurants",
     "title": "Fire, flavour and flair: Inside Sandton's new Smoke + Stone restaurant - Time Out Worldwide",
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUlRrdmhLQUdMUm5uQm1KcV9oVHUxQml5aVBvNVRmNE1vVWRTRXkzQ0NLcmVPRVdleG4wZkVoVVo2N1RhWnc4SHE3eFR6bU94alZNaTNTZWxPQTRrS2syeDZ4eWpFSGlIdDl5U29STTA5dDU4X0t2VEdSQjQ1bWxlc1BCQklaaDZmUTMw?oc=5",
     "date": "2026-12-15T04:28:22.000Z",
     "source": "Time Out Worldwide",
+    "score": 4
+   },
+   {
+    "group": "Costs",
+    "query": "load shedding restaurants South Africa",
+    "title": "SA business points to economic progress following end of load shedding - EWN",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUHNVRVM1MmhUdFNNYmtSaGNZLXFncms2c01UcjFyTU5vRnM3azZUOTRzcWJ6a0hmRURYbzhMSWRhbkZIcGh5THMwamJpQUVDTU5td3I4ajdkS3RwaUR2YWQxRmxqQW5pQ1BHWTAxQi0zcWZmOEl6UklkYVoxbXRPRG9FZFJwRzdyQ09uQWp5ZU5ZMjdSNFJDLQ?oc=5",
+    "date": "2026-12-14T08:00:00.000Z",
+    "source": "EWN",
     "score": 4
    }
   ],
