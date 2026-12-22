@@ -2,36 +2,18 @@
  "business": "pilot-7f3a",
  "business_name": "Pilot restaurant",
  "area": "Johannesburg / Sandton / Woodmead",
- "generated_at": "2026-12-22T13:55:47.946Z",
+ "generated_at": "2026-12-22T23:01:43.821Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
   "items": [
    {
-    "group": "Costs",
-    "query": "load shedding restaurants South Africa",
-    "title": "South Africa passes 581 days without load-shedding, Eskom says - DNE Africa",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85bkFhTnBqSy1GM2VRR0dEZk9mVHVMamNOd1NnaDhzb1JsTGxnX0pVdWhRaDhaVXdvMHdoMXpRS2VIQlpTNlpVTmlnakZGdUhMb2cyWFFVX1pDQ1ZzZGJKME91MkppVXgta2dQQ3N0d29HLTk0Tmc?oc=5",
-    "date": "2026-12-22T02:17:32.000Z",
-    "source": "DNE Africa",
-    "score": 4
-   },
-   {
-    "group": "Dining and demand",
-    "query": "Sandton restaurants new opening OR best restaurants",
+    "group": "Events and seasons",
+    "query": "Johannesburg festive season dining OR Christmas functions restaurants",
     "title": "Festive events boost Sandton trading - CAJ News Africa",
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xZlJaWDVjWXhyZXZCREhmMmlyM2p1bWp5cEZJZFlLSkN4Y3NsSi04aUdHdHVQak83amRaVDNWLS1kendZY3BzSFpvajJXVHNuLWhLOEdjWlZLdUVLbkNvZzlCQV9CQ0szejlVcHA1dDRQS1MwYTVFaVp1VnA5ZzA?oc=5",
     "date": "2026-12-21T16:30:36.000Z",
     "source": "CAJ News Africa",
-    "score": 4
-   },
-   {
-    "group": "Competitors",
-    "query": "Sandton restaurant launches new menu OR specials",
-    "title": "Christmas in Gauteng 2026: Where to Eat, Stay and Celebrate From 24 to 26 December - Gauteng Tourism Authority",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3MFZlVUVCdWlGc1NjQkowZzdtUHk5eVFzVjVJTi1BVVNROXpGdnRDSU96MnNCbXcyQUlvVVZCcVZkS1ZQd2tkb2hUVlFOLWk1MHZWNllGN19QS2RoU2o0bFVaQzJHY1MzbDN5bm9n?oc=5",
-    "date": "2026-12-20T06:00:00.000Z",
-    "source": "Gauteng Tourism Authority",
     "score": 4
    },
    {
@@ -45,42 +27,76 @@
    },
    {
     "group": "Events and seasons",
-    "query": "Johannesburg events this month",
-    "title": "What’s on in Johannesburg this January - Time Out Worldwide",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTFktaU51VWRsc3JZQ2VCdUExdVF0TXYwTkgtYmwtR0ZBNDIwWmV1SHdOODNTUXJQbVJjTWUyN24yeS12eENfSDRPTFJva2ZYTDdVWmhXMkszVFZ4NEJKMUVIb0VtRWd3ekZSZWlQNUdmY1g4YWs3bDM3TjF6Q2xOWVlXek5fWTFoOHk2UUhXNTA?oc=5",
-    "date": "2026-12-17T22:00:00.000Z",
-    "source": "Time Out Worldwide",
-    "score": 4
-   },
-   {
-    "group": "Dining and demand",
-    "query": "Johannesburg restaurant bookings OR dining out trends",
-    "title": "The Summer Table: Two Johannesburg restaurants worth booking this season - GQ South Africa",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVld2RVo0N0ZzNnBCN0s0aVlvQklsaFA4QzZxTkpONW5kOEZONUZLVmFoVFJ5TU1SNmpwZjF1ZGRtR0x1Q2JnRFI5QmpqVW4yYUxkejhiSVRMYlpndkVjbnlWcEVtYTVjNHYxYzhuQmxOcmZ0aHFBYXhFZ3RmQy00cUU0VVJIbk5EdEVtTVdGRDZmU29MemctbEdwaW5QTHJacVduZE1RVzJORHJ1LXNBUWVBVGxtZFdvMDFz?oc=5",
-    "date": "2026-12-17T20:13:58.000Z",
-    "source": "GQ South Africa",
-    "score": 4
-   },
-   {
-    "group": "Dining and demand",
-    "query": "Sandton restaurants new opening OR best restaurants",
-    "title": "Fire, flavour and flair: Inside Sandton's new Smoke + Stone restaurant - Time Out Worldwide",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUlRrdmhLQUdMUm5uQm1KcV9oVHUxQml5aVBvNVRmNE1vVWRTRXkzQ0NLcmVPRVdleG4wZkVoVVo2N1RhWnc4SHE3eFR6bU94alZNaTNTZWxPQTRrS2syeDZ4eWpFSGlIdDl5U29STTA5dDU4X0t2VEdSQjQ1bWxlc1BCQklaaDZmUTMw?oc=5",
-    "date": "2026-12-15T04:28:22.000Z",
-    "source": "Time Out Worldwide",
-    "score": 4
+    "query": "Johannesburg festive season dining OR Christmas functions restaurants",
+    "title": "Christmas lunch without the fuss: 9 family-friendly restaurants to book - The Citizen",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONGhYeThLQlZBQmRQdjJsdGF6X3hFcWJsNXhZdVJQOWlVYTJXMC1IcmkzRnBWRk8zSm1vcW1wWFB0aVpDYi1Pd3hQRVNMcnMwWlhBRXZkakZ6NllmTGR2ZWtDOWs1cC1Qd2J0YU4wWXhXZm51eFBqaFdZTHBWRHpPc0s0SXFJRVNoY0tTX3p6dlE4aHlKSHBhSk9LemxFM3R3TlRGUHFMN3Y?oc=5",
+    "date": "2026-12-21T13:54:08.000Z",
+    "source": "The Citizen",
+    "score": 3
    },
    {
     "group": "Costs",
-    "query": "load shedding restaurants South Africa",
-    "title": "SA business points to economic progress following end of load shedding - EWN",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUHNVRVM1MmhUdFNNYmtSaGNZLXFncms2c01UcjFyTU5vRnM3azZUOTRzcWJ6a0hmRURYbzhMSWRhbkZIcGh5THMwamJpQUVDTU5td3I4ajdkS3RwaUR2YWQxRmxqQW5pQ1BHWTAxQi0zcWZmOEl6UklkYVoxbXRPRG9FZFJwRzdyQ09uQWp5ZU5ZMjdSNFJDLQ?oc=5",
-    "date": "2026-12-14T08:00:00.000Z",
-    "source": "EWN",
-    "score": 4
+    "query": "electricity tariff increase restaurants South Africa",
+    "title": "‘Who can afford this?’ Outcry over Eskom's latest electricity increase - The Mercury.co.za",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeWdaSGVfZnBrU214dDJKM2VDZmtKS2w0MlRlb09aOUN3VEZ4U3kxMW1NVTM3SVQwQ3pFVndWNGdJNDVzSTFMcGE3ZFFKWXJIbWtfM0JXWS13SjRRV3V3cWFENkxhLVRNUEdSV3VudFVfNFlndDBjVlBkNXVzc1BoekJveEk0dnYyNmkzZk1BTmNDSm1QTHp3eWdKWFNxaGZ0N1V3b1h2TnptMkdO?oc=5",
+    "date": "2026-12-21T10:50:05.000Z",
+    "source": "The Mercury.co.za",
+    "score": 3
+   },
+   {
+    "group": "Costs",
+    "query": "electricity tariff increase restaurants South Africa",
+    "title": "Cosatu warns of further hardship for workers as electricity tariffs set to rise in 2027 - IOL",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMzNtcFBEU1d2dF9oNVFwc2FocXlwNzQ1RWZVVFNRak9MX0dzd2lja0JuWUpwakVxWE9iYi1zNTF4blBleW5oTmNGMENZYXRwX3dCc0NTWDdfSUk5VGRER2pPN0JyOVRkcnVlSkdNVlRfeGZIaW1RRnNzY0JpQlVWWlhlZDk1NHpmelpuNUR2RDRuVnI1TmpPWGJWenhhSzJQcTBLSWdxdUNCZDRSbjhEWGRUYkxvVkl4UDdrOGE4UTNnXzlXRE9ILUZldmU?oc=5",
+    "date": "2026-12-18T18:02:52.000Z",
+    "source": "IOL",
+    "score": 3
+   },
+   {
+    "group": "Events and seasons",
+    "query": "Johannesburg festive season dining OR Christmas functions restaurants",
+    "title": "10 Eat Out star restaurants serving Christmas and New Year’s menus this festive season - News24",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZVJkTlZpNG9hc2VFZlZFZGFWb3Npd0JET3JXQ3dacUV2Ml9SaHQ3UXFOMUhnb2FLQmExTjZ0X1NEYVN4dlpYMzc5XzRGZ0VfMWIwXzl0U3NHVFVCcUZubWprdmJRa1JCLWtSUTczdV81dmJlRFlpdVBrTXpZVGU3Vl9KWWRvUXBhVzMyWFIzVjJRbmhjR0JNNzlOMXZFZFU0SWU4dDc4WUxMUmpWSXpVU3BzRzkzb2ZKN0tUV0daMlhscTNnYTBuRVM1RUZpb3lz?oc=5",
+    "date": "2026-12-15T13:28:01.000Z",
+    "source": "News24",
+    "score": 3
+   },
+   {
+    "group": "Events and seasons",
+    "query": "Johannesburg festive season dining OR Christmas functions restaurants",
+    "title": "8 child-friendly Christmas events in Joburg this festive season - Time Out Worldwide",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUndZaXlxT081UGhJNFd5bXFNUFF1elladEgtZWhUb01tQk1FZWhBUU1vaU54d0JfNjRXdTBxVEF1RmtkbU9WNUN1SzB0WVhaa2RjbVB6VzN2Uy1WNnFKUVJheXREbXl1Y0tvczJDMDJSQTA5c0ljcWJrZjZ4OTF3V0pRZDYyNW1iM1ZsN1N1Uk94Zmh4YTdrVGoxZEdISGpsOC1OMTFzZjk?oc=5",
+    "date": "2026-11-30T08:00:00.000Z",
+    "source": "Time Out Worldwide",
+    "score": 3
    }
   ],
-  "errors": []
+  "errors": [
+   {
+    "query": "Johannesburg restaurant bookings OR dining out trends",
+    "error": "rss 429"
+   },
+   {
+    "query": "Sandton restaurants new opening OR best restaurants",
+    "error": "rss 429"
+   },
+   {
+    "query": "load shedding restaurants South Africa",
+    "error": "rss 429"
+   },
+   {
+    "query": "restaurant food prices South Africa OR food inflation South Africa",
+    "error": "rss 429"
+   },
+   {
+    "query": "Johannesburg events this month",
+    "error": "rss 429"
+   },
+   {
+    "query": "Sandton restaurant launches new menu OR specials",
+    "error": "rss 429"
+   }
+  ]
  },
  "whatsapp_engagement": {
   "real": true,
@@ -97,8 +113,8 @@
   {
    "theme": "Costs",
    "hook": "Prices are moving, here is how we keep your plate fair.",
-   "body": "You have seen the headlines: \"South Africa passes 581 days without load-shedding, Eskom says\". We are keeping our menu honest and our portions generous. Come in this week and taste the difference.",
-   "based_on": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85bkFhTnBqSy1GM2VRR0dEZk9mVHVMamNOd1NnaDhzb1JsTGxnX0pVdWhRaDhaVXdvMHdoMXpRS2VIQlpTNlpVTmlnakZGdUhMb2cyWFFVX1pDQ1ZzZGJKME91MkppVXgta2dQQ3N0d29HLTk0Tmc?oc=5",
+   "body": "You have seen the headlines: \"R2,625 per month electricity price blow for South Africans\". We are keeping our menu honest and our portions generous. Come in this week and taste the difference.",
+   "based_on": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdGsxellzYzRxVHR2XzhTbkM4c1dmblRYd2ktZkM0MWh4Z3hYLVVxMkd5RERWZ2dlczIxZkFMcDNLMzBiMTQtZTVHTHhZZ3NIS2J1RWx2SU1CbTU2Uk1KTy1PbnRQcFlnSTl3Zi1pUGo4WlJ4b184UkUteEZGY1FHSFZtdFJLbXZoMnpERGhQRmZILW82SmxEdGF2UUNwUjg0OTVURlIxNA?oc=5",
    "channels": [
     "facebook",
     "instagram"
@@ -109,17 +125,6 @@
    "theme": "Events",
    "hook": "Plan your next get-together with us.",
    "body": "The festive season is close and Joburg is busy. Book your table or your office function early, we will hold the best seats for you. Message us on WhatsApp to reserve.",
-   "based_on": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTFktaU51VWRsc3JZQ2VCdUExdVF0TXYwTkgtYmwtR0ZBNDIwWmV1SHdOODNTUXJQbVJjTWUyN24yeS12eENfSDRPTFJva2ZYTDdVWmhXMkszVFZ4NEJKMUVIb0VtRWd3ekZSZWlQNUdmY1g4YWs3bDM3TjF6Q2xOWVlXek5fWTFoOHk2UUhXNTA?oc=5",
-   "channels": [
-    "facebook",
-    "instagram"
-   ],
-   "status": "draft_for_owner_approval"
-  },
-  {
-   "theme": "Demand",
-   "hook": "Fresh on the Joburg dining scene.",
-   "body": "Joburg is eating out again: \"Festive events boost Sandton trading\". Here is what we are serving this week. Ask us on WhatsApp for today's specials.",
    "based_on": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xZlJaWDVjWXhyZXZCREhmMmlyM2p1bWp5cEZJZFlLSkN4Y3NsSi04aUdHdHVQak83amRaVDNWLS1kendZY3BzSFpvajJXVHNuLWhLOEdjWlZLdUVLbkNvZzlCQV9CQ0szejlVcHA1dDRQS1MwYTVFaVp1VnA5ZzA?oc=5",
    "channels": [
     "facebook",

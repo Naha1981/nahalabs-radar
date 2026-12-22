@@ -2,14 +2,14 @@
  "business": "nesthaven",
  "business_name": "NestHaven Properties",
  "area": "Johannesburg / Sandton",
- "generated_at": "2026-12-22T13:55:50.900Z",
+ "generated_at": "2026-12-22T23:01:46.321Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
   "items": [
    {
-    "group": "Property market",
-    "query": "Johannesburg property market OR house prices",
+    "group": "Demand",
+    "query": "first time home buyers South Africa OR property demand Gauteng",
     "title": "South Africa’s property market faces new trends in 2027 - thenational.co.za",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMkI3Q08xRGxURVAyVl94T3hRVlVRU1VSOWZHQURLODY4d091a0VWMFBVeGx6dDFiMFdsTC1kUXZQUGY1d1J3cEFuZksya0FrTHFUaWRRU1RuSmE4VmJUTHVZc3RiY1k5WF9mSTI3azNtaU1ldGpOc0pRZVFKeVFvSzdWZlJPRE9pN2hkUFA0OFFhUGZlZFpSdDE4SkFMYWM?oc=5",
     "date": "2026-12-19T04:02:18.000Z",
@@ -26,12 +26,21 @@
     "score": 4
    },
    {
-    "group": "Property market",
-    "query": "Johannesburg property market OR house prices",
-    "title": "Johannesburg property market’s recovery hinges on municipal turnaround - Business Day",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUNfNkxieDhBWHJFYlZpd211aDdYN3hOTnRDWXFiTHJtckwxTHdGWTFaZnp2VjNjWFUyREl5c2NPUnJEXzNGMkoxbUxUUlE2OWxSaGVpUEVscVYwcVV6OVhxRWJQUHBWVlRkdXhoVWRPR21OZXFfbVIydkhQWFpaNVdNOUNaWC1lMk5RTERLeWJzclE4Z0duQ3JVdHNUVVNvdUViNXBrQUdUV2oyNW1BMHhERFJJRndxeHRIY1Fn?oc=5",
-    "date": "2026-12-12T08:00:00.000Z",
-    "source": "Business Day",
+    "group": "Rates and bonds",
+    "query": "South Africa interest rate home loans OR bond rates",
+    "title": "Buying a home in South Africa? Your interest rate could make a bigger difference than you think - Daily Investor",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNTRiMDRhUXRHQ1dVRndwRVJlY1BZTEJVdlhvT1dVWXphLTMxREd6cWw5UTEwbFlOem9zem5hZFJPX3o5bUxpSmxpdDJZVGdCNVMwLXkxMmxjeWhSOGNqdVVPVUZMUHpuTFpDaFZNNDVyMkJzOG5FMVp1VTRSa0pHZTFwR09xREw0aVhtQmxzQm1zSWRTdUxYZ3FDQlVpN1lQOUFiMmkwelk3LUFzQjFfRlU4ODA2X3ZtdW1NeVotOEVtZEdqSTNyTFJwdUMzS19KcnNJQ19KVmhXZw?oc=5",
+    "date": "2026-12-14T08:00:00.000Z",
+    "source": "Daily Investor",
+    "score": 4
+   },
+   {
+    "group": "Costs",
+    "query": "property transfer costs South Africa OR conveyancing fees",
+    "title": "South Africa's property market in review: Key lessons from 2026 and what lies ahead in 2027 - therep.co.za",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVjBXNk5wRTYtOXlfQWZ3alZKNmVDS243OGJNdzNWbE10SWV0QXJJem5CaUlLNEJHU3M2c0pxbnh1MzdOWmd6T00wTzZPNjNVdjJKMkpvZmJ2LTl6dm5PSlRFS2c1YUxCUWkwTVlPc3ViUWVad2J0RDJFSFZua3NnRkF5S1RZc3JJRzFUc1gzVHFKejRETHNxbTRUNkU1NlBibkZGSWJGU0xhamplUElheC1fMTdjeURObnN2Ml9YLVRRRS1QRFU2OC1DSkRCTUdtN0ZB?oc=5",
+    "date": "2026-12-11T03:54:41.000Z",
+    "source": "therep.co.za",
     "score": 4
    },
    {
@@ -39,7 +48,7 @@
     "query": "first time home buyers South Africa OR property demand Gauteng",
     "title": "First-time home buyers face growing hurdles - EWN",
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43UFlCRXNNN195bXpKNDlOMjQzQ1JqWmcwdTIxXzZLYnBQTXdXbWVXOWdxUTMxVjJoS1BwQ3ZjOEhKZHd0bTdvT0N4WlZLQ2s4MUxFc2k1LThwTGp3ckxQekxoLUlkMDBwVGQzM3BhQk9UOFZi?oc=5",
-    "date": "2026-12-22T12:36:06.000Z",
+    "date": "2026-12-22T05:27:06.000Z",
     "source": "EWN",
     "score": 3
    },
@@ -69,18 +78,14 @@
     "date": "2026-12-14T06:58:00.000Z",
     "source": "Polity.org.za",
     "score": 3
-   },
-   {
-    "group": "Demand",
-    "query": "first time home buyers South Africa OR property demand Gauteng",
-    "title": "Purchasing a home? Check the municipal audit first - Property Wheel",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdHppR0FOcjBKYVZhd3VhbW5semtPOTh2LTN6dHpKbjd4S2Q3Tl8zMUxCb2VlY0E1aGE4QWU1RHpJUjZhUU9fZ1ExVEFmT3JRcGlPTmtib3JTWjN4NkVyTTVJMVVJbWJfc0V3REJFdGw3RV9BNThnYkk0bTBqZXdJZHFzXzEtd3hhYVhFbXluVQ?oc=5",
-    "date": "2026-12-09T09:43:00.000Z",
-    "source": "Property Wheel",
-    "score": 3
    }
   ],
-  "errors": []
+  "errors": [
+   {
+    "query": "Johannesburg property market OR house prices",
+    "error": "rss 429"
+   }
+  ]
  },
  "whatsapp_engagement": null,
  "post_suggestions": [
@@ -110,7 +115,7 @@
    "theme": "Buyers",
    "hook": "First-time buyer? Start here.",
    "body": "Deposit, transfer costs, bond approval - the three things that catch first-time buyers. We walk you through all of it before you sign anything.",
-   "based_on": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUNfNkxieDhBWHJFYlZpd211aDdYN3hOTnRDWXFiTHJtckwxTHdGWTFaZnp2VjNjWFUyREl5c2NPUnJEXzNGMkoxbUxUUlE2OWxSaGVpUEVscVYwcVV6OVhxRWJQUHBWVlRkdXhoVWRPR21OZXFfbVIydkhQWFpaNVdNOUNaWC1lMk5RTERLeWJzclE4Z0duQ3JVdHNUVVNvdUViNXBrQUdUV2oyNW1BMHhERFJJRndxeHRIY1Fn?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNTRiMDRhUXRHQ1dVRndwRVJlY1BZTEJVdlhvT1dVWXphLTMxREd6cWw5UTEwbFlOem9zem5hZFJPX3o5bUxpSmxpdDJZVGdCNVMwLXkxMmxjeWhSOGNqdVVPVUZMUHpuTFpDaFZNNDVyMkJzOG5FMVp1VTRSa0pHZTFwR09xREw0aVhtQmxzQm1zSWRTdUxYZ3FDQlVpN1lQOUFiMmkwelk3LUFzQjFfRlU4ODA2X3ZtdW1NeVotOEVtZEdqSTNyTFJwdUMzS19KcnNJQ19KVmhXZw?oc=5",
    "channels": [
     "facebook",
     "instagram"
@@ -121,7 +126,7 @@
    "theme": "Demand",
    "hook": "The Joburg market is moving.",
    "body": "Good listings are moving fast this month. If you are buying or selling, timing matters more than price talk. Message us for a free valuation.",
-   "based_on": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43UFlCRXNNN195bXpKNDlOMjQzQ1JqWmcwdTIxXzZLYnBQTXdXbWVXOWdxUTMxVjJoS1BwQ3ZjOEhKZHd0bTdvT0N4WlZLQ2s4MUxFc2k1LThwTGp3ckxQekxoLUlkMDBwVGQzM3BhQk9UOFZi?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVjBXNk5wRTYtOXlfQWZ3alZKNmVDS243OGJNdzNWbE10SWV0QXJJem5CaUlLNEJHU3M2c0pxbnh1MzdOWmd6T00wTzZPNjNVdjJKMkpvZmJ2LTl6dm5PSlRFS2c1YUxCUWkwTVlPc3ViUWVad2J0RDJFSFZua3NnRkF5S1RZc3JJRzFUc1gzVHFKejRETHNxbTRUNkU1NlBibkZGSWJGU0xhamplUElheC1fMTdjeURObnN2Ml9YLVRRRS1QRFU2OC1DSkRCTUdtN0ZB?oc=5",
    "channels": [
     "facebook",
     "instagram"
