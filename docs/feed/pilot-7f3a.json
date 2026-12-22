@@ -2,11 +2,29 @@
  "business": "pilot-7f3a",
  "business_name": "Pilot restaurant",
  "area": "Johannesburg / Sandton / Woodmead",
- "generated_at": "2026-12-21T15:06:39.964Z",
+ "generated_at": "2026-12-22T00:29:53.680Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
   "items": [
+   {
+    "group": "Dining and demand",
+    "query": "Sandton restaurants new opening OR best restaurants",
+    "title": "Festive events boost Sandton trading - CAJ News Africa",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xZlJaWDVjWXhyZXZCREhmMmlyM2p1bWp5cEZJZFlLSkN4Y3NsSi04aUdHdHVQak83amRaVDNWLS1kendZY3BzSFpvajJXVHNuLWhLOEdjWlZLdUVLbkNvZzlCQV9CQ0szejlVcHA1dDRQS1MwYTVFaVp1VnA5ZzA?oc=5",
+    "date": "2026-12-21T16:31:36.000Z",
+    "source": "CAJ News Africa",
+    "score": 4
+   },
+   {
+    "group": "Costs",
+    "query": "load shedding restaurants South Africa",
+    "title": "South Africa passes 581 days without load-shedding, Eskom says - DNE Africa",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85bkFhTnBqSy1GM2VRR0dEZk9mVHVMamNOd1NnaDhzb1JsTGxnX0pVdWhRaDhaVXdvMHdoMXpRS2VIQlpTNlpVTmlnakZGdUhMb2cyWFFVX1pDQ1ZzZGJKME91MkppVXgta2dQQ3N0d29HLTk0Tmc?oc=5",
+    "date": "2026-12-21T16:13:00.000Z",
+    "source": "DNE Africa",
+    "score": 4
+   },
    {
     "group": "Competitors",
     "query": "Sandton restaurant launches new menu OR specials",
@@ -44,15 +62,6 @@
     "score": 4
    },
    {
-    "group": "Events and seasons",
-    "query": "Johannesburg festive season dining OR Christmas functions restaurants",
-    "title": "Joburg’s best festive light displays: Five places to visit in 2026 - IOL",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbWZIWjM1VndkblZTb1F6OUJuYmtOSmJYZXJfTFEwRVNaNC1hMXRVYXc1OTNFQUJOWG5GN2lfekwtbzU4UDN5OWlIS3B1UllhWHN4Sk4xQW00VFBGUTdLQl9sTjFjWVNRaGJVUFdoOHAyR1lkSGxnejJTbFAyQ3lNQkh0QmltUEdLa2ZlYzVxeEpvSEx6YWNYcXQwN1NLVVFhZnEycXMtLWJQbmJzUTJIT3NFUQ?oc=5",
-    "date": "2026-12-16T10:18:22.000Z",
-    "source": "IOL",
-    "score": 4
-   },
-   {
     "group": "Costs",
     "query": "load shedding restaurants South Africa",
     "title": "How Zimbabwe went nearly a year without load shedding - The South African",
@@ -67,15 +76,6 @@
     "title": "Fire, flavour and flair: Inside Sandton's new Smoke + Stone restaurant - Time Out Worldwide",
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUlRrdmhLQUdMUm5uQm1KcV9oVHUxQml5aVBvNVRmNE1vVWRTRXkzQ0NLcmVPRVdleG4wZkVoVVo2N1RhWnc4SHE3eFR6bU94alZNaTNTZWxPQTRrS2syeDZ4eWpFSGlIdDl5U29STTA5dDU4X0t2VEdSQjQ1bWxlc1BCQklaaDZmUTMw?oc=5",
     "date": "2026-12-15T04:28:22.000Z",
-    "source": "Time Out Worldwide",
-    "score": 4
-   },
-   {
-    "group": "Events and seasons",
-    "query": "Johannesburg events this month",
-    "title": "What's on in Johannesburg this Reconciliation Day: 11 events to enjoy on your day off - Time Out Worldwide",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWHBkTEVWVGoybVhXVjRPUkpCalBrWGd4TFB1MjA1Z0ZveWMyN2twYzNXOHZOMUlnOFVqQWVUbzVoQmlHZ3VSNUg0MTdJRGJUX1hzT19oZ1FfaFlIZHBFYUx2ZXFpZXFrUE05dVdtVzFNZjBVY0Y2QklIaXRRMmpzZlYtbWZHRm8zQkNVdFBIdndyV1E0?oc=5",
-    "date": "2026-12-14T08:00:00.000Z",
     "source": "Time Out Worldwide",
     "score": 4
    }
@@ -97,8 +97,8 @@
   {
    "theme": "Costs",
    "hook": "Prices are moving, here is how we keep your plate fair.",
-   "body": "You have seen the headlines: \"R2,625 per month electricity price blow for South Africans\". We are keeping our menu honest and our portions generous. Come in this week and taste the difference.",
-   "based_on": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdGsxellzYzRxVHR2XzhTbkM4c1dmblRYd2ktZkM0MWh4Z3hYLVVxMkd5RERWZ2dlczIxZkFMcDNLMzBiMTQtZTVHTHhZZ3NIS2J1RWx2SU1CbTU2Uk1KTy1PbnRQcFlnSTl3Zi1pUGo4WlJ4b184UkUteEZGY1FHSFZtdFJLbXZoMnpERGhQRmZILW82SmxEdGF2UUNwUjg0OTVURlIxNA?oc=5",
+   "body": "You have seen the headlines: \"South Africa passes 581 days without load-shedding, Eskom says\". We are keeping our menu honest and our portions generous. Come in this week and taste the difference.",
+   "based_on": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85bkFhTnBqSy1GM2VRR0dEZk9mVHVMamNOd1NnaDhzb1JsTGxnX0pVdWhRaDhaVXdvMHdoMXpRS2VIQlpTNlpVTmlnakZGdUhMb2cyWFFVX1pDQ1ZzZGJKME91MkppVXgta2dQQ3N0d29HLTk0Tmc?oc=5",
    "channels": [
     "facebook",
     "instagram"
@@ -119,8 +119,8 @@
   {
    "theme": "Demand",
    "hook": "Fresh on the Joburg dining scene.",
-   "body": "Joburg is eating out again: \"The Summer Table: Two Johannesburg restaurants worth booking this season\". Here is what we are serving this week. Ask us on WhatsApp for today's specials.",
-   "based_on": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVld2RVo0N0ZzNnBCN0s0aVlvQklsaFA4QzZxTkpONW5kOEZONUZLVmFoVFJ5TU1SNmpwZjF1ZGRtR0x1Q2JnRFI5QmpqVW4yYUxkejhiSVRMYlpndkVjbnlWcEVtYTVjNHYxYzhuQmxOcmZ0aHFBYXhFZ3RmQy00cUU0VVJIbk5EdEVtTVdGRDZmU29MemctbEdwaW5QTHJacVduZE1RVzJORHJ1LXNBUWVBVGxtZFdvMDFz?oc=5",
+   "body": "Joburg is eating out again: \"Festive events boost Sandton trading\". Here is what we are serving this week. Ask us on WhatsApp for today's specials.",
+   "based_on": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xZlJaWDVjWXhyZXZCREhmMmlyM2p1bWp5cEZJZFlLSkN4Y3NsSi04aUdHdHVQak83amRaVDNWLS1kendZY3BzSFpvajJXVHNuLWhLOEdjWlZLdUVLbkNvZzlCQV9CQ0szejlVcHA1dDRQS1MwYTVFaVp1VnA5ZzA?oc=5",
    "channels": [
     "facebook",
     "instagram"
