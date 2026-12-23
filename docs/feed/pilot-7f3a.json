@@ -2,11 +2,20 @@
  "business": "pilot-7f3a",
  "business_name": "Pilot restaurant",
  "area": "Johannesburg / Sandton / Woodmead",
- "generated_at": "2026-12-23T05:56:22.865Z",
+ "generated_at": "2026-12-23T13:42:21.570Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
   "items": [
+   {
+    "group": "Costs",
+    "query": "electricity tariff increase restaurants South Africa",
+    "title": "Eskom tariff hikes: South African households and businesses face another cost-of-living blow - IOL",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTFhXd1pnWEVzYlpGMkxsLThjX2RLNVJmajdCMWtGR29EQ1kwWHRkLW1iMGRPOTNZMTNYNGR4TzNoZlVEdUxTOWR1bEo2TlpJRnVVN3hqdEs4YnVHVkVZMGZiamFIQ0hya25YVTlaMzN5M0RZMU15eVhYTUxnUS12SE1uLXAyREczek95Vlg2WDc5UGdJLXQtUXozZ254ek5FYjZESGV1LXFjUHNORDVmczV2ZlBiNmE2ZTh0MVVKS2hzZ3dIZEMwaTRoNHAxOW80R3hzYXl2SDM?oc=5",
+    "date": "2026-12-23T09:26:48.000Z",
+    "source": "IOL",
+    "score": 4
+   },
    {
     "group": "Dining and demand",
     "query": "Sandton restaurants new opening OR best restaurants",
@@ -69,15 +78,6 @@
     "date": "2026-12-14T08:00:00.000Z",
     "source": "Time Out Worldwide",
     "score": 4
-   },
-   {
-    "group": "Dining and demand",
-    "query": "Johannesburg restaurant bookings OR dining out trends",
-    "title": "My brew in Jozi: Where some of Joburg’s top chefs get their caffeine kick - News24",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTERWT3ppLXVrNUlNTG9TZEtQMVhZWEh4OExmUXJXRFp0YjRnUjZtZGtuYVQ3U0VieUxyalJwb2dublZhb283YUx2MTM0QVZ6anVJWE50VUVDZGxqOGlscEFGaWQ5MWxTN01GZ0poOFZMdUpGSm1KV0ZvdDJYQWZOZ1RMR3JaY2ZUVGpHLV85OXA0ak4tRHF4MHNYVFVTUlBBNDBKMXRuT0R5YWhGOThTdzEtcXdYWW1uVzdLS1FHR00wQWZP?oc=5",
-    "date": "2026-12-09T08:00:00.000Z",
-    "source": "News24",
-    "score": 4
    }
   ],
   "errors": []
@@ -97,8 +97,8 @@
   {
    "theme": "Costs",
    "hook": "Prices are moving, here is how we keep your plate fair.",
-   "body": "You have seen the headlines: \"R2,625 per month electricity price blow for South Africans\". We are keeping our menu honest and our portions generous. Come in this week and taste the difference.",
-   "based_on": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdGsxellzYzRxVHR2XzhTbkM4c1dmblRYd2ktZkM0MWh4Z3hYLVVxMkd5RERWZ2dlczIxZkFMcDNLMzBiMTQtZTVHTHhZZ3NIS2J1RWx2SU1CbTU2Uk1KTy1PbnRQcFlnSTl3Zi1pUGo4WlJ4b184UkUteEZGY1FHSFZtdFJLbXZoMnpERGhQRmZILW82SmxEdGF2UUNwUjg0OTVURlIxNA?oc=5",
+   "body": "You have seen the headlines: \"Eskom tariff hikes: South African households and businesses face another cost-of-living blow\". We are keeping our menu honest and our portions generous. Come in this week and taste the difference.",
+   "based_on": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTFhXd1pnWEVzYlpGMkxsLThjX2RLNVJmajdCMWtGR29EQ1kwWHRkLW1iMGRPOTNZMTNYNGR4TzNoZlVEdUxTOWR1bEo2TlpJRnVVN3hqdEs4YnVHVkVZMGZiamFIQ0hya25YVTlaMzN5M0RZMU15eVhYTUxnUS12SE1uLXAyREczek95Vlg2WDc5UGdJLXQtUXozZ254ek5FYjZESGV1LXFjUHNORDVmczV2ZlBiNmE2ZTh0MVVKS2hzZ3dIZEMwaTRoNHAxOW80R3hzYXl2SDM?oc=5",
    "channels": [
     "facebook",
     "instagram"
