@@ -2,14 +2,14 @@
  "business": "nesthaven",
  "business_name": "NestHaven Properties",
  "area": "Johannesburg / Sandton",
- "generated_at": "2026-12-22T23:01:46.321Z",
+ "generated_at": "2026-12-23T05:56:25.352Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
   "items": [
    {
-    "group": "Demand",
-    "query": "first time home buyers South Africa OR property demand Gauteng",
+    "group": "Property market",
+    "query": "Johannesburg property market OR house prices",
     "title": "South Africa’s property market faces new trends in 2027 - thenational.co.za",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMkI3Q08xRGxURVAyVl94T3hRVlVRU1VSOWZHQURLODY4d091a0VWMFBVeGx6dDFiMFdsTC1kUXZQUGY1d1J3cEFuZksya0FrTHFUaWRRU1RuSmE4VmJUTHVZc3RiY1k5WF9mSTI3azNtaU1ldGpOc0pRZVFKeVFvSzdWZlJPRE9pN2hkUFA0OFFhUGZlZFpSdDE4SkFMYWM?oc=5",
     "date": "2026-12-19T04:02:18.000Z",
@@ -35,12 +35,12 @@
     "score": 4
    },
    {
-    "group": "Costs",
-    "query": "property transfer costs South Africa OR conveyancing fees",
-    "title": "South Africa's property market in review: Key lessons from 2026 and what lies ahead in 2027 - therep.co.za",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVjBXNk5wRTYtOXlfQWZ3alZKNmVDS243OGJNdzNWbE10SWV0QXJJem5CaUlLNEJHU3M2c0pxbnh1MzdOWmd6T00wTzZPNjNVdjJKMkpvZmJ2LTl6dm5PSlRFS2c1YUxCUWkwTVlPc3ViUWVad2J0RDJFSFZua3NnRkF5S1RZc3JJRzFUc1gzVHFKejRETHNxbTRUNkU1NlBibkZGSWJGU0xhamplUElheC1fMTdjeURObnN2Ml9YLVRRRS1QRFU2OC1DSkRCTUdtN0ZB?oc=5",
-    "date": "2026-12-11T03:54:41.000Z",
-    "source": "therep.co.za",
+    "group": "Property market",
+    "query": "Johannesburg property market OR house prices",
+    "title": "Johannesburg property market’s recovery hinges on municipal turnaround - Business Day",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUNfNkxieDhBWHJFYlZpd211aDdYN3hOTnRDWXFiTHJtckwxTHdGWTFaZnp2VjNjWFUyREl5c2NPUnJEXzNGMkoxbUxUUlE2OWxSaGVpUEVscVYwcVV6OVhxRWJQUHBWVlRkdXhoVWRPR21OZXFfbVIydkhQWFpaNVdNOUNaWC1lMk5RTERLeWJzclE4Z0duQ3JVdHNUVVNvdUViNXBrQUdUV2oyNW1BMHhERFJJRndxeHRIY1Fn?oc=5",
+    "date": "2026-12-12T08:00:00.000Z",
+    "source": "Business Day",
     "score": 4
    },
    {
@@ -80,12 +80,7 @@
     "score": 3
    }
   ],
-  "errors": [
-   {
-    "query": "Johannesburg property market OR house prices",
-    "error": "rss 429"
-   }
-  ]
+  "errors": []
  },
  "whatsapp_engagement": null,
  "post_suggestions": [
@@ -126,7 +121,7 @@
    "theme": "Demand",
    "hook": "The Joburg market is moving.",
    "body": "Good listings are moving fast this month. If you are buying or selling, timing matters more than price talk. Message us for a free valuation.",
-   "based_on": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVjBXNk5wRTYtOXlfQWZ3alZKNmVDS243OGJNdzNWbE10SWV0QXJJem5CaUlLNEJHU3M2c0pxbnh1MzdOWmd6T00wTzZPNjNVdjJKMkpvZmJ2LTl6dm5PSlRFS2c1YUxCUWkwTVlPc3ViUWVad2J0RDJFSFZua3NnRkF5S1RZc3JJRzFUc1gzVHFKejRETHNxbTRUNkU1NlBibkZGSWJGU0xhamplUElheC1fMTdjeURObnN2Ml9YLVRRRS1QRFU2OC1DSkRCTUdtN0ZB?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUNfNkxieDhBWHJFYlZpd211aDdYN3hOTnRDWXFiTHJtckwxTHdGWTFaZnp2VjNjWFUyREl5c2NPUnJEXzNGMkoxbUxUUlE2OWxSaGVpUEVscVYwcVV6OVhxRWJQUHBWVlRkdXhoVWRPR21OZXFfbVIydkhQWFpaNVdNOUNaWC1lMk5RTERLeWJzclE4Z0duQ3JVdHNUVVNvdUViNXBrQUdUV2oyNW1BMHhERFJJRndxeHRIY1Fn?oc=5",
    "channels": [
     "facebook",
     "instagram"
