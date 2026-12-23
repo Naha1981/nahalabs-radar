@@ -2,7 +2,7 @@
  "business": "nesthaven",
  "business_name": "NestHaven Properties",
  "area": "Johannesburg / Sandton",
- "generated_at": "2026-12-23T13:42:23.889Z",
+ "generated_at": "2026-12-23T22:53:48.682Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -53,6 +53,15 @@
     "score": 3
    },
    {
+    "group": "Rates and bonds",
+    "query": "repo rate South Africa property buyers",
+    "title": "The Top 5 Moneyweb Property Pod episodes in 2026 - Moneyweb",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZFBxUUNLWDFNeFd4TE5iU25nZ084QmhPaEc0QWNvYlRsRVliZ0ZpbHZaOV9NaG5JRGhYTkxvbElNNDRqYm5BOHVyT1VpNUlCX3VJcDZEVHhLcllZc2dkenU0OHJqTGdxWjZNS3BLaFI3eXB3UFJGZUg4cElwNnkyT1AxeUw5ZXlFVHZUM3Y5SUJKbTVxNlhvVlY0NS1qUFZxM1VSRHJUM2NFWFVZckxFSw?oc=5",
+    "date": "2026-12-15T02:13:03.000Z",
+    "source": "Moneyweb",
+    "score": 3
+   },
+   {
     "group": "Property market",
     "query": "Sandton apartments for sale OR to rent",
     "title": "Balwin Show Apartments Stay Open Over the Festive Public Holidays - mydurban.co.za",
@@ -68,15 +77,6 @@
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbzhDQ2NZWDlaUktIOVRNNzVVMmJNTnRPZWhsWGdhOVNOZVR5YTQ0c0ctWXdzcjlVeHhQZkJYekg2YUxkX1VuUWRodkVrY09naUhSMkNfb0QzaEVrTk5BcTZ3ai1mc2lOTFNkTDlIWUtuTmg1c3dkT3NSRkV2QTdjWmNneHFtVjVkcFcyRjJCZnluUlJG?oc=5",
     "date": "2026-12-14T06:58:00.000Z",
     "source": "Polity.org.za",
-    "score": 3
-   },
-   {
-    "group": "Costs",
-    "query": "property transfer costs South Africa OR conveyancing fees",
-    "title": "How foreign nationals can purchase a residential property in South Africa - Novus Press Bulletin",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZXQ3MzQ3MTJTSHRzN0FiaWNHMVc5Sm94ZUMyQkh1SGdoZnozMkE4ZTVHSllEdW9sYnJ2VEpaYm0tTVdxRDZLUjgyclY2Z0hNbUx4WU5pRDM4VExSbEpxVUFrQktGLVBBbTBnN1BmdEFrYjVPaV9oandIOXN3MnhHUVZrSGxBSTk3S3RYWW00WUN4ZERFeDR1YnNPeDhqLVY2ajJMQ2dtUFlueUZpc21tdw?oc=5",
-    "date": "2026-12-08T10:06:36.000Z",
-    "source": "Novus Press Bulletin",
     "score": 3
    }
   ],
