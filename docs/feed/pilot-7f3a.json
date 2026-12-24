@@ -2,7 +2,7 @@
  "business": "pilot-7f3a",
  "business_name": "Pilot restaurant",
  "area": "Johannesburg / Sandton / Woodmead",
- "generated_at": "2026-12-24T05:58:52.398Z",
+ "generated_at": "2026-12-24T13:47:21.815Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -12,7 +12,16 @@
     "query": "load shedding restaurants South Africa",
     "title": "Eskom festive season update: Will South Africans experience load shedding over Christmas? - IOL",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWVY3WTkzcG02dGJISDEydW0yekFERDVsbzczQ3pjdEVVNk5FZlFmcXhPc1AwTTNzN2NkUkVxejJ3UlFLem1kN2lra1M0b1hPaVZORlhRSGRCbms2X2RYTVlJUlpzWV9BakRXcWlNbG1md0pVaC1tUGVnR19SY3BoMGttQW5XUFRqOU53TU1MR2RUWWhsckFYQkM0dktYbkhTTFFmd3FmS2I0czhiUVpFb0RvUi10ZEYwUHJ3SWpRTWNBZi0teTBwbzhJbk5GN242YXc?oc=5",
-    "date": "2026-12-23T14:14:53.000Z",
+    "date": "2026-12-23T13:42:30.000Z",
+    "source": "IOL",
+    "score": 4
+   },
+   {
+    "group": "Costs",
+    "query": "electricity tariff increase restaurants South Africa",
+    "title": "Eskom tariff hikes: South African households and businesses face another cost-of-living blow - IOL",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTFhXd1pnWEVzYlpGMkxsLThjX2RLNVJmajdCMWtGR29EQ1kwWHRkLW1iMGRPOTNZMTNYNGR4TzNoZlVEdUxTOWR1bEo2TlpJRnVVN3hqdEs4YnVHVkVZMGZiamFIQ0hya25YVTlaMzN5M0RZMU15eVhYTUxnUS12SE1uLXAyREczek95Vlg2WDc5UGdJLXQtUXozZ254ek5FYjZESGV1LXFjUHNORDVmczV2ZlBiNmE2ZTh0MVVKS2hzZ3dIZEMwaTRoNHAxOW80R3hzYXl2SDM?oc=5",
+    "date": "2026-12-23T09:00:00.000Z",
     "source": "IOL",
     "score": 4
    },
@@ -69,18 +78,14 @@
     "date": "2026-12-15T04:28:22.000Z",
     "source": "Time Out Worldwide",
     "score": 4
-   },
-   {
-    "group": "Costs",
-    "query": "load shedding restaurants South Africa",
-    "title": "SA business points to economic progress following end of load shedding - EWN",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUHNVRVM1MmhUdFNNYmtSaGNZLXFncms2c01UcjFyTU5vRnM3azZUOTRzcWJ6a0hmRURYbzhMSWRhbkZIcGh5THMwamJpQUVDTU5td3I4ajdkS3RwaUR2YWQxRmxqQW5pQ1BHWTAxQi0zcWZmOEl6UklkYVoxbXRPRG9FZFJwRzdyQ09uQWp5ZU5ZMjdSNFJDLQ?oc=5",
-    "date": "2026-12-14T08:00:00.000Z",
-    "source": "EWN",
-    "score": 4
    }
   ],
-  "errors": []
+  "errors": [
+   {
+    "query": "restaurant food prices South Africa OR food inflation South Africa",
+    "error": "rss 429"
+   }
+  ]
  },
  "whatsapp_engagement": {
   "real": true,

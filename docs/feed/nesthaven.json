@@ -2,7 +2,7 @@
  "business": "nesthaven",
  "business_name": "NestHaven Properties",
  "area": "Johannesburg / Sandton",
- "generated_at": "2026-12-24T05:58:54.945Z",
+ "generated_at": "2026-12-24T13:47:24.480Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -18,7 +18,7 @@
    },
    {
     "group": "Rates and bonds",
-    "query": "South Africa interest rate home loans OR bond rates",
+    "query": "repo rate South Africa property buyers",
     "title": "Buying a home in South Africa? Your interest rate could make a bigger difference than you think - Daily Investor",
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNTRiMDRhUXRHQ1dVRndwRVJlY1BZTEJVdlhvT1dVWXphLTMxREd6cWw5UTEwbFlOem9zem5hZFJPX3o5bUxpSmxpdDJZVGdCNVMwLXkxMmxjeWhSOGNqdVVPVUZMUHpuTFpDaFZNNDVyMkJzOG5FMVp1VTRSa0pHZTFwR09xREw0aVhtQmxzQm1zSWRTdUxYZ3FDQlVpN1lQOUFiMmkwelk3LUFzQjFfRlU4ODA2X3ZtdW1NeVotOEVtZEdqSTNyTFJwdUMzS19KcnNJQ19KVmhXZw?oc=5",
     "date": "2026-12-14T08:00:00.000Z",
@@ -71,12 +71,12 @@
     "score": 3
    },
    {
-    "group": "Demand",
-    "query": "first time home buyers South Africa OR property demand Gauteng",
-    "title": "Gauteng’s property market is moving, but sellers need to understand the new rules - The Citizen",
-    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYTRHMmxVTlkxdHV2M3pUMG5PXzFSQ0d5UXpheHZOUFY1SkFoTXBXVTluZ0RiVGl6V25ob29LWDFCWWQtd01FQXdDU25IZVVxcDVBZWQ5MDNIeDRMUUZDTXNfa19LanpEUmRmS0FaVDZZWWxKd3B2TjM3dWFIZkgzUl96MFZ2bHExRVBwY04xTjZ6SmtkVHFQV1lPT212VkdtWER6Vmdtd1RtTkE0MUZkUWk1Z25aLURFNVpoTFZFMFVfNFk5VzZnbllqYTZJMW1BSDloYVN5RFpfSExtYWV3bDBlbnpNdmNo?oc=5",
-    "date": "2026-11-30T08:00:00.000Z",
-    "source": "The Citizen",
+    "group": "Property market",
+    "query": "Johannesburg property market OR house prices",
+    "title": "Cape Town leads South Africa’s residential property price growth at 10.6% - Cape Argus",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNWphamNNSWdfNzFIdGI4VkNaak5YQldDa2xIMkVibF9IQVQweXdrTS1VRGJEcmJmSlhrTzlLUFFkbm1tRlVfSktleDZzSDNKTXBZTXR4WkQybGZwbDFhckE3bnpZVXNtQWg1SThjNFVvMWRtMmdoMndOeFJrMzRmMDBGRGlWZFp2dlB5YkotREpTclNFbXMxbWtwVmR3alRSZVlPcVVnbko1QlYwcFVxeQ?oc=5",
+    "date": "2026-12-06T08:00:00.000Z",
+    "source": "Cape Argus",
     "score": 3
    }
   ],
