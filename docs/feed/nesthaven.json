@@ -2,20 +2,11 @@
  "business": "nesthaven",
  "business_name": "NestHaven Properties",
  "area": "Johannesburg / Sandton",
- "generated_at": "2026-12-24T13:47:24.480Z",
+ "generated_at": "2026-12-24T22:50:32.071Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
   "items": [
-   {
-    "group": "Property market",
-    "query": "Johannesburg property market OR house prices",
-    "title": "South Africa’s property market faces new trends in 2027 - thenational.co.za",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMkI3Q08xRGxURVAyVl94T3hRVlVRU1VSOWZHQURLODY4d091a0VWMFBVeGx6dDFiMFdsTC1kUXZQUGY1d1J3cEFuZksya0FrTHFUaWRRU1RuSmE4VmJUTHVZc3RiY1k5WF9mSTI3azNtaU1ldGpOc0pRZVFKeVFvSzdWZlJPRE9pN2hkUFA0OFFhUGZlZFpSdDE4SkFMYWM?oc=5",
-    "date": "2026-12-19T04:02:18.000Z",
-    "source": "thenational.co.za",
-    "score": 4
-   },
    {
     "group": "Rates and bonds",
     "query": "repo rate South Africa property buyers",
@@ -33,6 +24,15 @@
     "date": "2026-12-12T08:00:00.000Z",
     "source": "Business Day",
     "score": 4
+   },
+   {
+    "group": "Rates and bonds",
+    "query": "South Africa interest rate home loans OR bond rates",
+    "title": "What's happening to UK interest rates and mortgage deals? - BBC",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45V1JheVN6eHBRVFBFNHNWdVBxdDBaSDZrVm0wOHJnWUFhM3hRWERQY0c5TWlqY0ZlQnNjbXVEbmY4QWYzMktwOUo5anZFQnI2OVJkeTVRTzVxQQ?oc=5",
+    "date": "2026-12-17T13:43:08.000Z",
+    "source": "BBC",
+    "score": 3
    },
    {
     "group": "Rates and bonds",
@@ -88,7 +88,7 @@
    "theme": "Rates",
    "hook": "What the rate decision means for your bond.",
    "body": "Rates are moving again. Here is what it means in rands on a typical Joburg bond, and whether to fix or stay variable. Ask us, we will work it out for your place.",
-   "based_on": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMkI3Q08xRGxURVAyVl94T3hRVlVRU1VSOWZHQURLODY4d091a0VWMFBVeGx6dDFiMFdsTC1kUXZQUGY1d1J3cEFuZksya0FrTHFUaWRRU1RuSmE4VmJUTHVZc3RiY1k5WF9mSTI3azNtaU1ldGpOc0pRZVFKeVFvSzdWZlJPRE9pN2hkUFA0OFFhUGZlZFpSdDE4SkFMYWM?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNTRiMDRhUXRHQ1dVRndwRVJlY1BZTEJVdlhvT1dVWXphLTMxREd6cWw5UTEwbFlOem9zem5hZFJPX3o5bUxpSmxpdDJZVGdCNVMwLXkxMmxjeWhSOGNqdVVPVUZMUHpuTFpDaFZNNDVyMkJzOG5FMVp1VTRSa0pHZTFwR09xREw0aVhtQmxzQm1zSWRTdUxYZ3FDQlVpN1lQOUFiMmkwelk3LUFzQjFfRlU4ODA2X3ZtdW1NeVotOEVtZEdqSTNyTFJwdUMzS19KcnNJQ19KVmhXZw?oc=5",
    "channels": [
     "facebook",
     "instagram"
@@ -99,7 +99,7 @@
    "theme": "Area spotlight",
    "hook": "Sandton vs the suburbs: what your money buys.",
    "body": "Same budget, very different homes. This week we compare what R2m buys in Sandton Central versus Fourways. Ask us for the full list.",
-   "based_on": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNTRiMDRhUXRHQ1dVRndwRVJlY1BZTEJVdlhvT1dVWXphLTMxREd6cWw5UTEwbFlOem9zem5hZFJPX3o5bUxpSmxpdDJZVGdCNVMwLXkxMmxjeWhSOGNqdVVPVUZMUHpuTFpDaFZNNDVyMkJzOG5FMVp1VTRSa0pHZTFwR09xREw0aVhtQmxzQm1zSWRTdUxYZ3FDQlVpN1lQOUFiMmkwelk3LUFzQjFfRlU4ODA2X3ZtdW1NeVotOEVtZEdqSTNyTFJwdUMzS19KcnNJQ19KVmhXZw?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUNfNkxieDhBWHJFYlZpd211aDdYN3hOTnRDWXFiTHJtckwxTHdGWTFaZnp2VjNjWFUyREl5c2NPUnJEXzNGMkoxbUxUUlE2OWxSaGVpUEVscVYwcVV6OVhxRWJQUHBWVlRkdXhoVWRPR21OZXFfbVIydkhQWFpaNVdNOUNaWC1lMk5RTERLeWJzclE4Z0duQ3JVdHNUVVNvdUViNXBrQUdUV2oyNW1BMHhERFJJRndxeHRIY1Fn?oc=5",
    "channels": [
     "facebook",
     "instagram"
@@ -110,7 +110,7 @@
    "theme": "Buyers",
    "hook": "First-time buyer? Start here.",
    "body": "Deposit, transfer costs, bond approval - the three things that catch first-time buyers. We walk you through all of it before you sign anything.",
-   "based_on": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUNfNkxieDhBWHJFYlZpd211aDdYN3hOTnRDWXFiTHJtckwxTHdGWTFaZnp2VjNjWFUyREl5c2NPUnJEXzNGMkoxbUxUUlE2OWxSaGVpUEVscVYwcVV6OVhxRWJQUHBWVlRkdXhoVWRPR21OZXFfbVIydkhQWFpaNVdNOUNaWC1lMk5RTERLeWJzclE4Z0duQ3JVdHNUVVNvdUViNXBrQUdUV2oyNW1BMHhERFJJRndxeHRIY1Fn?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45V1JheVN6eHBRVFBFNHNWdVBxdDBaSDZrVm0wOHJnWUFhM3hRWERQY0c5TWlqY0ZlQnNjbXVEbmY4QWYzMktwOUo5anZFQnI2OVJkeTVRTzVxQQ?oc=5",
    "channels": [
     "facebook",
     "instagram"
