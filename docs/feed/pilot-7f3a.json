@@ -2,26 +2,26 @@
  "business": "pilot-7f3a",
  "business_name": "Pilot restaurant",
  "area": "Johannesburg / Sandton / Woodmead",
- "generated_at": "2026-12-25T05:55:38.233Z",
+ "generated_at": "2026-12-25T13:40:30.634Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
   "items": [
+   {
+    "group": "Events and seasons",
+    "query": "Johannesburg festive season dining OR Christmas functions restaurants",
+    "title": "Where to shop in Johannesburg on Christmas day - IOL",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZEZ6c1dnVnhXWFZGOXV2S0ZrVEExbUtuVDF2ckFfV2lEeTRKU3lSX09HMFdmT1VxQm5pd3lfeXhvVDdJZ3hiVzY3YXY1LWstWVdtdmt3M2djMmdsQmlxems5ZzRQbkdhYWZ3Q3Qxd3luLVVVUU9YbEJXYmNydkNNVlljOWtGRTMyakVuV1lMUk5neVRHSkV6MGR3Zw?oc=5",
+    "date": "2026-12-25T07:15:00.000Z",
+    "source": "IOL",
+    "score": 4
+   },
    {
     "group": "Costs",
     "query": "load shedding restaurants South Africa",
     "title": "Eskom festive season update: Will South Africans experience load shedding over Christmas? - IOL",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWVY3WTkzcG02dGJISDEydW0yekFERDVsbzczQ3pjdEVVNk5FZlFmcXhPc1AwTTNzN2NkUkVxejJ3UlFLem1kN2lra1M0b1hPaVZORlhRSGRCbms2X2RYTVlJUlpzWV9BakRXcWlNbG1md0pVaC1tUGVnR19SY3BoMGttQW5XUFRqOU53TU1MR2RUWWhsckFYQkM0dktYbkhTTFFmd3FmS2I0czhiUVpFb0RvUi10ZEYwUHJ3SWpRTWNBZi0teTBwbzhJbk5GN242YXc?oc=5",
     "date": "2026-12-23T13:46:09.000Z",
-    "source": "IOL",
-    "score": 4
-   },
-   {
-    "group": "Events and seasons",
-    "query": "Johannesburg festive season dining OR Christmas functions restaurants",
-    "title": "Joburg’s best festive light displays: Five places to visit in 2026 - IOL",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbWZIWjM1VndkblZTb1F6OUJuYmtOSmJYZXJfTFEwRVNaNC1hMXRVYXc1OTNFQUJOWG5GN2lfekwtbzU4UDN5OWlIS3B1UllhWHN4Sk4xQW00VFBGUTdLQl9sTjFjWVNRaGJVUFdoOHAyR1lkSGxnejJTbFAyQ3lNQkh0QmltUEdLa2ZlYzVxeEpvSEx6YWNYcXQwN1NLVVFhZnEycXMtLWJQbmJzUTJIT3NFUQ?oc=5",
-    "date": "2026-12-23T08:00:00.000Z",
     "source": "IOL",
     "score": 4
    },
@@ -62,20 +62,20 @@
     "score": 4
    },
    {
-    "group": "Costs",
-    "query": "load shedding restaurants South Africa",
-    "title": "How Zimbabwe went nearly a year without load shedding - The South African",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMGtVd0gyRThKMUJGb3lQR1pLclVaNjAxSkRSekJBZGFUbzVFWUJOSHRZZUxqekZoOXVJby1FVWNvd0NKdmtFQmFZTnBQOENLUzQxcWZOV1huaGlvdjFFdlhFdHVuNGFFNWNJTTJobXBJOXBNSENNZExpVjNkTGJrcFNqUmxfWTljQ05KdXM1bFNDMUd4S1FUUTMxYWpIVjRXSWc?oc=5",
-    "date": "2026-12-15T08:00:00.000Z",
-    "source": "The South African",
-    "score": 4
-   },
-   {
     "group": "Dining and demand",
     "query": "Sandton restaurants new opening OR best restaurants",
     "title": "Fire, flavour and flair: Inside Sandton's new Smoke + Stone restaurant - Time Out Worldwide",
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUlRrdmhLQUdMUm5uQm1KcV9oVHUxQml5aVBvNVRmNE1vVWRTRXkzQ0NLcmVPRVdleG4wZkVoVVo2N1RhWnc4SHE3eFR6bU94alZNaTNTZWxPQTRrS2syeDZ4eWpFSGlIdDl5U29STTA5dDU4X0t2VEdSQjQ1bWxlc1BCQklaaDZmUTMw?oc=5",
-    "date": "2026-12-15T04:28:22.000Z",
+    "date": "2026-12-15T08:00:00.000Z",
+    "source": "Time Out Worldwide",
+    "score": 4
+   },
+   {
+    "group": "Events and seasons",
+    "query": "Johannesburg events this month",
+    "title": "What's on in Johannesburg this Reconciliation Day: 11 events to enjoy on your day off - Time Out Worldwide",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWHBkTEVWVGoybVhXVjRPUkpCalBrWGd4TFB1MjA1Z0ZveWMyN2twYzNXOHZOMUlnOFVqQWVUbzVoQmlHZ3VSNUg0MTdJRGJUX1hzT19oZ1FfaFlIZHBFYUx2ZXFpZXFrUE05dVdtVzFNZjBVY0Y2QklIaXRRMmpzZlYtbWZHRm8zQkNVdFBIdndyV1E0?oc=5",
+    "date": "2026-12-14T08:00:00.000Z",
     "source": "Time Out Worldwide",
     "score": 4
    }
@@ -109,7 +109,7 @@
    "theme": "Events",
    "hook": "Plan your next get-together with us.",
    "body": "The festive season is close and Joburg is busy. Book your table or your office function early, we will hold the best seats for you. Message us on WhatsApp to reserve.",
-   "based_on": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbWZIWjM1VndkblZTb1F6OUJuYmtOSmJYZXJfTFEwRVNaNC1hMXRVYXc1OTNFQUJOWG5GN2lfekwtbzU4UDN5OWlIS3B1UllhWHN4Sk4xQW00VFBGUTdLQl9sTjFjWVNRaGJVUFdoOHAyR1lkSGxnejJTbFAyQ3lNQkh0QmltUEdLa2ZlYzVxeEpvSEx6YWNYcXQwN1NLVVFhZnEycXMtLWJQbmJzUTJIT3NFUQ?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZEZ6c1dnVnhXWFZGOXV2S0ZrVEExbUtuVDF2ckFfV2lEeTRKU3lSX09HMFdmT1VxQm5pd3lfeXhvVDdJZ3hiVzY3YXY1LWstWVdtdmt3M2djMmdsQmlxems5ZzRQbkdhYWZ3Q3Qxd3luLVVVUU9YbEJXYmNydkNNVlljOWtGRTMyakVuV1lMUk5neVRHSkV6MGR3Zw?oc=5",
    "channels": [
     "facebook",
     "instagram"
