@@ -2,7 +2,7 @@
  "business": "pilot-7f3a",
  "business_name": "Pilot restaurant",
  "area": "Johannesburg / Sandton / Woodmead",
- "generated_at": "2026-12-26T12:57:04.970Z",
+ "generated_at": "2026-12-26T21:46:01.536Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -53,15 +53,6 @@
     "score": 4
    },
    {
-    "group": "Competitors",
-    "query": "Sandton restaurant launches new menu OR specials",
-    "title": "Christmas in Gauteng 2026: Where to Eat, Stay and Celebrate From 24 to 26 December - Gauteng Tourism Authority",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3MFZlVUVCdWlGc1NjQkowZzdtUHk5eVFzVjVJTi1BVVNROXpGdnRDSU96MnNCbXcyQUlvVVZCcVZkS1ZQd2tkb2hUVlFOLWk1MHZWNllGN19QS2RoU2o0bFVaQzJHY1MzbDN5bm9n?oc=5",
-    "date": "2026-12-20T06:00:00.000Z",
-    "source": "Gauteng Tourism Authority",
-    "score": 4
-   },
-   {
     "group": "Dining and demand",
     "query": "Johannesburg restaurant bookings OR dining out trends",
     "title": "The Summer Table: Two Johannesburg restaurants worth booking this season - GQ South Africa",
@@ -78,6 +69,15 @@
     "date": "2026-12-15T08:00:00.000Z",
     "source": "Time Out Worldwide",
     "score": 4
+   },
+   {
+    "group": "Dining and demand",
+    "query": "Sandton restaurants new opening OR best restaurants",
+    "title": "Christmas lunch without the fuss: 9 family-friendly restaurants to book - The Citizen",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONGhYeThLQlZBQmRQdjJsdGF6X3hFcWJsNXhZdVJQOWlVYTJXMC1IcmkzRnBWRk8zSm1vcW1wWFB0aVpDYi1Pd3hQRVNMcnMwWlhBRXZkakZ6NllmTGR2ZWtDOWs1cC1Qd2J0YU4wWXhXZm51eFBqaFdZTHBWRHpPc0s0SXFJRVNoY0tTX3p6dlE4aHlKSHBhSk9LemxFM3R3TlRGUHFMN3Y?oc=5",
+    "date": "2026-12-21T13:54:08.000Z",
+    "source": "The Citizen",
+    "score": 3
    }
   ],
   "errors": []
