@@ -2,7 +2,7 @@
  "business": "nesthaven",
  "business_name": "NestHaven Properties",
  "area": "Johannesburg / Sandton",
- "generated_at": "2026-12-27T05:39:25.066Z",
+ "generated_at": "2026-12-27T13:08:54.549Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -10,10 +10,10 @@
    {
     "group": "Demand",
     "query": "first time home buyers South Africa OR property demand Gauteng",
-    "title": "‘Enormous demand’ for rentals: SA Corporate buys two Gauteng residential estates for R1.4bn - News24",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTmNzbG1taXhZRVhBQkFWLXBmWGlPSmRERU1YeVdjUFZwZUdmTnRhLXN6TTA3aW9mS0JKUFAyZ0tjcmJsbTJOMGJzZlBkUHM2cVdtOS1wR01VZDQ0bl9CRW1LNmRWMGlXT0IyZ2NFb1c0THN4OEw4Qy1fS1pKVDMyUGVoR2hoVnVxMkZ4LV9EcVZrOWpORlF0WF9YM0x5Nko1Z0ZvdUZnRnE2LTVEVnd3LU5sY3psa0p0bWJGQnU0RlRJMUJEWWNHckpNU0hKSEpEUTJOTDFB?oc=5",
-    "date": "2026-12-23T14:00:00.000Z",
-    "source": "News24",
+    "title": "What to expect from the property market in South Africa next year - BusinessTech",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcDVGUHBISlk2WmZIMmFhb1N3TkhQdHpfS1ZTWWxCTnJCSXEwRU96Tk1PdlJpOG5MYjRaYnJEZEdCYm9XclNyWGQybXpwRHc5RzdULU55cGZQSlhNeGwyZVh2UjY2aFRKZklmMS1oM19nZ0NibG5QeHVxUklZQ043MjNHQmlYaC1nTFF2NlJhenk3eFVMd1pKRUx2V3FfaUFMcHBGVE5zMlZmQWNVaEFMSDE1TU0?oc=5",
+    "date": "2026-12-27T11:04:04.000Z",
+    "source": "BusinessTech",
     "score": 4
    },
    {
@@ -88,7 +88,7 @@
    "theme": "Rates",
    "hook": "What the rate decision means for your bond.",
    "body": "Rates are moving again. Here is what it means in rands on a typical Joburg bond, and whether to fix or stay variable. Ask us, we will work it out for your place.",
-   "based_on": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTmNzbG1taXhZRVhBQkFWLXBmWGlPSmRERU1YeVdjUFZwZUdmTnRhLXN6TTA3aW9mS0JKUFAyZ0tjcmJsbTJOMGJzZlBkUHM2cVdtOS1wR01VZDQ0bl9CRW1LNmRWMGlXT0IyZ2NFb1c0THN4OEw4Qy1fS1pKVDMyUGVoR2hoVnVxMkZ4LV9EcVZrOWpORlF0WF9YM0x5Nko1Z0ZvdUZnRnE2LTVEVnd3LU5sY3psa0p0bWJGQnU0RlRJMUJEWWNHckpNU0hKSEpEUTJOTDFB?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcDVGUHBISlk2WmZIMmFhb1N3TkhQdHpfS1ZTWWxCTnJCSXEwRU96Tk1PdlJpOG5MYjRaYnJEZEdCYm9XclNyWGQybXpwRHc5RzdULU55cGZQSlhNeGwyZVh2UjY2aFRKZklmMS1oM19nZ0NibG5QeHVxUklZQ043MjNHQmlYaC1nTFF2NlJhenk3eFVMd1pKRUx2V3FfaUFMcHBGVE5zMlZmQWNVaEFMSDE1TU0?oc=5",
    "channels": [
     "facebook",
     "instagram"

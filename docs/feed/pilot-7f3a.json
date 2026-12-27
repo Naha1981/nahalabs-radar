@@ -2,7 +2,7 @@
  "business": "pilot-7f3a",
  "business_name": "Pilot restaurant",
  "area": "Johannesburg / Sandton / Woodmead",
- "generated_at": "2026-12-27T05:39:22.768Z",
+ "generated_at": "2026-12-27T13:08:51.824Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -71,27 +71,26 @@
     "score": 4
    },
    {
-    "group": "Dining and demand",
-    "query": "Sandton restaurants new opening OR best restaurants",
-    "title": "Christmas lunch without the fuss: 9 family-friendly restaurants to book - The Citizen",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONGhYeThLQlZBQmRQdjJsdGF6X3hFcWJsNXhZdVJQOWlVYTJXMC1IcmkzRnBWRk8zSm1vcW1wWFB0aVpDYi1Pd3hQRVNMcnMwWlhBRXZkakZ6NllmTGR2ZWtDOWs1cC1Qd2J0YU4wWXhXZm51eFBqaFdZTHBWRHpPc0s0SXFJRVNoY0tTX3p6dlE4aHlKSHBhSk9LemxFM3R3TlRGUHFMN3Y?oc=5",
-    "date": "2026-12-21T13:54:08.000Z",
-    "source": "The Citizen",
-    "score": 3
+    "group": "Events and seasons",
+    "query": "Johannesburg events this month",
+    "title": "What's on in Johannesburg this Reconciliation Day: 11 events to enjoy on your day off - Time Out Worldwide",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWHBkTEVWVGoybVhXVjRPUkpCalBrWGd4TFB1MjA1Z0ZveWMyN2twYzNXOHZOMUlnOFVqQWVUbzVoQmlHZ3VSNUg0MTdJRGJUX1hzT19oZ1FfaFlIZHBFYUx2ZXFpZXFrUE05dVdtVzFNZjBVY0Y2QklIaXRRMmpzZlYtbWZHRm8zQkNVdFBIdndyV1E0?oc=5",
+    "date": "2026-12-14T08:00:00.000Z",
+    "source": "Time Out Worldwide",
+    "score": 4
    }
   ],
   "errors": []
  },
  "whatsapp_engagement": {
-  "real": true,
-  "sample": false,
-  "data_label": "Test data from the pilot WhatsApp line, not live customer traffic",
-  "source": "Restaurant concierge /v1/inbox (pending messages)",
-  "counts": {
-   "messages_pending": 0
-  },
+  "real": false,
+  "sample": true,
+  "error": "inbox 503",
+  "note": "Engagement fetch failed; sample only.",
   "top_topics": [],
-  "note": "Aggregates only. No customer numbers or message text are published."
+  "counts": {
+   "messages": 0
+  }
  },
  "post_suggestions": [
   {
