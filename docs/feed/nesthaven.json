@@ -2,7 +2,7 @@
  "business": "nesthaven",
  "business_name": "NestHaven Properties",
  "area": "Johannesburg / Sandton",
- "generated_at": "2026-12-26T21:46:04.093Z",
+ "generated_at": "2026-12-27T05:39:25.066Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -44,15 +44,6 @@
     "score": 3
    },
    {
-    "group": "Property market",
-    "query": "Sandton apartments for sale OR to rent",
-    "title": "Balwin Show Apartments Stay Open Over the Festive Public Holidays - mydurban.co.za",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb01JTFZNNmY2eFlEY21maHNBMTdDckl5SXVsS2FuTWktMzc5M2ZYUTBuM2dhV1hKWUd3dDV5UlRHSzdrc1RwTUlNNzBLaC1aV0E4NFNnU1Y0NTFqXzJndlJrSU1SdFhCa3lQT3lwWDRDVHFURDFqNUNNVS1kanlVcTdISDNpb25CcW9iVG1xT0hXQVE?oc=5",
-    "date": "2026-12-14T07:22:24.000Z",
-    "source": "mydurban.co.za",
-    "score": 3
-   },
-   {
     "group": "Rates and bonds",
     "query": "South Africa interest rate home loans OR bond rates",
     "title": "Rand softens as focus turns to inflation data - Polity.org.za",
@@ -77,6 +68,15 @@
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVjBXNk5wRTYtOXlfQWZ3alZKNmVDS243OGJNdzNWbE10SWV0QXJJem5CaUlLNEJHU3M2c0pxbnh1MzdOWmd6T00wTzZPNjNVdjJKMkpvZmJ2LTl6dm5PSlRFS2c1YUxCUWkwTVlPc3ViUWVad2J0RDJFSFZua3NnRkF5S1RZc3JJRzFUc1gzVHFKejRETHNxbTRUNkU1NlBibkZGSWJGU0xhamplUElheC1fMTdjeURObnN2Ml9YLVRRRS1QRFU2OC1DSkRCTUdtN0ZB?oc=5",
     "date": "2026-12-11T03:54:41.000Z",
     "source": "therep.co.za",
+    "score": 3
+   },
+   {
+    "group": "Costs",
+    "query": "property transfer costs South Africa OR conveyancing fees",
+    "title": "How foreign nationals can purchase a residential property in South Africa - Novus Press Bulletin",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZXQ3MzQ3MTJTSHRzN0FiaWNHMVc5Sm94ZUMyQkh1SGdoZnozMkE4ZTVHSllEdW9sYnJ2VEpaYm0tTVdxRDZLUjgyclY2Z0hNbUx4WU5pRDM4VExSbEpxVUFrQktGLVBBbTBnN1BmdEFrYjVPaV9oandIOXN3MnhHUVZrSGxBSTk3S3RYWW00WUN4ZERFeDR1YnNPeDhqLVY2ajJMQ2dtUFlueUZpc21tdw?oc=5",
+    "date": "2026-12-08T08:00:00.000Z",
+    "source": "Novus Press Bulletin",
     "score": 3
    }
   ],
