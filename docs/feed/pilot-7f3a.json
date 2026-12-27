@@ -2,7 +2,7 @@
  "business": "pilot-7f3a",
  "business_name": "Pilot restaurant",
  "area": "Johannesburg / Sandton / Woodmead",
- "generated_at": "2026-12-27T13:08:51.824Z",
+ "generated_at": "2026-12-27T22:12:44.984Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -53,6 +53,15 @@
     "score": 4
    },
    {
+    "group": "Events and seasons",
+    "query": "Johannesburg events this month",
+    "title": "What’s On in Johannesburg this January - Time Out Worldwide",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTFktaU51VWRsc3JZQ2VCdUExdVF0TXYwTkgtYmwtR0ZBNDIwWmV1SHdOODNTUXJQbVJjTWUyN24yeS12eENfSDRPTFJva2ZYTDdVWmhXMkszVFZ4NEJKMUVIb0VtRWd3ekZSZWlQNUdmY1g4YWs3bDM3TjF6Q2xOWVlXek5fWTFoOHk2UUhXNTA?oc=5",
+    "date": "2026-12-17T22:00:00.000Z",
+    "source": "Time Out Worldwide",
+    "score": 4
+   },
+   {
     "group": "Dining and demand",
     "query": "Johannesburg restaurant bookings OR dining out trends",
     "title": "The Summer Table: Two Johannesburg restaurants worth booking this season - GQ South Africa",
@@ -67,15 +76,6 @@
     "title": "Fire, flavour and flair: Inside Sandton's new Smoke + Stone restaurant - Time Out Worldwide",
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUlRrdmhLQUdMUm5uQm1KcV9oVHUxQml5aVBvNVRmNE1vVWRTRXkzQ0NLcmVPRVdleG4wZkVoVVo2N1RhWnc4SHE3eFR6bU94alZNaTNTZWxPQTRrS2syeDZ4eWpFSGlIdDl5U29STTA5dDU4X0t2VEdSQjQ1bWxlc1BCQklaaDZmUTMw?oc=5",
     "date": "2026-12-15T08:00:00.000Z",
-    "source": "Time Out Worldwide",
-    "score": 4
-   },
-   {
-    "group": "Events and seasons",
-    "query": "Johannesburg events this month",
-    "title": "What's on in Johannesburg this Reconciliation Day: 11 events to enjoy on your day off - Time Out Worldwide",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWHBkTEVWVGoybVhXVjRPUkpCalBrWGd4TFB1MjA1Z0ZveWMyN2twYzNXOHZOMUlnOFVqQWVUbzVoQmlHZ3VSNUg0MTdJRGJUX1hzT19oZ1FfaFlIZHBFYUx2ZXFpZXFrUE05dVdtVzFNZjBVY0Y2QklIaXRRMmpzZlYtbWZHRm8zQkNVdFBIdndyV1E0?oc=5",
-    "date": "2026-12-14T08:00:00.000Z",
     "source": "Time Out Worldwide",
     "score": 4
    }
