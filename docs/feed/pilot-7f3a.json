@@ -2,7 +2,7 @@
  "business": "pilot-7f3a",
  "business_name": "Pilot restaurant",
  "area": "Johannesburg / Sandton / Woodmead",
- "generated_at": "2026-12-28T06:18:39.560Z",
+ "generated_at": "2026-12-28T22:23:16.663Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -10,19 +10,10 @@
    {
     "group": "Events and seasons",
     "query": "Johannesburg festive season dining OR Christmas functions restaurants",
-    "title": "Where to shop in Johannesburg on Christmas day - IOL",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZEZ6c1dnVnhXWFZGOXV2S0ZrVEExbUtuVDF2ckFfV2lEeTRKU3lSX09HMFdmT1VxQm5pd3lfeXhvVDdJZ3hiVzY3YXY1LWstWVdtdmt3M2djMmdsQmlxems5ZzRQbkdhYWZ3Q3Qxd3luLVVVUU9YbEJXYmNydkNNVlljOWtGRTMyakVuV1lMUk5neVRHSkV6MGR3Zw?oc=5",
-    "date": "2026-12-25T07:15:00.000Z",
-    "source": "IOL",
-    "score": 4
-   },
-   {
-    "group": "Costs",
-    "query": "electricity tariff increase restaurants South Africa",
-    "title": "Eskom tariff hikes: South African households and businesses face another cost-of-living blow - IOL",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTFhXd1pnWEVzYlpGMkxsLThjX2RLNVJmajdCMWtGR29EQ1kwWHRkLW1iMGRPOTNZMTNYNGR4TzNoZlVEdUxTOWR1bEo2TlpJRnVVN3hqdEs4YnVHVkVZMGZiamFIQ0hya25YVTlaMzN5M0RZMU15eVhYTUxnUS12SE1uLXAyREczek95Vlg2WDc5UGdJLXQtUXozZ254ek5FYjZESGV1LXFjUHNORDVmczV2ZlBiNmE2ZTh0MVVKS2hzZ3dIZEMwaTRoNHAxOW80R3hzYXl2SDM?oc=5",
-    "date": "2026-12-24T08:32:46.000Z",
-    "source": "IOL",
+    "title": "Where to shop in Johannesburg on Christmas day - The South African Star",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQnZXc2FVU3pWRF85U1NNb2R6SDRZdFI4d0ZhZnNnZk1Nb05adzJVQTYzN2JFMXBxdVdRSDROM1JPcW9tdVBWalBoUjJmdnFjbFpreVpsc2ljdDB6RGd1WlM5aG1nSk5iYVBZMjlacV82OFF0QkpqV01DaVFwcHFsamNROXRPUktlWk5CRVRyZFNaald5?oc=5",
+    "date": "2026-12-25T07:22:49.000Z",
+    "source": "The South African Star",
     "score": 4
    },
    {
@@ -31,6 +22,15 @@
     "title": "Eskom festive season update: Will South Africans experience load shedding over Christmas? - IOL",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWVY3WTkzcG02dGJISDEydW0yekFERDVsbzczQ3pjdEVVNk5FZlFmcXhPc1AwTTNzN2NkUkVxejJ3UlFLem1kN2lra1M0b1hPaVZORlhRSGRCbms2X2RYTVlJUlpzWV9BakRXcWlNbG1md0pVaC1tUGVnR19SY3BoMGttQW5XUFRqOU53TU1MR2RUWWhsckFYQkM0dktYbkhTTFFmd3FmS2I0czhiUVpFb0RvUi10ZEYwUHJ3SWpRTWNBZi0teTBwbzhJbk5GN242YXc?oc=5",
     "date": "2026-12-23T13:42:30.000Z",
+    "source": "IOL",
+    "score": 4
+   },
+   {
+    "group": "Costs",
+    "query": "electricity tariff increase restaurants South Africa",
+    "title": "Eskom tariff hikes: South African households and businesses face another cost-of-living blow - IOL",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTFhXd1pnWEVzYlpGMkxsLThjX2RLNVJmajdCMWtGR29EQ1kwWHRkLW1iMGRPOTNZMTNYNGR4TzNoZlVEdUxTOWR1bEo2TlpJRnVVN3hqdEs4YnVHVkVZMGZiamFIQ0hya25YVTlaMzN5M0RZMU15eVhYTUxnUS12SE1uLXAyREczek95Vlg2WDc5UGdJLXQtUXozZ254ek5FYjZESGV1LXFjUHNORDVmczV2ZlBiNmE2ZTh0MVVKS2hzZ3dIZEMwaTRoNHAxOW80R3hzYXl2SDM?oc=5",
+    "date": "2026-12-23T09:04:42.000Z",
     "source": "IOL",
     "score": 4
    },
@@ -57,7 +57,7 @@
     "query": "Johannesburg events this month",
     "title": "What’s On in Johannesburg this January - Time Out Worldwide",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTFktaU51VWRsc3JZQ2VCdUExdVF0TXYwTkgtYmwtR0ZBNDIwWmV1SHdOODNTUXJQbVJjTWUyN24yeS12eENfSDRPTFJva2ZYTDdVWmhXMkszVFZ4NEJKMUVIb0VtRWd3ekZSZWlQNUdmY1g4YWs3bDM3TjF6Q2xOWVlXek5fWTFoOHk2UUhXNTA?oc=5",
-    "date": "2026-12-17T22:00:00.000Z",
+    "date": "2026-12-18T08:00:00.000Z",
     "source": "Time Out Worldwide",
     "score": 4
    },
@@ -96,8 +96,8 @@
   {
    "theme": "Costs",
    "hook": "Prices are moving, here is how we keep your plate fair.",
-   "body": "You have seen the headlines: \"Eskom tariff hikes: South African households and businesses face another cost-of-living blow\". We are keeping our menu honest and our portions generous. Come in this week and taste the difference.",
-   "based_on": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTFhXd1pnWEVzYlpGMkxsLThjX2RLNVJmajdCMWtGR29EQ1kwWHRkLW1iMGRPOTNZMTNYNGR4TzNoZlVEdUxTOWR1bEo2TlpJRnVVN3hqdEs4YnVHVkVZMGZiamFIQ0hya25YVTlaMzN5M0RZMU15eVhYTUxnUS12SE1uLXAyREczek95Vlg2WDc5UGdJLXQtUXozZ254ek5FYjZESGV1LXFjUHNORDVmczV2ZlBiNmE2ZTh0MVVKS2hzZ3dIZEMwaTRoNHAxOW80R3hzYXl2SDM?oc=5",
+   "body": "You have seen the headlines: \"Eskom festive season update: Will South Africans experience load shedding over Christmas?\". We are keeping our menu honest and our portions generous. Come in this week and taste the difference.",
+   "based_on": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWVY3WTkzcG02dGJISDEydW0yekFERDVsbzczQ3pjdEVVNk5FZlFmcXhPc1AwTTNzN2NkUkVxejJ3UlFLem1kN2lra1M0b1hPaVZORlhRSGRCbms2X2RYTVlJUlpzWV9BakRXcWlNbG1md0pVaC1tUGVnR19SY3BoMGttQW5XUFRqOU53TU1MR2RUWWhsckFYQkM0dktYbkhTTFFmd3FmS2I0czhiUVpFb0RvUi10ZEYwUHJ3SWpRTWNBZi0teTBwbzhJbk5GN242YXc?oc=5",
    "channels": [
     "facebook",
     "instagram"
@@ -108,7 +108,7 @@
    "theme": "Events",
    "hook": "Plan your next get-together with us.",
    "body": "The festive season is close and Joburg is busy. Book your table or your office function early, we will hold the best seats for you. Message us on WhatsApp to reserve.",
-   "based_on": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZEZ6c1dnVnhXWFZGOXV2S0ZrVEExbUtuVDF2ckFfV2lEeTRKU3lSX09HMFdmT1VxQm5pd3lfeXhvVDdJZ3hiVzY3YXY1LWstWVdtdmt3M2djMmdsQmlxems5ZzRQbkdhYWZ3Q3Qxd3luLVVVUU9YbEJXYmNydkNNVlljOWtGRTMyakVuV1lMUk5neVRHSkV6MGR3Zw?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQnZXc2FVU3pWRF85U1NNb2R6SDRZdFI4d0ZhZnNnZk1Nb05adzJVQTYzN2JFMXBxdVdRSDROM1JPcW9tdVBWalBoUjJmdnFjbFpreVpsc2ljdDB6RGd1WlM5aG1nSk5iYVBZMjlacV82OFF0QkpqV01DaVFwcHFsamNROXRPUktlWk5CRVRyZFNaald5?oc=5",
    "channels": [
     "facebook",
     "instagram"
