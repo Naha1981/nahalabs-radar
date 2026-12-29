@@ -2,18 +2,27 @@
  "business": "pilot-7f3a",
  "business_name": "Pilot restaurant",
  "area": "Johannesburg / Sandton / Woodmead",
- "generated_at": "2026-12-29T06:59:53.308Z",
+ "generated_at": "2026-12-29T19:54:41.310Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
   "items": [
    {
+    "group": "Competitors",
+    "query": "Sandton restaurant launches new menu OR specials",
+    "title": "Sandton Today officially launches - CAJ News Africa",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1wT1RjUDhaeFdKVmVUNGlfTmRkdWtzeC1peWp0cnZ4bUFIRGVKV2JGTTh2ckFEaHNVdENQcWswWG11cFcwdjRLMHNKdnNiT1FlYlJtQVFnSzJRLUxSbktDZy10LVlrbTdSalpwbmRHeEZNTTlvbnNvWW5Saw?oc=5",
+    "date": "2026-12-29T12:04:18.000Z",
+    "source": "CAJ News Africa",
+    "score": 4
+   },
+   {
     "group": "Events and seasons",
     "query": "Johannesburg festive season dining OR Christmas functions restaurants",
-    "title": "Where to shop in Johannesburg on Christmas day - The South African Star",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQnZXc2FVU3pWRF85U1NNb2R6SDRZdFI4d0ZhZnNnZk1Nb05adzJVQTYzN2JFMXBxdVdRSDROM1JPcW9tdVBWalBoUjJmdnFjbFpreVpsc2ljdDB6RGd1WlM5aG1nSk5iYVBZMjlacV82OFF0QkpqV01DaVFwcHFsamNROXRPUktlWk5CRVRyZFNaald5?oc=5",
-    "date": "2026-12-25T07:22:49.000Z",
-    "source": "The South African Star",
+    "title": "Where to shop in Johannesburg on Christmas day - IOL",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZEZ6c1dnVnhXWFZGOXV2S0ZrVEExbUtuVDF2ckFfV2lEeTRKU3lSX09HMFdmT1VxQm5pd3lfeXhvVDdJZ3hiVzY3YXY1LWstWVdtdmt3M2djMmdsQmlxems5ZzRQbkdhYWZ3Q3Qxd3luLVVVUU9YbEJXYmNydkNNVlljOWtGRTMyakVuV1lMUk5neVRHSkV6MGR3Zw?oc=5",
+    "date": "2026-12-25T07:15:00.000Z",
+    "source": "IOL",
     "score": 4
    },
    {
@@ -21,7 +30,16 @@
     "query": "electricity tariff increase restaurants South Africa",
     "title": "Eskom tariff hikes: South African households and businesses face another cost-of-living blow - IOL",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTFhXd1pnWEVzYlpGMkxsLThjX2RLNVJmajdCMWtGR29EQ1kwWHRkLW1iMGRPOTNZMTNYNGR4TzNoZlVEdUxTOWR1bEo2TlpJRnVVN3hqdEs4YnVHVkVZMGZiamFIQ0hya25YVTlaMzN5M0RZMU15eVhYTUxnUS12SE1uLXAyREczek95Vlg2WDc5UGdJLXQtUXozZ254ek5FYjZESGV1LXFjUHNORDVmczV2ZlBiNmE2ZTh0MVVKS2hzZ3dIZEMwaTRoNHAxOW80R3hzYXl2SDM?oc=5",
-    "date": "2026-12-24T12:27:47.000Z",
+    "date": "2026-12-24T11:55:22.000Z",
+    "source": "IOL",
+    "score": 4
+   },
+   {
+    "group": "Costs",
+    "query": "load shedding restaurants South Africa",
+    "title": "Eskom festive season update: Will South Africans experience load shedding over Christmas? - IOL",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWVY3WTkzcG02dGJISDEydW0yekFERDVsbzczQ3pjdEVVNk5FZlFmcXhPc1AwTTNzN2NkUkVxejJ3UlFLem1kN2lra1M0b1hPaVZORlhRSGRCbms2X2RYTVlJUlpzWV9BakRXcWlNbG1md0pVaC1tUGVnR19SY3BoMGttQW5XUFRqOU53TU1MR2RUWWhsckFYQkM0dktYbkhTTFFmd3FmS2I0czhiUVpFb0RvUi10ZEYwUHJ3SWpRTWNBZi0teTBwbzhJbk5GN242YXc?oc=5",
+    "date": "2026-12-23T13:46:09.000Z",
     "source": "IOL",
     "score": 4
    },
@@ -44,6 +62,15 @@
     "score": 4
    },
    {
+    "group": "Costs",
+    "query": "restaurant food prices South Africa OR food inflation South Africa",
+    "title": "R2,625 per month electricity price blow for South Africans - BusinessTech",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdGsxellzYzRxVHR2XzhTbkM4c1dmblRYd2ktZkM0MWh4Z3hYLVVxMkd5RERWZ2dlczIxZkFMcDNLMzBiMTQtZTVHTHhZZ3NIS2J1RWx2SU1CbTU2Uk1KTy1PbnRQcFlnSTl3Zi1pUGo4WlJ4b184UkUteEZGY1FHSFZtdFJLbXZoMnpERGhQRmZILW82SmxEdGF2UUNwUjg0OTVURlIxNA?oc=5",
+    "date": "2026-12-18T08:00:00.000Z",
+    "source": "BusinessTech",
+    "score": 4
+   },
+   {
     "group": "Events and seasons",
     "query": "Johannesburg events this month",
     "title": "What’s On in Johannesburg this January - Time Out Worldwide",
@@ -51,33 +78,6 @@
     "date": "2026-12-18T08:00:00.000Z",
     "source": "Time Out Worldwide",
     "score": 4
-   },
-   {
-    "group": "Dining and demand",
-    "query": "Johannesburg restaurant bookings OR dining out trends",
-    "title": "The Summer Table: Two Johannesburg restaurants worth booking this season - GQ South Africa",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVld2RVo0N0ZzNnBCN0s0aVlvQklsaFA4QzZxTkpONW5kOEZONUZLVmFoVFJ5TU1SNmpwZjF1ZGRtR0x1Q2JnRFI5QmpqVW4yYUxkejhiSVRMYlpndkVjbnlWcEVtYTVjNHYxYzhuQmxOcmZ0aHFBYXhFZ3RmQy00cUU0VVJIbk5EdEVtTVdGRDZmU29MemctbEdwaW5QTHJacVduZE1RVzJORHJ1LXNBUWVBVGxtZFdvMDFz?oc=5",
-    "date": "2026-12-17T20:13:58.000Z",
-    "source": "GQ South Africa",
-    "score": 4
-   },
-   {
-    "group": "Dining and demand",
-    "query": "Sandton restaurants new opening OR best restaurants",
-    "title": "Fire, flavour and flair: Inside Sandton's new Smoke + Stone restaurant - Time Out Worldwide",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUlRrdmhLQUdMUm5uQm1KcV9oVHUxQml5aVBvNVRmNE1vVWRTRXkzQ0NLcmVPRVdleG4wZkVoVVo2N1RhWnc4SHE3eFR6bU94alZNaTNTZWxPQTRrS2syeDZ4eWpFSGlIdDl5U29STTA5dDU4X0t2VEdSQjQ1bWxlc1BCQklaaDZmUTMw?oc=5",
-    "date": "2026-12-15T08:00:00.000Z",
-    "source": "Time Out Worldwide",
-    "score": 4
-   },
-   {
-    "group": "Dining and demand",
-    "query": "Sandton restaurants new opening OR best restaurants",
-    "title": "The luxury restaurant chain that started as a small family seafood shop in Margate is so good that it can charge over R1,000 for a main dish - Daily Investor",
-    "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPa0dRR0x6WDlzR3AxdWRDSEp3VVZZT292NGxTaEJFN3ZYREtFLVN2S1VMT3FTOHREaWJPVmJKSlVlR3FZb3l2aEpnRDJCekxQaVRvbk1IckIxUXN6clY5M0Q3R2w2Nm9rd09mTktvRWdEcWFEU0NyZTF2dnF6NGVJUE1UZjM5UFJnVnpZTzVPRUdKLXlaSUk0S3FOWnlTWnRnb2hPTWZka2hvWmstelhkQzFaUHhpUDlZTEFpWjNmMkVqWWQwbTVPTzBXeG0wal8tbUpyYmhVQ3ZnSVZNWEx0Z2V3Z004amZJWUY3UnhtTUJ4QXc5SzF0dkRyMUt6NVh3eTVzVDd6VmxwUDdEN3Z3?oc=5",
-    "date": "2026-12-28T08:00:00.000Z",
-    "source": "Daily Investor",
-    "score": 3
    }
   ],
   "errors": []
@@ -108,18 +108,7 @@
    "theme": "Events",
    "hook": "Plan your next get-together with us.",
    "body": "The festive season is close and Joburg is busy. Book your table or your office function early, we will hold the best seats for you. Message us on WhatsApp to reserve.",
-   "based_on": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQnZXc2FVU3pWRF85U1NNb2R6SDRZdFI4d0ZhZnNnZk1Nb05adzJVQTYzN2JFMXBxdVdRSDROM1JPcW9tdVBWalBoUjJmdnFjbFpreVpsc2ljdDB6RGd1WlM5aG1nSk5iYVBZMjlacV82OFF0QkpqV01DaVFwcHFsamNROXRPUktlWk5CRVRyZFNaald5?oc=5",
-   "channels": [
-    "facebook",
-    "instagram"
-   ],
-   "status": "draft_for_owner_approval"
-  },
-  {
-   "theme": "Demand",
-   "hook": "Fresh on the Joburg dining scene.",
-   "body": "Joburg is eating out again: \"The Summer Table: Two Johannesburg restaurants worth booking this season\". Here is what we are serving this week. Ask us on WhatsApp for today's specials.",
-   "based_on": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVld2RVo0N0ZzNnBCN0s0aVlvQklsaFA4QzZxTkpONW5kOEZONUZLVmFoVFJ5TU1SNmpwZjF1ZGRtR0x1Q2JnRFI5QmpqVW4yYUxkejhiSVRMYlpndkVjbnlWcEVtYTVjNHYxYzhuQmxOcmZ0aHFBYXhFZ3RmQy00cUU0VVJIbk5EdEVtTVdGRDZmU29MemctbEdwaW5QTHJacVduZE1RVzJORHJ1LXNBUWVBVGxtZFdvMDFz?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZEZ6c1dnVnhXWFZGOXV2S0ZrVEExbUtuVDF2ckFfV2lEeTRKU3lSX09HMFdmT1VxQm5pd3lfeXhvVDdJZ3hiVzY3YXY1LWstWVdtdmt3M2djMmdsQmlxems5ZzRQbkdhYWZ3Q3Qxd3luLVVVUU9YbEJXYmNydkNNVlljOWtGRTMyakVuV1lMUk5neVRHSkV6MGR3Zw?oc=5",
    "channels": [
     "facebook",
     "instagram"
