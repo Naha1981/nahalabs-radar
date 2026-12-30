@@ -2,7 +2,7 @@
  "business": "pilot-7f3a",
  "business_name": "Pilot restaurant",
  "area": "Johannesburg / Sandton / Woodmead",
- "generated_at": "2026-12-29T19:54:41.310Z",
+ "generated_at": "2026-12-30T06:14:18.822Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -12,7 +12,7 @@
     "query": "Sandton restaurant launches new menu OR specials",
     "title": "Sandton Today officially launches - CAJ News Africa",
     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1wT1RjUDhaeFdKVmVUNGlfTmRkdWtzeC1peWp0cnZ4bUFIRGVKV2JGTTh2ckFEaHNVdENQcWswWG11cFcwdjRLMHNKdnNiT1FlYlJtQVFnSzJRLUxSbktDZy10LVlrbTdSalpwbmRHeEZNTTlvbnNvWW5Saw?oc=5",
-    "date": "2026-12-29T12:04:18.000Z",
+    "date": "2026-12-29T12:03:59.000Z",
     "source": "CAJ News Africa",
     "score": 4
    },
@@ -27,19 +27,19 @@
    },
    {
     "group": "Costs",
-    "query": "electricity tariff increase restaurants South Africa",
-    "title": "Eskom tariff hikes: South African households and businesses face another cost-of-living blow - IOL",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTFhXd1pnWEVzYlpGMkxsLThjX2RLNVJmajdCMWtGR29EQ1kwWHRkLW1iMGRPOTNZMTNYNGR4TzNoZlVEdUxTOWR1bEo2TlpJRnVVN3hqdEs4YnVHVkVZMGZiamFIQ0hya25YVTlaMzN5M0RZMU15eVhYTUxnUS12SE1uLXAyREczek95Vlg2WDc5UGdJLXQtUXozZ254ek5FYjZESGV1LXFjUHNORDVmczV2ZlBiNmE2ZTh0MVVKS2hzZ3dIZEMwaTRoNHAxOW80R3hzYXl2SDM?oc=5",
-    "date": "2026-12-24T11:55:22.000Z",
+    "query": "load shedding restaurants South Africa",
+    "title": "Eskom festive season update: Will South Africans experience load shedding over Christmas? - IOL",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWVY3WTkzcG02dGJISDEydW0yekFERDVsbzczQ3pjdEVVNk5FZlFmcXhPc1AwTTNzN2NkUkVxejJ3UlFLem1kN2lra1M0b1hPaVZORlhRSGRCbms2X2RYTVlJUlpzWV9BakRXcWlNbG1md0pVaC1tUGVnR19SY3BoMGttQW5XUFRqOU53TU1MR2RUWWhsckFYQkM0dktYbkhTTFFmd3FmS2I0czhiUVpFb0RvUi10ZEYwUHJ3SWpRTWNBZi0teTBwbzhJbk5GN242YXc?oc=5",
+    "date": "2026-12-23T13:46:09.000Z",
     "source": "IOL",
     "score": 4
    },
    {
     "group": "Costs",
-    "query": "load shedding restaurants South Africa",
-    "title": "Eskom festive season update: Will South Africans experience load shedding over Christmas? - IOL",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWVY3WTkzcG02dGJISDEydW0yekFERDVsbzczQ3pjdEVVNk5FZlFmcXhPc1AwTTNzN2NkUkVxejJ3UlFLem1kN2lra1M0b1hPaVZORlhRSGRCbms2X2RYTVlJUlpzWV9BakRXcWlNbG1md0pVaC1tUGVnR19SY3BoMGttQW5XUFRqOU53TU1MR2RUWWhsckFYQkM0dktYbkhTTFFmd3FmS2I0czhiUVpFb0RvUi10ZEYwUHJ3SWpRTWNBZi0teTBwbzhJbk5GN242YXc?oc=5",
-    "date": "2026-12-23T13:46:09.000Z",
+    "query": "electricity tariff increase restaurants South Africa",
+    "title": "Eskom tariff hikes: South African households and businesses face another cost-of-living blow - IOL",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTFhXd1pnWEVzYlpGMkxsLThjX2RLNVJmajdCMWtGR29EQ1kwWHRkLW1iMGRPOTNZMTNYNGR4TzNoZlVEdUxTOWR1bEo2TlpJRnVVN3hqdEs4YnVHVkVZMGZiamFIQ0hya25YVTlaMzN5M0RZMU15eVhYTUxnUS12SE1uLXAyREczek95Vlg2WDc5UGdJLXQtUXozZ254ek5FYjZESGV1LXFjUHNORDVmczV2ZlBiNmE2ZTh0MVVKS2hzZ3dIZEMwaTRoNHAxOW80R3hzYXl2SDM?oc=5",
+    "date": "2026-12-23T09:00:00.000Z",
     "source": "IOL",
     "score": 4
    },
@@ -96,8 +96,8 @@
   {
    "theme": "Costs",
    "hook": "Prices are moving, here is how we keep your plate fair.",
-   "body": "You have seen the headlines: \"Eskom tariff hikes: South African households and businesses face another cost-of-living blow\". We are keeping our menu honest and our portions generous. Come in this week and taste the difference.",
-   "based_on": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTFhXd1pnWEVzYlpGMkxsLThjX2RLNVJmajdCMWtGR29EQ1kwWHRkLW1iMGRPOTNZMTNYNGR4TzNoZlVEdUxTOWR1bEo2TlpJRnVVN3hqdEs4YnVHVkVZMGZiamFIQ0hya25YVTlaMzN5M0RZMU15eVhYTUxnUS12SE1uLXAyREczek95Vlg2WDc5UGdJLXQtUXozZ254ek5FYjZESGV1LXFjUHNORDVmczV2ZlBiNmE2ZTh0MVVKS2hzZ3dIZEMwaTRoNHAxOW80R3hzYXl2SDM?oc=5",
+   "body": "You have seen the headlines: \"Eskom festive season update: Will South Africans experience load shedding over Christmas?\". We are keeping our menu honest and our portions generous. Come in this week and taste the difference.",
+   "based_on": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWVY3WTkzcG02dGJISDEydW0yekFERDVsbzczQ3pjdEVVNk5FZlFmcXhPc1AwTTNzN2NkUkVxejJ3UlFLem1kN2lra1M0b1hPaVZORlhRSGRCbms2X2RYTVlJUlpzWV9BakRXcWlNbG1md0pVaC1tUGVnR19SY3BoMGttQW5XUFRqOU53TU1MR2RUWWhsckFYQkM0dktYbkhTTFFmd3FmS2I0czhiUVpFb0RvUi10ZEYwUHJ3SWpRTWNBZi0teTBwbzhJbk5GN242YXc?oc=5",
    "channels": [
     "facebook",
     "instagram"
