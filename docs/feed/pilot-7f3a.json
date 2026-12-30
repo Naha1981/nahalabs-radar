@@ -2,7 +2,7 @@
  "business": "pilot-7f3a",
  "business_name": "Pilot restaurant",
  "area": "Johannesburg / Sandton / Woodmead",
- "generated_at": "2026-12-30T14:18:15.835Z",
+ "generated_at": "2026-12-30T23:35:54.721Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -30,7 +30,7 @@
     "query": "electricity tariff increase restaurants South Africa",
     "title": "Eskom tariff hikes: South African households and businesses face another cost-of-living blow - IOL",
     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTFhXd1pnWEVzYlpGMkxsLThjX2RLNVJmajdCMWtGR29EQ1kwWHRkLW1iMGRPOTNZMTNYNGR4TzNoZlVEdUxTOWR1bEo2TlpJRnVVN3hqdEs4YnVHVkVZMGZiamFIQ0hya25YVTlaMzN5M0RZMU15eVhYTUxnUS12SE1uLXAyREczek95Vlg2WDc5UGdJLXQtUXozZ254ek5FYjZESGV1LXFjUHNORDVmczV2ZlBiNmE2ZTh0MVVKS2hzZ3dIZEMwaTRoNHAxOW80R3hzYXl2SDM?oc=5",
-    "date": "2026-12-23T09:00:00.000Z",
+    "date": "2026-12-24T10:29:28.000Z",
     "source": "IOL",
     "score": 4
    },
@@ -71,13 +71,13 @@
     "score": 4
    },
    {
-    "group": "Dining and demand",
-    "query": "Johannesburg restaurant bookings OR dining out trends",
-    "title": "The Summer Table: Two Johannesburg restaurants worth booking this season - GQ South Africa",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVld2RVo0N0ZzNnBCN0s0aVlvQklsaFA4QzZxTkpONW5kOEZONUZLVmFoVFJ5TU1SNmpwZjF1ZGRtR0x1Q2JnRFI5QmpqVW4yYUxkejhiSVRMYlpndkVjbnlWcEVtYTVjNHYxYzhuQmxOcmZ0aHFBYXhFZ3RmQy00cUU0VVJIbk5EdEVtTVdGRDZmU29MemctbEdwaW5QTHJacVduZE1RVzJORHJ1LXNBUWVBVGxtZFdvMDFz?oc=5",
-    "date": "2026-12-17T20:13:58.000Z",
-    "source": "GQ South Africa",
-    "score": 4
+    "group": "Costs",
+    "query": "restaurant food prices South Africa OR food inflation South Africa",
+    "title": "Mugg & Bean franchise: 150 new restaurants and what to check - businessnewssouthafrica.co.za",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWkZVQ2ZEcjNnTlUzSUo2VjkwMGFhUFFnZjRvMjVuOUlkcTZfVEd5azAwSlFNWVJZWFlFQ0NNV0ttaUY2Ny12bTBoeUNDWnItWHlxRXpVZnVvSU9UMEJxR1M5SXA5SGNBTzF6LXlxUUxGN05TQkc4NTd0OGg1elJSS3c1MldXYllnVjBncl96N1NCMXRfeGVPLWFLdjBVc2Z1bi1RZFpSVXplMldhQnZab3ZHRVdtQjJKX3IzQ0JKN05Takt1QS13TDhSVmlRQQ?oc=5",
+    "date": "2026-12-30T05:00:00.000Z",
+    "source": "businessnewssouthafrica.co.za",
+    "score": 3
    }
   ],
   "errors": []
@@ -109,17 +109,6 @@
    "hook": "Plan your next get-together with us.",
    "body": "The festive season is close and Joburg is busy. Book your table or your office function early, we will hold the best seats for you. Message us on WhatsApp to reserve.",
    "based_on": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZEZ6c1dnVnhXWFZGOXV2S0ZrVEExbUtuVDF2ckFfV2lEeTRKU3lSX09HMFdmT1VxQm5pd3lfeXhvVDdJZ3hiVzY3YXY1LWstWVdtdmt3M2djMmdsQmlxems5ZzRQbkdhYWZ3Q3Qxd3luLVVVUU9YbEJXYmNydkNNVlljOWtGRTMyakVuV1lMUk5neVRHSkV6MGR3Zw?oc=5",
-   "channels": [
-    "facebook",
-    "instagram"
-   ],
-   "status": "draft_for_owner_approval"
-  },
-  {
-   "theme": "Demand",
-   "hook": "Fresh on the Joburg dining scene.",
-   "body": "Joburg is eating out again: \"The Summer Table: Two Johannesburg restaurants worth booking this season\". Here is what we are serving this week. Ask us on WhatsApp for today's specials.",
-   "based_on": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVld2RVo0N0ZzNnBCN0s0aVlvQklsaFA4QzZxTkpONW5kOEZONUZLVmFoVFJ5TU1SNmpwZjF1ZGRtR0x1Q2JnRFI5QmpqVW4yYUxkejhiSVRMYlpndkVjbnlWcEVtYTVjNHYxYzhuQmxOcmZ0aHFBYXhFZ3RmQy00cUU0VVJIbk5EdEVtTVdGRDZmU29MemctbEdwaW5QTHJacVduZE1RVzJORHJ1LXNBUWVBVGxtZFdvMDFz?oc=5",
    "channels": [
     "facebook",
     "instagram"
