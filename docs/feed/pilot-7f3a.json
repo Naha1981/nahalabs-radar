@@ -2,11 +2,20 @@
  "business": "pilot-7f3a",
  "business_name": "Pilot restaurant",
  "area": "Johannesburg / Sandton / Woodmead",
- "generated_at": "2026-12-30T23:35:54.721Z",
+ "generated_at": "2026-12-31T06:12:35.053Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
   "items": [
+   {
+    "group": "Competitors",
+    "query": "Sandton restaurant launches new menu OR specials",
+    "title": "Top Sandton chef shares five tips for stress-free festive entertaining - The Citizen",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOemVOZi1fRk5QaWRiVU10cjY3Qk9XdkJ5RWNCWFFja21uaFRQVjQ2YTlJa2pRYUpjUzA5R1ZyaEhWVWN5LWlQc0pGblpSYThobWNFUFFaZGtsU2UwTjlhS1JjaWlIaGp1eExxcExwck5HbDYxT2laVmNYUlFPYmVGSmJpaWtVRVUwQVZxMkhnb3k4Ykg1cnhnbFItWWplb29xc2ZndTB2LTdCVTBDdHRDd29oYUw0a0tHWlg1ZUxxc3RvNGliWFBBMQ?oc=5",
+    "date": "2026-12-29T19:30:54.000Z",
+    "source": "The Citizen",
+    "score": 4
+   },
    {
     "group": "Competitors",
     "query": "Sandton restaurant launches new menu OR specials",
@@ -35,6 +44,15 @@
     "score": 4
    },
    {
+    "group": "Costs",
+    "query": "load shedding restaurants South Africa",
+    "title": "Eskom festive season update: Will South Africans experience load shedding over Christmas? - IOL",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWVY3WTkzcG02dGJISDEydW0yekFERDVsbzczQ3pjdEVVNk5FZlFmcXhPc1AwTTNzN2NkUkVxejJ3UlFLem1kN2lra1M0b1hPaVZORlhRSGRCbms2X2RYTVlJUlpzWV9BakRXcWlNbG1md0pVaC1tUGVnR19SY3BoMGttQW5XUFRqOU53TU1MR2RUWWhsckFYQkM0dktYbkhTTFFmd3FmS2I0czhiUVpFb0RvUi10ZEYwUHJ3SWpRTWNBZi0teTBwbzhJbk5GN242YXc?oc=5",
+    "date": "2026-12-23T13:46:09.000Z",
+    "source": "IOL",
+    "score": 4
+   },
+   {
     "group": "Events and seasons",
     "query": "Johannesburg festive season dining OR Christmas functions restaurants",
     "title": "3 Christmas markets you should visit in Joburg - Food & Home Magazine",
@@ -54,30 +72,12 @@
    },
    {
     "group": "Costs",
-    "query": "restaurant food prices South Africa OR food inflation South Africa",
+    "query": "electricity tariff increase restaurants South Africa",
     "title": "R2,625 per month electricity price blow for South Africans - BusinessTech",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdGsxellzYzRxVHR2XzhTbkM4c1dmblRYd2ktZkM0MWh4Z3hYLVVxMkd5RERWZ2dlczIxZkFMcDNLMzBiMTQtZTVHTHhZZ3NIS2J1RWx2SU1CbTU2Uk1KTy1PbnRQcFlnSTl3Zi1pUGo4WlJ4b184UkUteEZGY1FHSFZtdFJLbXZoMnpERGhQRmZILW82SmxEdGF2UUNwUjg0OTVURlIxNA?oc=5",
     "date": "2026-12-18T08:00:00.000Z",
     "source": "BusinessTech",
     "score": 4
-   },
-   {
-    "group": "Events and seasons",
-    "query": "Johannesburg events this month",
-    "title": "What’s On in Johannesburg this January - Time Out Worldwide",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTFktaU51VWRsc3JZQ2VCdUExdVF0TXYwTkgtYmwtR0ZBNDIwWmV1SHdOODNTUXJQbVJjTWUyN24yeS12eENfSDRPTFJva2ZYTDdVWmhXMkszVFZ4NEJKMUVIb0VtRWd3ekZSZWlQNUdmY1g4YWs3bDM3TjF6Q2xOWVlXek5fWTFoOHk2UUhXNTA?oc=5",
-    "date": "2026-12-18T08:00:00.000Z",
-    "source": "Time Out Worldwide",
-    "score": 4
-   },
-   {
-    "group": "Costs",
-    "query": "restaurant food prices South Africa OR food inflation South Africa",
-    "title": "Mugg & Bean franchise: 150 new restaurants and what to check - businessnewssouthafrica.co.za",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWkZVQ2ZEcjNnTlUzSUo2VjkwMGFhUFFnZjRvMjVuOUlkcTZfVEd5azAwSlFNWVJZWFlFQ0NNV0ttaUY2Ny12bTBoeUNDWnItWHlxRXpVZnVvSU9UMEJxR1M5SXA5SGNBTzF6LXlxUUxGN05TQkc4NTd0OGg1elJSS3c1MldXYllnVjBncl96N1NCMXRfeGVPLWFLdjBVc2Z1bi1RZFpSVXplMldhQnZab3ZHRVdtQjJKX3IzQ0JKN05Takt1QS13TDhSVmlRQQ?oc=5",
-    "date": "2026-12-30T05:00:00.000Z",
-    "source": "businessnewssouthafrica.co.za",
-    "score": 3
    }
   ],
   "errors": []
