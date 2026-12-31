@@ -2,11 +2,20 @@
  "business": "pilot-7f3a",
  "business_name": "Pilot restaurant",
  "area": "Johannesburg / Sandton / Woodmead",
- "generated_at": "2026-12-31T06:12:35.053Z",
+ "generated_at": "2026-12-31T14:27:44.622Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
   "items": [
+   {
+    "group": "Events and seasons",
+    "query": "Johannesburg festive season dining OR Christmas functions restaurants",
+    "title": "What’s on in South Africa this New Year’s Day! - Time Out Worldwide",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcFFFZE45X2locjBVU1RqcGRZRW1iYVlDNzFzR3VvaDdOYVhQYktKdlJ5NkFTOUVUcUZnNkc2U1U0eUhBb05uZHNCQXZJWHZUVDl3WmZUMC1McURZU2xLcmUxMmllM081NkVvY2ZGU1djMDAxQXA0YXZjWkN5ZWZiSjJ0MjUtUlBXTzZ5SzczaEFld3VFQW1n?oc=5",
+    "date": "2026-12-30T12:52:44.000Z",
+    "source": "Time Out Worldwide",
+    "score": 4
+   },
    {
     "group": "Competitors",
     "query": "Sandton restaurant launches new menu OR specials",
@@ -69,15 +78,6 @@
     "date": "2026-12-22T02:30:00.000Z",
     "source": "thenational.co.za",
     "score": 4
-   },
-   {
-    "group": "Costs",
-    "query": "electricity tariff increase restaurants South Africa",
-    "title": "R2,625 per month electricity price blow for South Africans - BusinessTech",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdGsxellzYzRxVHR2XzhTbkM4c1dmblRYd2ktZkM0MWh4Z3hYLVVxMkd5RERWZ2dlczIxZkFMcDNLMzBiMTQtZTVHTHhZZ3NIS2J1RWx2SU1CbTU2Uk1KTy1PbnRQcFlnSTl3Zi1pUGo4WlJ4b184UkUteEZGY1FHSFZtdFJLbXZoMnpERGhQRmZILW82SmxEdGF2UUNwUjg0OTVURlIxNA?oc=5",
-    "date": "2026-12-18T08:00:00.000Z",
-    "source": "BusinessTech",
-    "score": 4
    }
   ],
   "errors": []
@@ -108,7 +108,7 @@
    "theme": "Events",
    "hook": "Plan your next get-together with us.",
    "body": "The festive season is close and Joburg is busy. Book your table or your office function early, we will hold the best seats for you. Message us on WhatsApp to reserve.",
-   "based_on": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZEZ6c1dnVnhXWFZGOXV2S0ZrVEExbUtuVDF2ckFfV2lEeTRKU3lSX09HMFdmT1VxQm5pd3lfeXhvVDdJZ3hiVzY3YXY1LWstWVdtdmt3M2djMmdsQmlxems5ZzRQbkdhYWZ3Q3Qxd3luLVVVUU9YbEJXYmNydkNNVlljOWtGRTMyakVuV1lMUk5neVRHSkV6MGR3Zw?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcFFFZE45X2locjBVU1RqcGRZRW1iYVlDNzFzR3VvaDdOYVhQYktKdlJ5NkFTOUVUcUZnNkc2U1U0eUhBb05uZHNCQXZJWHZUVDl3WmZUMC1McURZU2xLcmUxMmllM081NkVvY2ZGU1djMDAxQXA0YXZjWkN5ZWZiSjJ0MjUtUlBXTzZ5SzczaEFld3VFQW1n?oc=5",
    "channels": [
     "facebook",
     "instagram"
