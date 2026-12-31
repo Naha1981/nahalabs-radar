@@ -2,7 +2,7 @@
  "business": "nesthaven",
  "business_name": "NestHaven Properties",
  "area": "Johannesburg / Sandton",
- "generated_at": "2026-12-31T14:27:47.231Z",
+ "generated_at": "2026-12-31T23:32:10.959Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -32,15 +32,6 @@
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRTN4ZzVRX1pEbU5QdUd4R0k0cHNDcmhsVVF3NTU0c2hlcHNGcjhhZWhLWnBZY2xDOWkyaWJGcFdCdVNhaTNJaTY4eHV4LS1uWjZPbUNkTGd2YmVHTlFaQ1RRR1pPM0VKOHo4TnFkS0pvZW1rRTRqOWpJZlFReTAzeDJtblZCaEFwcVYwS3ctdUlHZGVSZGZDWEpIZnNDRGpZX0txcDZIVFIxcUpWbndDa3F0Zw?oc=5",
     "date": "2026-12-30T02:05:50.000Z",
     "source": "Moneyweb",
-    "score": 3
-   },
-   {
-    "group": "Rates and bonds",
-    "query": "repo rate South Africa property buyers",
-    "title": "Optimistic outlook for first-time homebuyers in 2027 - EWN",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRk81OEZYRnVkVHNzZm5hR09fZGhpRHd5VWgxa1FTYzFWSFZEZDdWSUNfVG9JcGVWSWNpdHVMY2g2Q2k1TGRVWFdmQkhzdmh6REJpSWVnWExsWVBLUndrMjFlTDJZa1RZVGh4a3NzWnJOSDBBVUxJOERxLVNLQzBScjBaNzRsc1FBUW9FTmpR?oc=5",
-    "date": "2026-12-28T10:09:58.000Z",
-    "source": "EWN",
     "score": 3
    },
    {
@@ -77,6 +68,15 @@
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNTRiMDRhUXRHQ1dVRndwRVJlY1BZTEJVdlhvT1dVWXphLTMxREd6cWw5UTEwbFlOem9zem5hZFJPX3o5bUxpSmxpdDJZVGdCNVMwLXkxMmxjeWhSOGNqdVVPVUZMUHpuTFpDaFZNNDVyMkJzOG5FMVp1VTRSa0pHZTFwR09xREw0aVhtQmxzQm1zSWRTdUxYZ3FDQlVpN1lQOUFiMmkwelk3LUFzQjFfRlU4ODA2X3ZtdW1NeVotOEVtZEdqSTNyTFJwdUMzS19KcnNJQ19KVmhXZw?oc=5",
     "date": "2026-12-14T08:00:00.000Z",
     "source": "Daily Investor",
+    "score": 3
+   },
+   {
+    "group": "Property market",
+    "query": "Johannesburg property market OR house prices",
+    "title": "Johannesburg property market’s recovery hinges on municipal turnaround - Business Day",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUNfNkxieDhBWHJFYlZpd211aDdYN3hOTnRDWXFiTHJtckwxTHdGWTFaZnp2VjNjWFUyREl5c2NPUnJEXzNGMkoxbUxUUlE2OWxSaGVpUEVscVYwcVV6OVhxRWJQUHBWVlRkdXhoVWRPR21OZXFfbVIydkhQWFpaNVdNOUNaWC1lMk5RTERLeWJzclE4Z0duQ3JVdHNUVVNvdUViNXBrQUdUV2oyNW1BMHhERFJJRndxeHRIY1Fn?oc=5",
+    "date": "2026-12-12T08:00:00.000Z",
+    "source": "Business Day",
     "score": 3
    }
   ],
@@ -121,7 +121,7 @@
    "theme": "Demand",
    "hook": "The Joburg market is moving.",
    "body": "Good listings are moving fast this month. If you are buying or selling, timing matters more than price talk. Message us for a free valuation.",
-   "based_on": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRk81OEZYRnVkVHNzZm5hR09fZGhpRHd5VWgxa1FTYzFWSFZEZDdWSUNfVG9JcGVWSWNpdHVMY2g2Q2k1TGRVWFdmQkhzdmh6REJpSWVnWExsWVBLUndrMjFlTDJZa1RZVGh4a3NzWnJOSDBBVUxJOERxLVNLQzBScjBaNzRsc1FBUW9FTmpR?oc=5",
+   "based_on": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc3lpV0NzUk1KeGpDMFJkUTdJV09kZzFhSmVCWVdwSl9uN01QTVJiUEp3UUFhV1RRN2NRYllTRlAyZFdEQ3NEeVpnclhpNXNEZnY0ZWhVSkZISmZHZ21yM254VEtuOTVkSDBobW5Ham9DNnVNbUJvLTZ5aklOQ2FaXzV5SllDZw?oc=5",
    "channels": [
     "facebook",
     "instagram"

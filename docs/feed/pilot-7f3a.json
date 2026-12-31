@@ -2,7 +2,7 @@
  "business": "pilot-7f3a",
  "business_name": "Pilot restaurant",
  "area": "Johannesburg / Sandton / Woodmead",
- "generated_at": "2026-12-31T14:27:44.622Z",
+ "generated_at": "2026-12-31T23:32:08.531Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -73,10 +73,10 @@
    {
     "group": "Costs",
     "query": "electricity tariff increase restaurants South Africa",
-    "title": "MAPASEKA MOGOTSI | GAUTENG: Tariff hikes won’t fix the electricity crisis - thenational.co.za",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQREdPSUhlVE1La09jOFdzS2pHbXdyUHltLWw2aW1kNXZ0ODczajNfeTAzdWxTSldMWTd3NEdhQjdWNV8wcmZjd2FFcjM3eU5kZG5JX2t2d1BFeWpKVEptdG1Wb3Z4LXlNSlFUVVhUbGlQSjhzRmpFejBqaTNmellSdzdPQXpZTjdxUWcyaEdGT09GUGNRaGQwcjJzUGg3czVMMVR2UThfa0pqMGJvdkJMUUpWQm5ZWms?oc=5",
-    "date": "2026-12-22T02:30:00.000Z",
-    "source": "thenational.co.za",
+    "title": "Eskom hits South Africans with another massive electricity price hike for 2027 - BusinessTech",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUkJ1bWt0NXRWOGR6b1Q5UFBZVGJMcDEwZ182ZHFTa0RYUmRJdUZ2RXRxOUpMYjUwMWZkbERNejBqUk1XY2dGRk1EMDJqTEE5Ti1NUFBxbWduSVJXZWVPSVhLd1Q0TFQzWnc2QmxfQmw5ZUs0YjA3Qko2TkU4SHZ4WHpfdmxVY2dOLWJ1bVAyZjZ0WmVXWmhmMW1mbXVLRzQwOXZLcWl2N3E1WHlNdEpoZm5uZHN3WHlKdVF0LS11M2ZCdFk?oc=5",
+    "date": "2026-12-18T08:00:00.000Z",
+    "source": "BusinessTech",
     "score": 4
    }
   ],
