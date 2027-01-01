@@ -2,7 +2,7 @@
  "business": "pilot-7f3a",
  "business_name": "Pilot restaurant",
  "area": "Johannesburg / Sandton / Woodmead",
- "generated_at": "2026-12-31T23:32:08.531Z",
+ "generated_at": "2027-01-01T06:47:10.438Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -37,9 +37,18 @@
    {
     "group": "Events and seasons",
     "query": "Johannesburg festive season dining OR Christmas functions restaurants",
+    "title": "Chef Daniel Vieira shares festive hosting tips to save time and money in Johannesburg - The Citizen",
+    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOY19KZS1oLXBxeU1FYnpkMjJtU3FZOWJmcWxCYmd5RHEtT3p5amI0eU82RGNfSE52NUVBeU1VWWVxWkN2WnoyYXJYblBQWjh4WF95X2tYMjk1VW1IeVIzN2g1WldaNnF5WUFEN0g3ZDV1ZkJ2ME1ZUEhMVlhQN0dYSlV0ZzVZWFNvUlJva0RxOWRjUFp2NDI2a0d5dUZhbnlNYXlVb1l5Q0YwdjBsTmJBdlFjbFJ3LWhFTmlHaW1uMVFUd2ROa3ozblVIOFRfLXlvcWxFeG1iZWRmbDZzTUdfMy0tQTgtY1N5V3ZFTlJ3VU8ta09Mb2ZlR1Z4c2tHeFRoejNkQ09CUQ?oc=5",
+    "date": "2026-12-29T10:21:24.000Z",
+    "source": "The Citizen",
+    "score": 4
+   },
+   {
+    "group": "Events and seasons",
+    "query": "Johannesburg festive season dining OR Christmas functions restaurants",
     "title": "Where to shop in Johannesburg on Christmas day - IOL",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZEZ6c1dnVnhXWFZGOXV2S0ZrVEExbUtuVDF2ckFfV2lEeTRKU3lSX09HMFdmT1VxQm5pd3lfeXhvVDdJZ3hiVzY3YXY1LWstWVdtdmt3M2djMmdsQmlxems5ZzRQbkdhYWZ3Q3Qxd3luLVVVUU9YbEJXYmNydkNNVlljOWtGRTMyakVuV1lMUk5neVRHSkV6MGR3Zw?oc=5",
-    "date": "2026-12-25T07:15:00.000Z",
+    "date": "2026-12-25T07:19:12.000Z",
     "source": "IOL",
     "score": 4
    },
@@ -69,28 +78,20 @@
     "date": "2026-12-22T09:00:10.000Z",
     "source": "Food & Home Magazine",
     "score": 4
-   },
-   {
-    "group": "Costs",
-    "query": "electricity tariff increase restaurants South Africa",
-    "title": "Eskom hits South Africans with another massive electricity price hike for 2027 - BusinessTech",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUkJ1bWt0NXRWOGR6b1Q5UFBZVGJMcDEwZ182ZHFTa0RYUmRJdUZ2RXRxOUpMYjUwMWZkbERNejBqUk1XY2dGRk1EMDJqTEE5Ti1NUFBxbWduSVJXZWVPSVhLd1Q0TFQzWnc2QmxfQmw5ZUs0YjA3Qko2TkU4SHZ4WHpfdmxVY2dOLWJ1bVAyZjZ0WmVXWmhmMW1mbXVLRzQwOXZLcWl2N3E1WHlNdEpoZm5uZHN3WHlKdVF0LS11M2ZCdFk?oc=5",
-    "date": "2026-12-18T08:00:00.000Z",
-    "source": "BusinessTech",
-    "score": 4
    }
   ],
   "errors": []
  },
  "whatsapp_engagement": {
-  "real": false,
-  "sample": true,
-  "error": "inbox 503",
-  "note": "Engagement fetch failed; sample only.",
-  "top_topics": [],
+  "real": true,
+  "sample": false,
+  "data_label": "Test data from the pilot WhatsApp line, not live customer traffic",
+  "source": "Restaurant concierge /v1/inbox (pending messages)",
   "counts": {
-   "messages": 0
-  }
+   "messages_pending": 0
+  },
+  "top_topics": [],
+  "note": "Aggregates only. No customer numbers or message text are published."
  },
  "post_suggestions": [
   {
