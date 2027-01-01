@@ -2,7 +2,7 @@
  "business": "pilot-7f3a",
  "business_name": "Pilot restaurant",
  "area": "Johannesburg / Sandton / Woodmead",
- "generated_at": "2027-01-01T06:47:10.438Z",
+ "generated_at": "2027-01-01T19:48:19.565Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -26,21 +26,12 @@
     "score": 4
    },
    {
-    "group": "Competitors",
-    "query": "Sandton restaurant launches new menu OR specials",
+    "group": "Dining and demand",
+    "query": "Sandton restaurants new opening OR best restaurants",
     "title": "Sandton Today officially launches - CAJ News Africa",
     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1wT1RjUDhaeFdKVmVUNGlfTmRkdWtzeC1peWp0cnZ4bUFIRGVKV2JGTTh2ckFEaHNVdENQcWswWG11cFcwdjRLMHNKdnNiT1FlYlJtQVFnSzJRLUxSbktDZy10LVlrbTdSalpwbmRHeEZNTTlvbnNvWW5Saw?oc=5",
     "date": "2026-12-29T12:03:59.000Z",
     "source": "CAJ News Africa",
-    "score": 4
-   },
-   {
-    "group": "Events and seasons",
-    "query": "Johannesburg festive season dining OR Christmas functions restaurants",
-    "title": "Chef Daniel Vieira shares festive hosting tips to save time and money in Johannesburg - The Citizen",
-    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOY19KZS1oLXBxeU1FYnpkMjJtU3FZOWJmcWxCYmd5RHEtT3p5amI0eU82RGNfSE52NUVBeU1VWWVxWkN2WnoyYXJYblBQWjh4WF95X2tYMjk1VW1IeVIzN2g1WldaNnF5WUFEN0g3ZDV1ZkJ2ME1ZUEhMVlhQN0dYSlV0ZzVZWFNvUlJva0RxOWRjUFp2NDI2a0d5dUZhbnlNYXlVb1l5Q0YwdjBsTmJBdlFjbFJ3LWhFTmlHaW1uMVFUd2ROa3ozblVIOFRfLXlvcWxFeG1iZWRmbDZzTUdfMy0tQTgtY1N5V3ZFTlJ3VU8ta09Mb2ZlR1Z4c2tHeFRoejNkQ09CUQ?oc=5",
-    "date": "2026-12-29T10:21:24.000Z",
-    "source": "The Citizen",
     "score": 4
    },
    {
@@ -71,13 +62,22 @@
     "score": 4
    },
    {
-    "group": "Events and seasons",
-    "query": "Johannesburg festive season dining OR Christmas functions restaurants",
-    "title": "3 Christmas markets you should visit in Joburg - Food & Home Magazine",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMldibnJtMXpFMkc2MldVWmhua3J3amxqWHpua0hZTVZqUnZtWWZHbFpBZmVzNXVRN1hYalRQS1h0dUY1M084MkJzVzRESVVYTWllZXF2V2ktTlZ0Ti1OaV8yZy1DRzVkSjNyOWh5ZGg2VkhvUFZsSHJKTDlkMjh5c1J0cU9ucUFwaTVMUjhB0gGWAUFVX3lxTE9yTHRROW53TE5fVlA2cm45VU15dENtNHpOYXlmaDdDVlhfd1pEYmFQR1VEQUNSVHBsTk5YZFNPZmMtdkJNSnAyRnBORTdFbkw2WGdnclBvRk0wSExxN1EwcTc2dkpZWTFYel9nOUx3T0FfY0pzOGlpZnFHd294dzQyMENpOHBYcVVUamNPNUhoaG83eUJaQQ?oc=5",
-    "date": "2026-12-22T09:00:10.000Z",
-    "source": "Food & Home Magazine",
-    "score": 4
+    "group": "Costs",
+    "query": "restaurant food prices South Africa OR food inflation South Africa",
+    "title": "Mugg & Bean franchise: 150 new restaurants and what to check - businessnewssouthafrica.co.za",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWkZVQ2ZEcjNnTlUzSUo2VjkwMGFhUFFnZjRvMjVuOUlkcTZfVEd5azAwSlFNWVJZWFlFQ0NNV0ttaUY2Ny12bTBoeUNDWnItWHlxRXpVZnVvSU9UMEJxR1M5SXA5SGNBTzF6LXlxUUxGN05TQkc4NTd0OGg1elJSS3c1MldXYllnVjBncl96N1NCMXRfeGVPLWFLdjBVc2Z1bi1RZFpSVXplMldhQnZab3ZHRVdtQjJKX3IzQ0JKN05Takt1QS13TDhSVmlRQQ?oc=5",
+    "date": "2026-12-30T05:00:00.000Z",
+    "source": "businessnewssouthafrica.co.za",
+    "score": 3
+   },
+   {
+    "group": "Dining and demand",
+    "query": "Sandton restaurants new opening OR best restaurants",
+    "title": "The luxury restaurant chain that started as a small family seafood shop in Margate is so good that it can charge over R1,000 for a main dish - Daily Investor",
+    "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPa0dRR0x6WDlzR3AxdWRDSEp3VVZZT292NGxTaEJFN3ZYREtFLVN2S1VMT3FTOHREaWJPVmJKSlVlR3FZb3l2aEpnRDJCekxQaVRvbk1IckIxUXN6clY5M0Q3R2w2Nm9rd09mTktvRWdEcWFEU0NyZTF2dnF6NGVJUE1UZjM5UFJnVnpZTzVPRUdKLXlaSUk0S3FOWnlTWnRnb2hPTWZka2hvWmstelhkQzFaUHhpUDlZTEFpWjNmMkVqWWQwbTVPTzBXeG0wal8tbUpyYmhVQ3ZnSVZNWEx0Z2V3Z004amZJWUY3UnhtTUJ4QXc5SzF0dkRyMUt6NVh3eTVzVDd6VmxwUDdEN3Z3?oc=5",
+    "date": "2026-12-28T08:00:00.000Z",
+    "source": "Daily Investor",
+    "score": 3
    }
   ],
   "errors": []
@@ -110,6 +110,17 @@
    "hook": "Plan your next get-together with us.",
    "body": "The festive season is close and Joburg is busy. Book your table or your office function early, we will hold the best seats for you. Message us on WhatsApp to reserve.",
    "based_on": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcFFFZE45X2locjBVU1RqcGRZRW1iYVlDNzFzR3VvaDdOYVhQYktKdlJ5NkFTOUVUcUZnNkc2U1U0eUhBb05uZHNCQXZJWHZUVDl3WmZUMC1McURZU2xLcmUxMmllM081NkVvY2ZGU1djMDAxQXA0YXZjWkN5ZWZiSjJ0MjUtUlBXTzZ5SzczaEFld3VFQW1n?oc=5",
+   "channels": [
+    "facebook",
+    "instagram"
+   ],
+   "status": "draft_for_owner_approval"
+  },
+  {
+   "theme": "Demand",
+   "hook": "Fresh on the Joburg dining scene.",
+   "body": "Joburg is eating out again: \"Sandton Today officially launches\". Here is what we are serving this week. Ask us on WhatsApp for today's specials.",
+   "based_on": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1wT1RjUDhaeFdKVmVUNGlfTmRkdWtzeC1peWp0cnZ4bUFIRGVKV2JGTTh2ckFEaHNVdENQcWswWG11cFcwdjRLMHNKdnNiT1FlYlJtQVFnSzJRLUxSbktDZy10LVlrbTdSalpwbmRHeEZNTTlvbnNvWW5Saw?oc=5",
    "channels": [
     "facebook",
     "instagram"
