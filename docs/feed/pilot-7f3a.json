@@ -2,7 +2,7 @@
  "business": "pilot-7f3a",
  "business_name": "Pilot restaurant",
  "area": "Johannesburg / Sandton / Woodmead",
- "generated_at": "2027-01-01T19:48:19.565Z",
+ "generated_at": "2027-01-02T06:02:10.747Z",
  "radar": {
   "real": true,
   "source": "Google News RSS (public), last 30 days",
@@ -14,15 +14,6 @@
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcFFFZE45X2locjBVU1RqcGRZRW1iYVlDNzFzR3VvaDdOYVhQYktKdlJ5NkFTOUVUcUZnNkc2U1U0eUhBb05uZHNCQXZJWHZUVDl3WmZUMC1McURZU2xLcmUxMmllM081NkVvY2ZGU1djMDAxQXA0YXZjWkN5ZWZiSjJ0MjUtUlBXTzZ5SzczaEFld3VFQW1n?oc=5",
     "date": "2026-12-30T12:52:44.000Z",
     "source": "Time Out Worldwide",
-    "score": 4
-   },
-   {
-    "group": "Competitors",
-    "query": "Sandton restaurant launches new menu OR specials",
-    "title": "Top Sandton chef shares five tips for stress-free festive entertaining - The Citizen",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOemVOZi1fRk5QaWRiVU10cjY3Qk9XdkJ5RWNCWFFja21uaFRQVjQ2YTlJa2pRYUpjUzA5R1ZyaEhWVWN5LWlQc0pGblpSYThobWNFUFFaZGtsU2UwTjlhS1JjaWlIaGp1eExxcExwck5HbDYxT2laVmNYUlFPYmVGSmJpaWtVRVUwQVZxMkhnb3k4Ykg1cnhnbFItWWplb29xc2ZndTB2LTdCVTBDdHRDd29oYUw0a0tHWlg1ZUxxc3RvNGliWFBBMQ?oc=5",
-    "date": "2026-12-29T19:30:54.000Z",
-    "source": "The Citizen",
     "score": 4
    },
    {
@@ -63,6 +54,15 @@
    },
    {
     "group": "Costs",
+    "query": "electricity tariff increase restaurants South Africa",
+    "title": "MAPASEKA MOGOTSI | GAUTENG: Tariff hikes won’t fix the electricity crisis - thenational.co.za",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQREdPSUhlVE1La09jOFdzS2pHbXdyUHltLWw2aW1kNXZ0ODczajNfeTAzdWxTSldMWTd3NEdhQjdWNV8wcmZjd2FFcjM3eU5kZG5JX2t2d1BFeWpKVEptdG1Wb3Z4LXlNSlFUVVhUbGlQSjhzRmpFejBqaTNmellSdzdPQXpZTjdxUWcyaEdGT09GUGNRaGQwcjJzUGg3czVMMVR2UThfa0pqMGJvdkJMUUpWQm5ZWms?oc=5",
+    "date": "2026-12-22T02:30:00.000Z",
+    "source": "thenational.co.za",
+    "score": 4
+   },
+   {
+    "group": "Costs",
     "query": "restaurant food prices South Africa OR food inflation South Africa",
     "title": "Mugg & Bean franchise: 150 new restaurants and what to check - businessnewssouthafrica.co.za",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWkZVQ2ZEcjNnTlUzSUo2VjkwMGFhUFFnZjRvMjVuOUlkcTZfVEd5azAwSlFNWVJZWFlFQ0NNV0ttaUY2Ny12bTBoeUNDWnItWHlxRXpVZnVvSU9UMEJxR1M5SXA5SGNBTzF6LXlxUUxGN05TQkc4NTd0OGg1elJSS3c1MldXYllnVjBncl96N1NCMXRfeGVPLWFLdjBVc2Z1bi1RZFpSVXplMldhQnZab3ZHRVdtQjJKX3IzQ0JKN05Takt1QS13TDhSVmlRQQ?oc=5",
@@ -80,7 +80,16 @@
     "score": 3
    }
   ],
-  "errors": []
+  "errors": [
+   {
+    "query": "Johannesburg restaurant bookings OR dining out trends",
+    "error": "rss 429"
+   },
+   {
+    "query": "Johannesburg events this month",
+    "error": "rss 429"
+   }
+  ]
  },
  "whatsapp_engagement": {
   "real": true,
